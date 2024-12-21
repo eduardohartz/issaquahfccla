@@ -1,6 +1,7 @@
 function Navbar({ page }: { page: string }) {
     return (
         <>
+            {page}
         </>
     )
 }
