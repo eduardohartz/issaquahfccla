@@ -16,6 +16,7 @@ import Supporters from "./pages/Supporters"
 
 // 404
 import Unknown from "./pages/Unknown"
+import Footer from "./components/Footer"
 
 function Handler() {
     const location = useLocation()
@@ -97,6 +98,9 @@ function Handler() {
                     />
                 </Routes>
             </AnimatePresence>
+            <PageTransition key="footer">
+                <Footer />
+            </PageTransition>
 
         </>
     )

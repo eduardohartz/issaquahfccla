@@ -4,8 +4,9 @@ function Navbar({ page }: { page: string }) {
     return (
         <>
             <div className="fixed top-0 z-10 flex h-32 w-full items-center justify-between bg-white p-4 text-black shadow">
-                <div className="justify-start">
-                    <img src="/imgs/logo.png" className="ml-16 h-24 w-auto"></img>
+                <div className="justify-start flex items-center">
+                    <img src="/imgs/fcclalogo.png" className="ml-16 h-24 w-auto"></img>
+                    <img src="/imgs/ihslogo.png" className="ml-10 h-20 w-auto"></img>
                 </div>
                 <div className="mr-16 flex justify-end space-x-6 font-museoSans text-sm font-bold uppercase">
                     <Link to="/" className={page === "/" ? "text-fcclared-100" : ""}>Home</Link>
