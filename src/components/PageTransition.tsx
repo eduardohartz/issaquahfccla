@@ -10,7 +10,7 @@ const pageVariants = {
 
 const pageTransition = {
     type: "tween",
-    duration: 0.15,
+    duration: 0.3,
     ease: "easeInOut",
     stiffness: 50,
     damping: 20,

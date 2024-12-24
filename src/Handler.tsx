@@ -1,32 +1,51 @@
 import { AnimatePresence } from "framer-motion"
+import { useEffect, useState } from "react"
 import { Route, Routes, useLocation } from "react-router-dom"
 
+import Footer from "./components/Footer"
 // utils
 import Navbar from "./components/Navbar"
-import PageTransition from "./components/PageTransition"
 
+import PageTransition from "./components/PageTransition"
+// Routes
 import About from "./pages/About"
 import Awards from "./pages/Awards"
 import Contact from "./pages/Contact"
-import FCCLA from "./pages/Fccla"
-// Routes
+import FCCLA from "./pages/FCCLA"
 import Landing from "./pages/Landing"
 import Officers from "./pages/Officers"
-import Supporters from "./pages/Supporters"
 
+import Supporters from "./pages/Supporters"
 // 404
 import Unknown from "./pages/Unknown"
-import Footer from "./components/Footer"
 
 function Handler() {
     const location = useLocation()
     const currentRoute = location.pathname
+    const [isPageLoaded, setIsPageLoaded] = useState(false)
+
+    useEffect(() => {
+        const handleLoad = () => {
+            setTimeout(() => {
+                setIsPageLoaded(true)
+            }, 100)
+        }
+        window.addEventListener("load", handleLoad)
+        return () => window.removeEventListener("load", handleLoad)
+    }, [])
+
+    if (!isPageLoaded) {
+        return
+    }
 
     return (
         <>
-            <PageTransition key="sidebar">
-                <Navbar page={currentRoute} />
-            </PageTransition>
+            {isPageLoaded
+            && (
+                <PageTransition key="navbar">
+                    <Navbar page={currentRoute} />
+                </PageTransition>
+            )}
             <AnimatePresence mode="wait">
                 <Routes location={location} key={currentRoute}>
                     {/* Main routes */}
@@ -98,10 +117,12 @@ function Handler() {
                     />
                 </Routes>
             </AnimatePresence>
-            <PageTransition key="footer">
-                <Footer />
-            </PageTransition>
-
+            {isPageLoaded
+            && (
+                <PageTransition key="footer">
+                    <Footer />
+                </PageTransition>
+            )}
         </>
     )
 }

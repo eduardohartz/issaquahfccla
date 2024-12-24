@@ -1,87 +1,156 @@
+@import "../../../node_modules/react-image-gallery/styles/css/image-gallery.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @font-face {
-    font-family: 'Avenir';
-    src: url('/fonts/Avenir/Avenir_Black.otf') format('opentype');
-    font-weight: 900;
-    font-style: normal;
+  font-family: 'Avenir';
+  src: url('/fonts/Avenir/Avenir_Black.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Avenir';
+  src: url('/fonts/Avenir/Avenir_Book.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Avenir';
+  src: url('/fonts/Avenir/Avenir_Roman.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('/fonts/Montserrat/Montserrat.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'MuseoSans';
+  src: url('/fonts/MuseoSans/MuseoSans_100.otf') format('opentype');
+  font-weight: 100;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'MuseoSans';
+  src: url('/fonts/MuseoSans/MuseoSans_300.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'MuseoSans';
+  src: url('/fonts/MuseoSans/MuseoSans_500.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'MuseoSans';
+  src: url('/fonts/MuseoSans/MuseoSans_700.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'TabletGothic';
+  src: url('/fonts/TabletGothic/TabletGothic_Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'TabletGothic';
+  src: url('/fonts/TabletGothic/TabletGothic_Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'TabletGothic';
+  src: url('/fonts/TabletGothic/TabletGothic_SC.ttf') format('truetype');
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'TabletGothic';
+  src: url('/fonts/TabletGothic/TabletGothic_SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
   }
-  
-  @font-face {
-    font-family: 'Avenir';
-    src: url('/fonts/Avenir/Avenir_Book.otf') format('opentype');
-    font-weight: 400;
-    font-style: normal;
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
-  
-  @font-face {
-    font-family: 'Avenir';
-    src: url('/fonts/Avenir/Avenir_Roman.otf') format('opentype');
-    font-weight: 500;
-    font-style: normal;
+}
+
+@keyframes fadeInOut {
+
+  0%,
+  100% {
+    opacity: 0.3;
   }
-  
-  @font-face {
-    font-family: 'Montserrat';
-    src: url('/fonts/Montserrat/Montserrat.ttf') format('truetype');
-    font-weight: 400;
-    font-style: normal;
+
+  50% {
+    opacity: 1;
   }
-  
-  @font-face {
-    font-family: 'MuseoSans';
-    src: url('/fonts/MuseoSans/MuseoSans_100.otf') format('opentype');
-    font-weight: 100;
-    font-style: normal;
-  }
-  
-  @font-face {
-    font-family: 'MuseoSans';
-    src: url('/fonts/MuseoSans/MuseoSans_300.otf') format('opentype');
-    font-weight: 300;
-    font-style: normal;
-  }
-  
-  @font-face {
-    font-family: 'MuseoSans';
-    src: url('/fonts/MuseoSans/MuseoSans_500.otf') format('opentype');
-    font-weight: 500;
-    font-style: normal;
-  }
-  
-  @font-face {
-    font-family: 'MuseoSans';
-    src: url('/fonts/MuseoSans/MuseoSans_700.otf') format('opentype');
-    font-weight: 700;
-    font-style: normal;
-  }
-  
-  @font-face {
-    font-family: 'TabletGothic';
-    src: url('/fonts/TabletGothic/TabletGothic_Bold.ttf') format('truetype');
-    font-weight: bold;
-    font-style: normal;
-  }
-  
-  @font-face {
-    font-family: 'TabletGothic';
-    src: url('/fonts/TabletGothic/TabletGothic_Regular.ttf') format('truetype');
-    font-weight: 400;
-    font-style: normal;
-  }
-  
-  @font-face {
-    font-family: 'TabletGothic';
-    src: url('/fonts/TabletGothic/TabletGothic_SC.ttf') format('truetype');
-    font-weight: 300;
-    font-style: italic;
-  }
-  
-  @font-face {
-    font-family: 'TabletGothic';
-    src: url('/fonts/TabletGothic/TabletGothic_SemiBold.ttf') format('truetype');
-    font-weight: 600;
-    font-style: normal;
-  }
+}
+
+.animate-fadeInUp {
+  animation: fadeInUp 1s ease-out;
+}
+
+.animate-fadeInOut {
+  animation: fadeInOut 2s infinite;
+}
+
+.image-gallery-bullets {
+  display: flex;
+  justify-content: right;
+  margin-bottom: 20px;
+}
+
+.image-gallery-bullets-container {
+  display: flex;
+  gap: 10px;
+}
+
+.image-gallery-bullet {
+  width: 12px !important;
+  height: 12px !important;
+  background-color: white !important;
+  border: none !important;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  outline: none !important;
+  box-shadow: none !important;
+  transform: scale(1) !important;
+  margin-left: 1px !important;
+  margin-right: 1px !important;
+
+}
+
+.image-gallery-bullet:hover {
+  background-color: #EF3E42 !important;
+}
+
+.image-gallery-bullet.active {
+  background-color: #EF3E42 !important;
+  transform: scale(1) !important;
+}
