@@ -1,6 +1,7 @@
 import { AnimatePresence } from "framer-motion"
 import { useEffect, useState } from "react"
 import { Route, Routes, useLocation } from "react-router-dom"
+import Lenis from "lenis"
 
 import Footer from "./components/Footer"
 // utils
@@ -24,6 +25,11 @@ function Handler() {
     const currentRoute = location.pathname
     const [isPageLoaded, setIsPageLoaded] = useState(false)
 
+    const lenis = new Lenis({
+        autoRaf: true,
+        smoothWheel: true,
+    });
+
     useEffect(() => {
         const handleLoad = () => {
             setTimeout(() => {
@@ -34,18 +40,18 @@ function Handler() {
         return () => window.removeEventListener("load", handleLoad)
     }, [])
 
-    if (!isPageLoaded) {
+    if (!isPageLoaded && lenis instanceof Lenis) {
         return
     }
 
     return (
         <>
             {isPageLoaded
-            && (
-                <PageTransition key="navbar">
-                    <Navbar page={currentRoute} />
-                </PageTransition>
-            )}
+                && (
+                    <PageTransition key="navbar">
+                        <Navbar page={currentRoute} />
+                    </PageTransition>
+                )}
             <AnimatePresence mode="wait">
                 <Routes location={location} key={currentRoute}>
                     {/* Main routes */}
@@ -53,7 +59,7 @@ function Handler() {
                         path="/"
                         element={(
                             <PageTransition key={currentRoute}>
-                                <Landing />
+                                <Landing lenis={lenis} />
                             </PageTransition>
                         )}
                     />
@@ -118,11 +124,11 @@ function Handler() {
                 </Routes>
             </AnimatePresence>
             {isPageLoaded
-            && (
-                <PageTransition key="footer">
-                    <Footer />
-                </PageTransition>
-            )}
+                && (
+                    <PageTransition key="footer">
+                        <Footer />
+                    </PageTransition>
+                )}
         </>
     )
 }

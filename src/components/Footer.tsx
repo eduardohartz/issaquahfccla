@@ -1,46 +1,65 @@
 import { faInstagram } from "@fortawesome/free-brands-svg-icons"
-import { faLocationDot, faPhone } from "@fortawesome/free-solid-svg-icons"
+import { faEnvelope, faLocationDot } from "@fortawesome/free-solid-svg-icons"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 
 function Footer() {
     return (
         <>
-            <div className="relative z-10 h-64 w-full bg-charcoal p-4 text-gray-300 shadow">
-                <div className="flex w-full items-center justify-between">
-                    <div className="ml-16 mt-8 flex w-1/3 items-center">
-                        <div className="flex items-center gap-10">
-                            <img src="/imgs/fcclalogo.png" className="h-28 w-auto"></img>
-                            <img src="/imgs/ihslogo.png" className="h-20 w-auto"></img>
+            <div className="relative z-10 bg-charcoal shadow mt-20 p-4 w-full h-64 text-gray-300">
+                <div className="flex justify-between mt-8 w-full">
+                    <div className="flex justify-center items-center ml-24 w-1/3">
+                        <div className="flex flex-col gap-4">
+                            <span className="font-bold font-tabletGothic text-xl">Issaquah High School FCCLA</span>
+                            <span className="pr-20 font-montserrat">
+                                Made for FCCLA Chapter Website STAR Event 2025.
+                                You can find the required PDF files to the right
+                            </span>
                         </div>
                     </div>
-                    <div className="flex w-1/3 items-center">
+                    <div className="flex justify-center w-1/3">
+                        <div className="flex flex-col gap-4">
+                            <span className="font-bold font-tabletGothic text-xl">Required PDF Files</span>
+                            <ul className="font-montserrat list-disc">
+                                <li>
+                                    <a href="/PIP.pdf" className="hover:text-fcclared-100 underline transition-colors">
+                                        Project Identification Page
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/PPS.pdf" className="hover:text-fcclared-100 underline transition-colors">
+                                        Planning Process Summary Page
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div className="flex justify-center items-center w-1/3">
                         <div className="items-center">
-                            <div className="ml-2 mt-4 flex flex-col gap-4 font-montserrat">
+                            <div className="flex flex-col gap-4 font-montserrat">
                                 <a href="https://www.instagram.com/issaquahfccla/" target="_blank" rel="noreferrer noopener" className="flex items-center gap-2">
-                                    <FontAwesomeIcon icon={faInstagram} size="2x" />
-                                    Instagram
+                                    <FontAwesomeIcon icon={faInstagram} size="xl" />
+                                    @issaquahfccla
                                 </a>
-                                <a href="https://www.instagram.com/issaquahfccla/" target="_blank" rel="noreferrer noopener" className="flex items-center gap-2">
-                                    <FontAwesomeIcon icon={faLocationDot} size="2x" />
-                                    Issaquah High School, 98029
+                                <a href="https://maps.app.goo.gl/4ob8ZBWbBvPAoWKKA" target="_blank" rel="noreferrer noopener" className="flex items-center gap-2">
+                                    <FontAwesomeIcon icon={faLocationDot} size="xl" className="mr-1" />
+                                    Issaquah High School, WA
                                 </a>
-                                <a href="https://www.instagram.com/issaquahfccla/" target="_blank" rel="noreferrer noopener" className="flex items-center gap-2">
-                                    <FontAwesomeIcon icon={faPhone} size="2x" />
-                                    (206) 555-1234
+                                <a href="mailto:contact@issaquahfccla.org" target="_blank" rel="noreferrer noopener" className="flex items-center gap-2">
+                                    <FontAwesomeIcon icon={faEnvelope} size="lg" className="mr-[2px]" />
+                                    contact@issaquahfccla.org
                                 </a>
                             </div>
                         </div>
                     </div>
-                    <div className="flex w-1/3 items-center justify-center">
-                    </div>
                 </div>
-                <div className="absolute inset-x-10 bottom-6 flex justify-between border-t border-solid border-[#8f8f8f4a]">
-                    <div className="ml-2 mt-3">
-                        <span className="text-xs text-gray-300">© 2024 Issaquah High School FCCLA</span>
+                <div className="bottom-6 absolute inset-x-10 flex justify-between border-[#8f8f8f4a] border-t border-solid">
+                    <div className="mt-3 ml-2">
+                        <span className="text-gray-300 text-xs">© 2025 Issaquah High School FCCLA</span>
                     </div>
-                    <div className="mr-2 mt-3">
-                        <span className="text-xs text-gray-300">
+                    <div className="mt-3 mr-2">
+                        <span className="text-gray-300 text-xs">
                             Made by
+                            {" "}
                             <a href="https://eduardohartz.dev" target="_blank" className="underline">Eduardo Hartz</a>
                             {" "}
                             &#x2022; Designed in Figma &#x2022; Build with React
