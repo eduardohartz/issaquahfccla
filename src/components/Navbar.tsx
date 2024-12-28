@@ -37,10 +37,10 @@ function Navbar({ page }: { page: string }) {
                 <div className="flex justify-start items-center">
                     <img
                         src="/imgs/fcclalogo.png"
-                        className="ml-2 sm:ml-4 md:ml-8 lg:ml-16 w-auto h-24"
+                        className="ml-2 sm:ml-4 md:ml-8 lg:ml-16 w-auto h-20"
                         alt="FCCLA Logo"
                     />
-                    <img src="/imgs/ihslogo.png" className="ml-6 w-auto h-16" alt="IHS Logo" />
+                    <img src="/imgs/ihslogo.png" className="ml-6 w-auto h-12" alt="IHS Logo" />
                 </div>
                 <div className="top-8 right-10 z-10 fixed xl:hidden">
                     <button onClick={toggleMenu} className="focus:outline-none">

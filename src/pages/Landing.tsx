@@ -82,17 +82,18 @@ function Landing({ lenis }: LandingProps) {
                     <title>Home | Issaquah FCCLA</title>
                 </Helmet>
             </HelmetProvider>
-            <div className="flex justify-between items-center mt-10 w-screen h-screen">
-                <div className="ml-24 w-1/2 h-[500px]" ref={titleLoad}>
-                    <span className="font-museoSans font-semibold text-6xl leading-tight">
+
+            <div className="flex lg:flex-row flex-col justify-between items-center mt-32 lg:mt-10 w-screen h-screen">
+                <div className="lg:ml-24 w-[80%] lg:w-1/2 h-[500px]" ref={titleLoad}>
+                    <span className="font-museoSans font-semibold text-5xl lg:text-6xl leading-tight lg:leading-tight">
                         Issaquah High School FCCLA Chapter <br /> Website
                     </span>
-                    <span className="block mt-6 mr-20 ml-4 font-light font-montserrat text-xl leading-8 tracking-widest">
+                    <span className="block mt-6 lg:mr-20 lg:ml-4 font-light font-montserrat text-xl leading-8 tracking-widest">
                         Explore Issaquah High FCCLA, where students lead, grow, and create lasting impact. Learn more and get involved!
                     </span>
                 </div>
-                <div className="w-1/2">
-                    <div className="rounded-[62px] max-w-[550px] max-h-[550px] overflow-clip">
+                <div className="mt-8 lg:mt-0 w-[80%] lg:w-1/2">
+                    <div className="lg:m-0 mx-auto rounded-[42px] lg:rounded-[62px] max-w-[550px] max-h-[550px] overflow-clip">
                         <ImageGallery
                             items={images}
                             showThumbnails={false}
@@ -106,45 +107,54 @@ function Landing({ lenis }: LandingProps) {
                     </div>
                 </div>
             </div>
-            <div className="flex flex-col justify-center items-center mt-20" ref={section1}>
-                <div className="flex w-full">
-                    <div className="ml-20 w-1/2">
-                        <img src="/imgs/landing/nationals.png" className="rounded-[62px] w-[550px] h-[550px] object-cover" alt="FCCLA Meeting" />
-                    </div>
-                    <div className="mt-8 w-1/2">
-                        <span className="font-museoSans font-semibold text-6xl leading-tight">
-                            So... What even is FCCLA?
-                        </span>
-                        <span className="block mt-6 mr-20 ml-4 font-light font-montserrat text-xl leading-8 tracking-widest">
-                            It’s a student-led organization focused on leadership, personal growth, and making a difference in your community!
-                        </span>
-                        <button className="bg-fcclared-100 hover:bg-fcclared-200 mt-10 ml-4 px-6 py-3 font-medium font-museoSans text-white transition-colors">
-                            LEARN MORE
-                        </button>
-                    </div>
-                </div>
-            </div>
-            <div className="flex flex-col justify-center items-center mt-20" ref={section2}>
-                <div className="flex w-full">
-                    <div className="mt-8 ml-24 w-1/2">
-                        <span className="font-museoSans font-semibold text-6xl leading-tight">
-                            FCCLA at <br /> Issaquah High
-                        </span>
-                        <span className="block mt-6 mr-20 ml-4 font-light font-montserrat text-xl leading-8 tracking-widest">
-                            Our chapter stands out with a passionate community of leaders dedicated to making a difference. We take pride in our volunteering projects, strong teamwork, and commitment to personal and community growth!
-                        </span>
-                        <button className="bg-fcclared-100 hover:bg-fcclared-200 mt-10 ml-4 px-6 py-3 font-medium font-museoSans text-white transition-colors">
-                            LEARN MORE
-                        </button>
-                    </div>
-                    <div className="w-1/2">
-                        <img src="/imgs/landing/volunteering.jpg" className="rounded-[62px] w-[550px] h-[550px] object-cover" alt="FCCLA Meeting" />
-                    </div>
-                </div>
-            </div>
-            <div className="flex flex-col justify-center items-center mt-20" ref={section3}>
-                <div className="flex flex-col items-center gap-4">
+
+            <div className="flex lg:flex-row flex-col justify-center items-center mt-20" ref={section1}>
+
+                <div className="order-1 lg:order-2 mt-8 w-[80%] lg:w-1/2">
                     <span className="font-museoSans font-semibold text-6xl leading-tight">
+                        So... What even is FCCLA?
+                    </span>
+                    <span className="block mt-6 lg:mr-20 lg:ml-4 w-auto font-light font-montserrat text-xl leading-8 tracking-widest">
+                        It’s a student-led organization focused on leadership, personal growth, and making a difference in your community!
+                    </span>
+                    <button className="bg-fcclared-100 hover:bg-fcclared-200 mt-10 ml-4 px-6 py-3 font-medium font-museoSans text-white transition-colors">
+                        LEARN MORE
+                    </button>
+                </div>
+
+                <div className="order-2 lg:order-1 mt-12 lg:mt-0 lg:ml-20 w-[80%] lg:w-1/2">
+                    <img
+                        src="/imgs/landing/nationals.png"
+                        className="mx-auto lg:mx-0 rounded-[55px] max-w-[100%] lg:max-w-[550px] max-h-[550px] object-cover"
+                        alt="FCCLA Meeting"
+                    />
+                </div>
+            </div>
+
+            <div className="flex lg:flex-row flex-col justify-center items-center mt-20" ref={section2}>
+                <div className="mt-8 lg:ml-24 w-[80%] lg:w-1/2">
+                    <span className="font-museoSans font-semibold text-6xl leading-tight">
+                        FCCLA at <br /> Issaquah High
+                    </span>
+                    <span className="block mt-6 lg:mr-20 lg:ml-4 font-light font-montserrat text-xl leading-8 tracking-widest">
+                        Our chapter stands out with a passionate community of leaders dedicated to making a difference. We take pride in our volunteering projects, strong teamwork, and commitment to personal and community growth!
+                    </span>
+                    <button className="bg-fcclared-100 hover:bg-fcclared-200 mt-10 ml-4 px-6 py-3 font-medium font-museoSans text-white transition-colors">
+                        LEARN MORE
+                    </button>
+                </div>
+                <div className="mt-12 lg:mt-0 w-[80%] lg:w-1/2">
+                    <img
+                        src="/imgs/landing/volunteering.jpg"
+                        className="mx-auto lg:mx-0 rounded-[55px] max-w-[100%] lg:max-w-[550px] max-h-[550px] object-cover"
+                        alt="FCCLA Meeting"
+                    />
+                </div>
+            </div>
+
+            <div className="flex lg:flex-row flex-col justify-center items-center mt-20" ref={section3}>
+                <div className="flex flex-col items-center gap-4 w-[80%] lg:w-1/2">
+                    <span className="font-museoSans font-semibold text-6xl text-center leading-tight">
                         Interested in joining?
                     </span>
                     <span className="block font-light font-montserrat text-center text-xl leading-8 tracking-widest">
