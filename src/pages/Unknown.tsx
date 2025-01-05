@@ -10,14 +10,14 @@ function Unknown() {
                     <title>Page Not Found | Issaquah FCCLA</title>
                 </Helmet>
             </HelmetProvider>
-            <div className="flex flex-col items-center w-full h-screen align-middle">
-                <span className="mt-36 font-extrabold font-museoSans text-[125px] lg:text-[250px] select-none">
+            <div className="flex h-screen w-full flex-col items-center align-middle">
+                <span className="mt-36 select-none font-museoSans text-[125px] font-extrabold lg:text-[250px]">
                     4
                     <span className="text-fcclared-100">0</span>
                     4
                 </span>
-                <span className="mt-46 font-museoSans text-2xl select-none">huh... how did you get here?</span>
-                <Link to="/" className="mt-10"><span className="font-museoSans text-2xl text-fcclared-100 hover:text-fcclared-200 transition-colors select-none">Click here to go home</span></Link>
+                <span className="mt-46 select-none font-museoSans text-2xl">huh... how did you get here?</span>
+                <Link to="/" className="mt-10"><span className="select-none font-museoSans text-2xl text-fcclared-100 transition-colors hover:text-fcclared-200">Click here to go home</span></Link>
             </div>
         </>
     )
