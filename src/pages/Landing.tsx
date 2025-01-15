@@ -4,6 +4,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger"
 import { useEffect, useRef } from "react"
 import { Helmet, HelmetProvider } from "react-helmet-async"
 import ImageGallery from "react-image-gallery"
+import { Link } from "react-router-dom"
 
 const images = [
     {
@@ -54,7 +55,7 @@ function Landing({ lenis }: LandingProps) {
                 return
             gsap.fromTo(
                 target,
-                { opacity: 0, y: 50 },
+                { opacity: 0, y: 75 },
                 {
                     opacity: 1,
                     y: 0,
@@ -122,9 +123,11 @@ function Landing({ lenis }: LandingProps) {
                     <span className="mt-6 block w-auto font-montserrat text-xl font-light leading-8 tracking-widest lg:ml-4 lg:mr-20">
                         It’s a student-led organization focused on leadership, personal growth, and making a difference in your community!
                     </span>
-                    <button className="ml-4 mt-10 bg-fcclared-100 px-6 py-3 font-museoSans font-medium text-white transition-colors hover:bg-fcclared-200">
-                        LEARN MORE
-                    </button>
+                    <Link to="/fccla">
+                        <button className="ml-4 mt-10 bg-fcclared-100 px-6 py-3 font-museoSans font-medium text-white transition-colors hover:bg-fcclared-200">
+                            LEARN MORE
+                        </button>
+                    </Link>
                 </div>
 
                 <div className="order-2 mt-12 w-4/5 lg:order-1 lg:ml-20 lg:mt-0 lg:w-1/2">
@@ -148,9 +151,11 @@ function Landing({ lenis }: LandingProps) {
                     <span className="mt-6 block font-montserrat text-xl font-light leading-8 tracking-widest lg:ml-4 lg:mr-20">
                         Our chapter stands out with a passionate community of leaders dedicated to making a difference. We take pride in our volunteering projects, strong teamwork, and commitment to personal and community growth!
                     </span>
-                    <button className="ml-4 mt-10 bg-fcclared-100 px-6 py-3 font-museoSans font-medium text-white transition-colors hover:bg-fcclared-200">
-                        LEARN MORE
-                    </button>
+                    <Link to="/about">
+                        <button className="ml-4 mt-10 bg-fcclared-100 px-6 py-3 font-museoSans font-medium text-white transition-colors hover:bg-fcclared-200">
+                            LEARN MORE
+                        </button>
+                    </Link>
                 </div>
                 <div className="mt-12 w-4/5 lg:mt-0 lg:w-1/2">
                     <img

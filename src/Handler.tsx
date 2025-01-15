@@ -1,6 +1,6 @@
 import { AnimatePresence } from "framer-motion"
 import Lenis from "lenis"
-import { useEffect, useState } from "react"
+import { useEffect, useMemo, useState } from "react"
 import { Route, Routes, useLocation } from "react-router-dom"
 
 import Footer from "./components/Footer"
@@ -25,20 +25,32 @@ function Handler() {
     const currentRoute = location.pathname
     const [isPageLoaded, setIsPageLoaded] = useState(false)
 
-    const lenis = new Lenis({
-        autoRaf: true,
-        smoothWheel: true,
-    })
+    const lenis = useMemo(() => {
+        return new Lenis({
+            autoRaf: true,
+            smoothWheel: true,
+        })
+    }, [])
+
+    lenis.stop()
 
     useEffect(() => {
         const handleLoad = () => {
             setTimeout(() => {
                 setIsPageLoaded(true)
+                lenis.start()
             }, 100)
         }
         window.addEventListener("load", handleLoad)
         return () => window.removeEventListener("load", handleLoad)
-    }, [])
+    }, [lenis])
+
+    useEffect(() => {
+        if (isPageLoaded) {
+            lenis.start()
+            lenis.scrollTo(0)
+        }
+    }, [currentRoute, isPageLoaded, lenis])
 
     if (!isPageLoaded && lenis instanceof Lenis) {
         return

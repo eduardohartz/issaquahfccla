@@ -65,7 +65,7 @@ function Navbar({ page }: { page: string }) {
                     <Link to="/officers" onClick={toggleMenu}><span className={`font-museoSans text-2xl uppercase ${page === "/officers" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}`}>Officers</span></Link>
                     <Link to="/supporters" onClick={toggleMenu}><span className={`font-museoSans text-2xl uppercase ${page === "/supporters" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}`}>Supporters</span></Link>
                     <Link to="/contact" onClick={toggleMenu}><span className={`font-museoSans text-2xl uppercase ${page === "/contact" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}`}>Contact</span></Link>
-                    <Link to="/contact" onClick={toggleMenu}>
+                    <Link to="/about#join" onClick={toggleMenu}>
                         <button className="bg-fcclared-100 px-6 py-3 font-museoSans font-medium text-white transition-colors hover:bg-fcclared-200">
                             JOIN NOW
                         </button>

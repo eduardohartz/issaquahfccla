@@ -6,14 +6,14 @@ function Footer() {
     return (
         <div className="relative z-10 mt-20 h-auto w-full bg-charcoal p-4 text-gray-300 shadow lg:h-64">
             {/* Main content columns */}
-            <div className="mb-6 mt-8 flex w-full flex-col justify-between lg:mb-0 lg:flex-row">
+            <div className="mb-6 mt-4 flex w-full flex-col justify-between lg:mb-0 lg:flex-row">
                 <div className="mb-8 flex w-full items-center justify-center lg:mb-0 lg:w-1/3">
                     <div className="flex w-full max-w-sm flex-col items-start gap-4 px-4 lg:ml-24 lg:px-0">
                         <span className="font-tabletGothic text-xl font-bold">
                             Issaquah High School FCCLA
                         </span>
                         <span className="font-montserrat leading-relaxed">
-                            Made for FCCLA Chapter Website STAR Event 2025.
+                            Made for 2025 FCCLA Chapter Website STAR Event.
                             You can find the required PDF files to the right
                         </span>
                     </div>
@@ -23,13 +23,23 @@ function Footer() {
                         <span className="font-tabletGothic text-xl font-bold">Required PDF Files</span>
                         <ul className="list-disc font-montserrat">
                             <li>
-                                <a href="/PIP.pdf" className="underline transition-colors hover:text-fcclared-100">
+                                <a href="/ProjectIdentificationPage.pdf" className="underline transition-colors hover:text-fcclared-100">
                                     Project Identification Page
                                 </a>
                             </li>
                             <li>
                                 <a href="/PPS.pdf" className="underline transition-colors hover:text-fcclared-100">
                                     Planning Process Summary Page
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/PPS.pdf" className="underline transition-colors hover:text-fcclared-100">
+                                    Evidence of Online Summary Form Submission
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/PPS.pdf" className="underline transition-colors hover:text-fcclared-100">
+                                    Works Cited
                                 </a>
                             </li>
                         </ul>
