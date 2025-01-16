@@ -1,3 +1,5 @@
+import { faEnvelope, faPhone, faUser } from "@fortawesome/free-solid-svg-icons"
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { Helmet, HelmetProvider } from "react-helmet-async"
 
 function Contact() {
@@ -18,6 +20,32 @@ function Contact() {
                     </span>
                 </div>
                 <img src="/imgs/issaquahhigh/building.webp" className="h-[350px] w-[90%] max-w-[1000px] rounded-3xl object-cover object-[50%_45%]" alt="FCCLA nationals 2024" />
+            </div>
+            <div className="mx-auto flex w-[90%] max-w-[650px] flex-col items-center justify-center gap-16">
+                <span className="block text-center font-montserrat text-xl font-light leading-8 tracking-widest">
+                    You can contact our chapter using the contact methods below. We'll get back to you as soon as possible!
+                </span>
+                <div className="flex flex-col gap-6 rounded-lg bg-greyscale-100 p-10">
+                    <div className="rounded-md bg-greyscale-200 p-4">
+                        <span className="block font-montserrat text-xl font-light leading-8 tracking-widest">
+                            <FontAwesomeIcon icon={faEnvelope} className="text-greyscale-800 mr-2" />
+                            contact@issaquahfccla.org
+                        </span>
+                    </div>
+                    <div className="rounded-md bg-greyscale-200 p-4">
+                        <span className="block text-center font-montserrat text-xl font-light leading-8 tracking-widest">
+                            <FontAwesomeIcon icon={faPhone} className="text-greyscale-800 mr-2" />
+                            (425) 837-6000
+                        </span>
+                    </div>
+                    <div className="rounded-md bg-greyscale-200 p-4">
+                        <span className="block text-center font-montserrat text-xl font-light leading-8 tracking-widest">
+                            <FontAwesomeIcon icon={faUser} className="text-greyscale-800 mr-2" />
+                            Advisor - Mrs. Orton
+                        </span>
+                    </div>
+
+                </div>
             </div>
         </>
     )
