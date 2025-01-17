@@ -1,6 +1,41 @@
+import { useEffect } from "react"
 import { Helmet, HelmetProvider } from "react-helmet-async"
+import { useLocation } from "react-router-dom"
 
 function About() {
+
+    const location = useLocation()
+
+    useEffect(() => {
+        if (location.hash === "#who") {
+            const helpsSection = document.getElementById("who")
+            if (!helpsSection)
+                return
+            const elementTop = helpsSection.getBoundingClientRect().top + window.scrollY
+            window.scrollTo({ top: elementTop - 120, behavior: "smooth" })
+        }
+        if (location.hash === "#what") {
+            const helpsSection = document.getElementById("what")
+            if (!helpsSection)
+                return
+            const elementTop = helpsSection.getBoundingClientRect().top + window.scrollY
+            window.scrollTo({ top: elementTop - 120, behavior: "smooth" })
+        }
+        if (location.hash === "#pow") {
+            const helpsSection = document.getElementById("pow")
+            if (!helpsSection)
+                return
+            const elementTop = helpsSection.getBoundingClientRect().top + window.scrollY
+            window.scrollTo({ top: elementTop - 120, behavior: "smooth" })
+        }
+        if (location.hash === "#join") {
+            window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" })
+            setTimeout(() => {
+                window.scrollTo({ top: document.body.scrollHeight + 300, behavior: "smooth" });
+            }, 100);
+        }
+    }, [location])
+
     return (
         <>
             <HelmetProvider>
@@ -8,58 +43,50 @@ function About() {
                     <title>About Us | Issaquah FCCLA</title>
                 </Helmet>
             </HelmetProvider>
-            <div className="mt-40 flex h-screen w-screen flex-col items-center gap-14">
-                <div className="flex w-[90%] flex-col items-center gap-4 lg:w-1/2">
-                    <span className="text-center font-museoSans text-6xl font-semibold leading-tight">
+            <div className="flex flex-col items-center gap-14 mt-40 w-screen h-screen">
+                <div className="flex flex-col items-center gap-4 w-[90%] lg:w-1/2">
+                    <span className="font-museoSans font-semibold text-6xl text-center leading-tight">
                         About our Chapter
                     </span>
-                    <span className="block text-center font-montserrat text-xl font-light leading-8 tracking-widest">
+                    <span className="block font-light font-montserrat text-center text-xl leading-8 tracking-widest">
                         Issaquah FCCLA is a nationally recognized chapter that has been making a positive impact in the Issaquah community for over 10 years. Learn more about our chapter below!
                     </span>
                 </div>
-                <img src="/imgs/ourchapter/volunteering.jpg" className="h-[350px] w-[90%] max-w-[1000px] rounded-3xl object-cover object-[50%_45%]" alt="FCCLA nationals 2024" />
+                <img src="/imgs/ourchapter/volunteering2.jpg" className="rounded-3xl w-[90%] max-w-[1000px] h-[350px] object-[50%_45%] object-cover" alt="FCCLA nationals 2024" />
             </div>
 
-            <div className="mx-auto flex w-[90%] max-w-[1000px] flex-col items-center justify-center gap-16">
+            <div className="flex flex-col justify-center items-center gap-16 mx-auto w-[90%] max-w-[1000px]">
 
-                <div className="flex flex-col gap-6">
-                    <span className="font-museoSans text-5xl font-semibold leading-tight">
+                <div className="flex flex-col gap-6" id="who">
+                    <span className="font-museoSans font-semibold text-5xl leading-tight">
                         Who we are
                     </span>
-                    <span className="block font-montserrat text-xl font-light leading-8 tracking-widest">
-                        FCCLA helps students connect classroom learning with real-world applications. FCCLA focuses on core skills like child development, sustainable living, career planning, and more! This is done through hands on projects and competitions. Not only that, FCCLA fosters leadership, teamwork, and community engagement by encouraging students to take active roles in their schools and communities.
+                    <span className="block font-light font-montserrat text-xl leading-8 tracking-widest">
+                        We are Issaquah FCCLA, a long standing, nationally recognized FCCLA chapter. Our chapter reflects the core FCCLA values by fostering hands on skills such as communication, teamwork, and critical thinking. Our members actively engage in service projects that help improve our local community, while also building on their own skills. With lots of awards, and a history of harboring leaders, our chapter stands out as a leader in promoting FCS education and FCCLA's mission.
                     </span>
                 </div>
-                <div className="flex flex-col gap-6">
-                    <span className="font-museoSans text-5xl font-semibold leading-tight">
+                <div className="flex flex-col gap-6" id="what">
+                    <span className="font-museoSans font-semibold text-5xl leading-tight">
                         What we do
                     </span>
-                    <span className="block font-montserrat text-xl font-light leading-8 tracking-widest">
-                        FCCLA is deeply rooted in Family and Consumer Sciences (FCS), which is a field dedicated to helping individuals develop practical skills that center on family, work, and community. FCS focuses on daily life skills, such as promoting well-being, building meaningful relationships, and managing resources. FCS helps people foster healthier life styles, and contribute to stronger families and communities.
+                    <span className="block font-light font-montserrat text-xl leading-8 tracking-widest">
+                        Our chapter has many activities, all of our daily meetings and events are planned by our dedicated officers. We host a lot of different events, including fundraisers, community service projects, and skill-building workshops that benefit both our members and in turn the Issaquah community. All of these events help our members gain valuable skills such as leadership, decision making, and creativity. Not only that, we help our members create passion projects to make a real impact on the community, as well as compete at regionals, state, and national FCCLA competitions.
                     </span>
                 </div>
-                <div className="flex flex-col gap-6">
-                    <span className="font-museoSans text-5xl font-semibold leading-tight">
-                        Why you will like us
-                    </span>
-                    <span className="block font-montserrat text-xl font-light leading-8 tracking-widest">
-                        FCCLA is deeply rooted in Family and Consumer Sciences (FCS), which is a field dedicated to helping individuals develop practical skills that center on family, work, and community. FCS focuses on daily life skills, such as promoting well-being, building meaningful relationships, and managing resources. FCS helps people foster healthier life styles, and contribute to stronger families and communities.
-                    </span>
-                </div>
-                <div className="flex flex-col gap-6">
-                    <span className="font-museoSans text-5xl font-semibold leading-tight">
+                <div className="flex flex-col gap-6" id="pow">
+                    <span className="font-museoSans font-semibold text-5xl leading-tight">
                         Our program of work (POW)
                     </span>
-                    <span className="block font-montserrat text-xl font-light leading-8 tracking-widest">
-                        FCCLA is deeply rooted in Family and Consumer Sciences (FCS), which is a field dedicated to helping individuals develop practical skills that center on family, work, and community. FCS focuses on daily life skills, such as promoting well-being, building meaningful relationships, and managing resources. FCS helps people foster healthier life styles, and contribute to stronger families and communities.
+                    <span className="block font-light font-montserrat text-xl leading-8 tracking-widest">
+                        TODO Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc posuere accumsan nunc, vitae bibendum risus molestie et. Maecenas iaculis convallis velit, id posuere tortor convallis non. Vivamus vehicula turpis nec elit consectetur blandit. Duis congue eleifend facilisis. Duis volutpat, ipsum at cursus aliquet, erat tortor ullamcorper enim, at efficitur nisl velit sed felis. Vestibulum vitae facilisis lacus. Nunc augue est, aliquet id pretium in, tincidunt ac risus.
                     </span>
                 </div>
-                <div className="flex flex-col gap-6">
-                    <span className="font-museoSans text-5xl font-semibold leading-tight">
+                <div className="flex flex-col gap-6" id="join">
+                    <span className="font-museoSans font-semibold text-5xl leading-tight">
                         How to join
                     </span>
-                    <span className="block font-montserrat text-xl font-light leading-8 tracking-widest">
-                        FCCLA is deeply rooted in Family and Consumer Sciences (FCS), which is a field dedicated to helping individuals develop practical skills that center on family, work, and community. FCS focuses on daily life skills, such as promoting well-being, building meaningful relationships, and managing resources. FCS helps people foster healthier life styles, and contribute to stronger families and communities.
+                    <span className="block font-light font-montserrat text-xl leading-8 tracking-widest">
+                        TODO Donec quis consequat nisl. Ut in erat at sem scelerisque fermentum. Suspendisse potenti. Nam non mi a sem lacinia congue ac et tortor. Fusce euismod maximus maximus. Quisque id lectus ac risus fringilla euismod. Duis id vulputate libero, eget sodales lacus. Etiam cursus pharetra suscipit. Pellentesque vestibulum faucibus lectus, ac scelerisque nunc lacinia sed. Duis suscipit lectus in nibh facilisis, at consectetur nibh dictum.
                     </span>
                 </div>
             </div>
