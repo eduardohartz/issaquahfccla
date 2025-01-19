@@ -29,10 +29,11 @@ function About() {
             window.scrollTo({ top: elementTop - 120, behavior: "smooth" })
         }
         if (location.hash === "#join") {
-            window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" })
-            setTimeout(() => {
-                window.scrollTo({ top: document.body.scrollHeight + 300, behavior: "smooth" });
-            }, 100);
+            const helpsSection = document.getElementById("join")
+            if (!helpsSection)
+                return
+            const elementTop = helpsSection.getBoundingClientRect().top + window.scrollY
+            window.scrollTo({ top: elementTop - 120, behavior: "smooth" })
         }
     }, [location])
 
@@ -86,7 +87,7 @@ function About() {
                         How to join
                     </span>
                     <span className="block font-light font-montserrat text-xl leading-8 tracking-widest">
-                        TODO Donec quis consequat nisl. Ut in erat at sem scelerisque fermentum. Suspendisse potenti. Nam non mi a sem lacinia congue ac et tortor. Fusce euismod maximus maximus. Quisque id lectus ac risus fringilla euismod. Duis id vulputate libero, eget sodales lacus. Etiam cursus pharetra suscipit. Pellentesque vestibulum faucibus lectus, ac scelerisque nunc lacinia sed. Duis suscipit lectus in nibh facilisis, at consectetur nibh dictum.
+                        Joining our chapter is very straight forward! To become an official member, there is a club fee of $20, plus you need an ASB membership, which is $65. While the official deadline to join and qualify for national recognition programs and competitions is November 1st, you’re welcome to join anytime throughout the year. To sign up, come to one of our Monday meetings (snacks provided!) after school and talk to Mrs. Orton, our advisor. Want to learn more about FCCLA? Visit our club fair booth at the start of the school year, attend our STAR Events workshop, or join us for FCCLA trivia. For updates and more insights into what we do, follow us on Instagram!
                     </span>
                 </div>
             </div>

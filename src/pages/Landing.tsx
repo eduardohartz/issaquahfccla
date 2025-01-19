@@ -174,9 +174,11 @@ function Landing({ lenis }: LandingProps) {
                     <span className="block font-light font-montserrat text-center text-xl leading-8 tracking-widest">
                         We are always looking for new members!
                     </span>
-                    <button className="bg-fcclared-100 hover:bg-fcclared-200 mt-2 px-6 py-3 w-fit font-medium font-museoSans text-white transition-colors">
-                        JOIN NOW
-                    </button>
+                    <Link to={"/about#join"}>
+                        <button className="bg-fcclared-100 hover:bg-fcclared-200 mt-2 px-6 py-3 w-fit font-medium font-museoSans text-white transition-colors">
+                            JOIN NOW
+                        </button>
+                    </Link>
                 </div>
             </div>
         </>
