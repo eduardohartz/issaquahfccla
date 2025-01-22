@@ -20,17 +20,18 @@ function Officers() {
                 <img src="/imgs/fccla/students.jpg" className="rounded-3xl w-[90%] max-w-[1000px] h-[350px] object-[50%_30%] object-cover" alt="FCCLA nationals 2024" />
             </div>
 
-            <div className="justify-items-center gap-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mx-auto max-w-[90%]">
-                <div className="flex flex-col gap-4 bg-greyscale-100 p-8 rounded-3xl max-w-[468px]">
+            <div className="justify-items-center gap-16 grid grid-cols-1 lg:grid-cols-2 mx-auto w-fit max-w-[90%]">
+                {/* ^ md:grid-cols-2 lg:grid-cols-3 */}
+                <div className="flex flex-col gap-4 bg-greyscale-100 p-8 rounded-3xl max-w-[525px]">
                     <img
                         src="/imgs/fccla/students.jpg"
-                        className="rounded-2xl w-full h-[350px] object-cover self-center"
+                        className="rounded-2xl w-full h-[550px] object-cover self-center"
                         alt="FCCLA nationals 2024"
                     />
-                    <span className="ml-2 font-museoSans font-semibold text-4xl leading-tight">
+                    <span className="my-2 ml-2 font-museoSans font-semibold text-3xl leading-tight">
                         President - Kaylene Forister
                     </span>
-                    <span className="block ml-2 font-light font-montserrat text-xl leading-8 tracking-widest">
+                    <span className="block ml-2 font-light font-montserrat text-lg leading-8 tracking-widest">
                         John Doe is a senior at Issaquah High School. He has been a member of FCCLA
                         for 3 years and has served as an officer for 2 years. John is passionate
                         about community service and has led numerous projects in the Issaquah
@@ -38,61 +39,61 @@ function Officers() {
                     </span>
                 </div>
 
-                <div className="flex flex-col gap-4 bg-greyscale-100 p-8 rounded-3xl max-w-[468px]">
+                <div className="flex flex-col gap-4 bg-greyscale-100 p-8 rounded-3xl max-w-[525px]">
                     <img
                         src="/imgs/fccla/students.jpg"
-                        className="rounded-2xl w-full h-[350px] object-cover self-center"
+                        className="rounded-2xl w-full h-[550px] object-cover self-center"
                         alt="FCCLA nationals 2024"
                     />
-                    <span className="ml-2 font-museoSans font-semibold text-4xl leading-tight">
+                    <span className="my-2 ml-2 font-museoSans font-semibold text-3xl leading-tight">
                         Vice President - Melissa Lee
                     </span>
-                    <span className="ml-2 font-museoSans font-semibold text-2xl leading-tight">
+                    <span className="ml-2 font-museoSans font-semibold text-xl leading-tight">
                         Responsabilities
                     </span>
-                    <span className="block ml-2 font-light font-montserrat text-xl leading-8 tracking-widest">
+                    <span className="block ml-2 font-light font-montserrat text-lg leading-8 tracking-widest">
                         As the FCCLA Vice President, my responsibilities include assisting the President in planning and leading meetings, creating presentations and projects to support our initiatives, and organizing fundraisers to support our goals. I also promote the club to encourage membership and ensure active participation, while keeping track of attendance to maintain engagement.
                     </span>
-                    <span className="ml-2 font-museoSans font-semibold text-2xl leading-tight">
+                    <span className="ml-2 font-museoSans font-semibold text-xl leading-tight">
                         FCCLA and career goals
                     </span>
-                    <span className="block ml-2 font-light font-montserrat text-xl leading-8 tracking-widest">
+                    <span className="block ml-2 font-light font-montserrat text-lg leading-8 tracking-widest">
                         My service goal is to actively engage in volunteering to make a direct and positive impact on my community, helping people in need and supporting meaningful causes. My career goal is to become a leader who guides and uplifts others, using my skills to create opportunities and improve lives. FCCLA will help me develop leadership abilities, communication skills, and hands-on experience in serving others, preparing me to make a difference both now and in my future career. Through this organization, I can grow as a leader and help people in meaningful and lasting ways.
                     </span>
                 </div>
 
-                <div className="flex flex-col gap-4 bg-greyscale-100 p-8 rounded-3xl max-w-[468px]">
+                <div className="flex flex-col gap-4 bg-greyscale-100 p-8 rounded-3xl max-w-[525px]">
                     <img
                         src="/imgs/fccla/students.jpg"
-                        className="rounded-2xl w-full h-[350px] object-cover self-center"
+                        className="rounded-2xl w-full h-[550px] object-cover self-center"
                         alt="FCCLA nationals 2024"
                     />
-                    <span className="ml-2 font-museoSans font-semibold text-4xl leading-tight">
+                    <span className="my-2 ml-2 font-museoSans font-semibold text-3xl leading-tight">
                         Treasurer - Aashi Puthran
                     </span>
-                    <span className="ml-2 font-museoSans font-semibold text-2xl leading-tight">
+                    <span className="ml-2 font-museoSans font-semibold text-xl leading-tight">
                         Responsabilities
                     </span>
-                    <span className="block ml-2 font-light font-montserrat text-xl leading-8 tracking-widest">
+                    <span className="block ml-2 font-light font-montserrat text-lg leading-8 tracking-widest">
                         As the treasurer, I help create & keep written communication for the club. I am also responsible for getting & completing fundraising requests to the bookkeeper. Lastly, I handle anything that has to do with money for our club.                    </span>
-                    <span className="ml-2 font-museoSans font-semibold text-2xl leading-tight">
+                    <span className="ml-2 font-museoSans font-semibold text-xl leading-tight">
                         FCCLA and career goals
                     </span>
-                    <span className="block ml-2 font-light font-montserrat text-xl leading-8 tracking-widest">
+                    <span className="block ml-2 font-light font-montserrat text-lg leading-8 tracking-widest">
                         Being a part of FCCLA, I would like to strengthen my leadership, communication, and decision-making skills. I hope to gain some valuable experience and knowledge for a variety of things that I can use in my future. Learning about different skills now will help me to be more successful professionally and personally later on. I can use what I know and apply it to different scenarios and situations.
                     </span>
                 </div>
 
-                <div className="flex flex-col gap-4 bg-greyscale-100 p-8 rounded-3xl max-w-[468px]">
+                <div className="flex flex-col gap-4 bg-greyscale-100 p-8 rounded-3xl max-w-[525px]">
                     <img
                         src="/imgs/fccla/students.jpg"
-                        className="rounded-2xl w-full h-[350px] object-cover self-center"
+                        className="rounded-2xl w-full h-[550px] object-cover self-center"
                         alt="FCCLA nationals 2024"
                     />
-                    <span className="ml-2 font-museoSans font-semibold text-4xl leading-tight">
+                    <span className="my-2 ml-2 font-museoSans font-semibold text-3xl leading-tight">
                         Secretary - Sean Pawelczyk
                     </span>
-                    <span className="block ml-2 font-light font-montserrat text-xl leading-8 tracking-widest">
+                    <span className="block ml-2 font-light font-montserrat text-lg leading-8 tracking-widest">
                         John Doe is a senior at Issaquah High School. He has been a member of FCCLA
                         for 3 years and has served as an officer for 2 years. John is passionate
                         about community service and has led numerous projects in the Issaquah
@@ -100,42 +101,50 @@ function Officers() {
                     </span>
                 </div>
 
-                <div className="flex flex-col gap-4 bg-greyscale-100 p-8 rounded-3xl max-w-[468px]">
+                <div className="flex flex-col gap-4 bg-greyscale-100 p-8 rounded-3xl max-w-[525px]">
                     <img
-                        src="/imgs/fccla/students.jpg"
-                        className="rounded-2xl w-full h-[350px] object-cover self-center"
+                        src="/imgs/ourchapter/officers/LucyJones.jpg"
+                        className="rounded-2xl w-full h-[550px] object-cover self-center"
                         alt="FCCLA nationals 2024"
                     />
-                    <span className="ml-2 font-museoSans font-semibold text-4xl leading-tight">
-                        Director of Comm. Service - Lucy Jones
+                    <span className="my-2 ml-2 font-museoSans font-semibold text-3xl leading-tight">
+                        Dir. of Community Service - Lucy Jones
                     </span>
-                    <span className="block ml-2 font-light font-montserrat text-xl leading-8 tracking-widest">
-                        John Doe is a senior at Issaquah High School. He has been a member of FCCLA
-                        for 3 years and has served as an officer for 2 years. John is passionate
-                        about community service and has led numerous projects in the Issaquah
-                        community.
+                    <span className="ml-2 font-museoSans font-semibold text-xl leading-tight">
+                        Responsabilities
+                    </span>
+                    <span className="block ml-2 font-light font-montserrat text-lg leading-8 tracking-widest">
+                        I help organize community service events.
+                    </span>
+                    <span className="ml-2 font-museoSans font-semibold text-xl leading-tight">
+                        FCCLA and career goals
+                    </span>
+                    <span className="block ml-2 font-light font-montserrat text-lg leading-8 tracking-widest">
+                        I don't know exactly what I plan to do with my life, but I hope FCCLA will help me figure that out. I like to participate in community service because it makes me feel good.
                     </span>
                 </div>
 
-                <div className="flex flex-col gap-4 bg-greyscale-100 p-8 rounded-3xl max-w-[468px]">
+                <div className="flex flex-col gap-4 bg-greyscale-100 p-8 rounded-3xl max-w-[525px]">
                     <img
                         src="/imgs/ourchapter/officers/JacobForister.png"
-                        className="rounded-2xl w-full h-[350px] object-[50%_20%] object-cover self-center"
+                        className="rounded-2xl w-full h-[550px] object-[50%_20%] object-cover self-center"
                         alt="Director of Public Relations - Jacob Forister"
                     />
-                    <span className="ml-2 font-museoSans font-semibold text-4xl leading-tight">
-                        Director of Public Relations - Jacob Forister
+                    <span className="my-2 ml-2 font-museoSans font-semibold text-3xl leading-tight">
+                        Dir. of PR - Jacob Forister
                     </span>
-                    <span className="ml-2 font-museoSans font-semibold text-2xl leading-tight">
+                    <span className="ml-2 font-museoSans font-semibold text-xl leading-tight">
                         Responsabilities
                     </span>
-                    <span className="block ml-2 font-light font-montserrat text-xl leading-8 tracking-widest">
-                        Most of my responsibilities revolve around public outreach through the management of the social media account (Instagram), creating posts and ads as well as direct outreach with others. If another officer(s) are absent for the day, I may need to oversee the club meeting.                    </span>
-                    <span className="ml-2 font-museoSans font-semibold text-2xl leading-tight">
+                    <span className="block ml-2 font-light font-montserrat text-lg leading-8 tracking-widest">
+                        Most of my responsibilities revolve around public outreach through the management of the social media account (Instagram), creating posts and ads as well as direct outreach with others. If another officer(s) are absent for the day, I may need to oversee the club meeting.
+                    </span>
+                    <span className="ml-2 font-museoSans font-semibold text-xl leading-tight">
                         FCCLA and career goals
                     </span>
-                    <span className="block ml-2 font-light font-montserrat text-xl leading-8 tracking-widest">
-                        FCCLA is a great opportunity to display leadership skills while benefitting the community around you. I hope to grow my leadership skills as well as challenge myself to build new skills around my desired career path.                    </span>
+                    <span className="block ml-2 font-light font-montserrat text-lg leading-8 tracking-widest">
+                        FCCLA is a great opportunity to display leadership skills while benefitting the community around you. I hope to grow my leadership skills as well as challenge myself to build new skills around my desired career path.
+                    </span>
                 </div>
             </div>
         </>
