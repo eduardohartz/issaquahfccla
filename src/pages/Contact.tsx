@@ -1,15 +1,10 @@
 import { faEnvelope, faPhone, faUser } from "@fortawesome/free-solid-svg-icons"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
-import { Helmet, HelmetProvider } from "react-helmet-async"
 
 function Contact() {
     return (
         <>
-            <HelmetProvider>
-                <Helmet>
-                    <title>Contact Us | Issaquah FCCLA</title>
-                </Helmet>
-            </HelmetProvider>
+            <title>Contact Us | Issaquah FCCLA</title>
             <div className="flex flex-col items-center gap-14 mt-40 w-screen h-screen">
                 <div className="flex flex-col items-center gap-4 w-[90%] lg:w-1/2">
                     <span className="font-museoSans font-semibold text-6xl text-center leading-tight">

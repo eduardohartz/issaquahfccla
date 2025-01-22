@@ -1,13 +1,8 @@
-import { Helmet, HelmetProvider } from "react-helmet-async"
 
 function Officers() {
     return (
         <>
-            <HelmetProvider>
-                <Helmet>
-                    <title>Chapter Officers | Issaquah FCCLA</title>
-                </Helmet>
-            </HelmetProvider>
+            <title>Chapter Officers | Issaquah FCCLA</title>
             <div className="flex flex-col items-center gap-14 mt-40 w-screen h-screen">
                 <div className="flex flex-col items-center gap-4 w-[90%] lg:w-1/2">
                     <span className="font-museoSans font-semibold text-6xl text-center leading-tight">

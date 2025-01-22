@@ -2,7 +2,6 @@ import type Lenis from "lenis"
 import { gsap } from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
 import { useEffect, useRef } from "react"
-import { Helmet, HelmetProvider } from "react-helmet-async"
 import ImageGallery from "react-image-gallery"
 import { Link } from "react-router-dom"
 
@@ -79,12 +78,7 @@ function Landing({ lenis }: LandingProps) {
 
     return (
         <>
-            <HelmetProvider>
-                <Helmet>
-                    <title>Home | Issaquah FCCLA</title>
-                </Helmet>
-            </HelmetProvider>
-
+            <title>Home | Issaquah FCCLA</title>
             <div className="flex lg:flex-row flex-col justify-between items-center mt-32 lg:mt-10 w-screen h-screen">
                 <div className="lg:ml-24 w-4/5 lg:w-1/2 h-[500px]" ref={titleLoad}>
                     <span className="font-museoSans font-semibold text-5xl lg:text-6xl leading-tight lg:leading-tight">
