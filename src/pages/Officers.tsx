@@ -129,7 +129,7 @@ function Officers() {
                 <div className="flex max-w-[525px] flex-col gap-4 rounded-3xl bg-greyscale-100 p-8">
                     <img
                         src="/assets/imgs/ourchapter/officers/JacobForister.png"
-                        className="h-[550px] w-full self-center rounded-2xl object-cover object-[50%_20%]"
+                        className="lg:h-[525px] md:h-[450px] h-[350px] w-full self-center rounded-2xl object-cover object-[50%_20%]"
                         alt="IHS Chapter Officerr"
                     />
                     <span className="my-2 ml-2 font-museo-sans text-3xl font-semibold leading-tight">

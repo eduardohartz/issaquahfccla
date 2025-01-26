@@ -79,31 +79,33 @@ function Landing({ lenis }: LandingProps) {
     return (
         <>
             <title>Home | Issaquah FCCLA</title>
-            <div className="mt-32 flex h-screen w-screen flex-col items-center justify-between lg:mt-10 lg:flex-row">
-                <div className="h-[500px] w-4/5 lg:ml-24 lg:w-1/2" ref={titleLoad}>
-                    <span className="font-museo-sans text-5xl font-semibold leading-tight lg:text-6xl lg:leading-tight">
-                        Issaquah High School FCCLA Chapter
-                        {" "}
-                        <br />
-                        {" "}
-                        Website
-                    </span>
-                    <span className="mt-6 block font-montserrat text-xl font-light leading-8 tracking-widest lg:ml-4 lg:mr-20">
-                        Explore Issaquah High FCCLA, where students lead, grow, and create lasting impact. Learn more and get involved!
-                    </span>
-                </div>
-                <div className="mt-8 w-4/5 lg:mt-0 lg:w-1/2">
-                    <div className="mx-auto max-h-[550px] max-w-[550px] overflow-clip rounded-[42px] lg:m-0 lg:rounded-[62px]">
-                        <ImageGallery
-                            items={images}
-                            showThumbnails={false}
-                            showFullscreenButton={false}
-                            showPlayButton={false}
-                            showBullets={true}
-                            autoPlay={true}
-                            showNav={false}
-                            showIndex={false}
-                        />
+            <div className="w-full justify-center flex">
+                <div className="mt-32 lg:mt-0 flex h-screen w-full flex-col items-center justify-center xl:mt-10 lg:flex-row lg:max-w-[85%] max-w-[95%]">
+                    <div className="h-[500px] w-4/5 lg:w-1/2" ref={titleLoad}>
+                        <span className="font-museo-sans text-5xl font-semibold leading-tight lg:text-6xl lg:leading-tight">
+                            Issaquah High School FCCLA Chapter
+                            {" "}
+                            <br />
+                            {" "}
+                            Website
+                        </span>
+                        <span className="mt-6 block font-montserrat text-xl font-light leading-8 tracking-widest lg:ml-4 lg:mr-6">
+                            Explore Issaquah High FCCLA, where students lead, grow, and create lasting impact. Learn more and get involved!
+                        </span>
+                    </div>
+                    <div className="mt-8 w-4/5 lg:mt-0 lg:w-1/2 flex lg:justify-end justify-center">
+                        <div className="max-h-[550px] max-w-[550px] overflow-clip rounded-[42px] lg:rounded-[62px]">
+                            <ImageGallery
+                                items={images}
+                                showThumbnails={false}
+                                showFullscreenButton={false}
+                                showPlayButton={false}
+                                showBullets={true}
+                                autoPlay={true}
+                                showNav={false}
+                                showIndex={false}
+                            />
+                        </div>
                     </div>
                 </div>
             </div>

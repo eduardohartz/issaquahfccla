@@ -89,7 +89,7 @@ function About() {
                     <span className="font-museo-sans text-5xl font-semibold leading-tight">
                         Our activities calendar
                     </span>
-                    <iframe src="https://calendar.google.com/calendar/embed?src=l9295di59jgvf82ufu5gunv4ts%40group.calendar.google.com&ctz=America%2FLos_Angeles" height="600" className="w-full outline-hidden"></iframe>
+                    <iframe src="https://calendar.google.com/calendar/embed?src=l9295di59jgvf82ufu5gunv4ts%40group.calendar.google.com&ctz=America%2FLos_Angeles" height="600" className="w-full outline-hidden rounded-lg"></iframe>
                 </div>
             </div>
         </>
