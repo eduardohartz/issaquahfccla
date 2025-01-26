@@ -81,7 +81,7 @@ function Landing({ lenis }: LandingProps) {
             <title>Home | Issaquah FCCLA</title>
             <div className="mt-32 flex h-screen w-screen flex-col items-center justify-between lg:mt-10 lg:flex-row">
                 <div className="h-[500px] w-4/5 lg:ml-24 lg:w-1/2" ref={titleLoad}>
-                    <span className="font-museoSans text-5xl font-semibold leading-tight lg:text-6xl lg:leading-tight">
+                    <span className="font-museo-sans text-5xl font-semibold leading-tight lg:text-6xl lg:leading-tight">
                         Issaquah High School FCCLA Chapter
                         {" "}
                         <br />
@@ -111,14 +111,14 @@ function Landing({ lenis }: LandingProps) {
             <div className="mt-20 flex flex-col items-center justify-center lg:flex-row" ref={section1}>
 
                 <div className="order-1 mt-8 w-4/5 lg:order-2 lg:w-1/2">
-                    <span className="font-museoSans text-6xl font-semibold leading-tight">
+                    <span className="font-museo-sans text-6xl font-semibold leading-tight">
                         So... What even is FCCLA?
                     </span>
                     <span className="mt-6 block w-auto font-montserrat text-xl font-light leading-8 tracking-widest lg:ml-4 lg:mr-20">
                         It’s a student-led organization focused on leadership, personal growth, and making a difference in your community!
                     </span>
                     <Link to="/fccla">
-                        <button className="ml-4 mt-10 bg-fcclared-100 px-6 py-3 font-museoSans font-medium text-white transition-colors hover:bg-fcclared-200">
+                        <button className="ml-4 mt-10 bg-fcclared-100 px-6 py-3 font-museo-sans font-medium text-white transition-colors hover:bg-fcclared-200">
                             LEARN MORE
                         </button>
                     </Link>
@@ -135,7 +135,7 @@ function Landing({ lenis }: LandingProps) {
 
             <div className="mt-20 flex flex-col items-center justify-center lg:flex-row" ref={section2}>
                 <div className="mt-8 w-4/5 lg:ml-24 lg:w-1/2">
-                    <span className="font-museoSans text-6xl font-semibold leading-tight">
+                    <span className="font-museo-sans text-6xl font-semibold leading-tight">
                         FCCLA at
                         {" "}
                         <br />
@@ -146,7 +146,7 @@ function Landing({ lenis }: LandingProps) {
                         Our chapter stands out with a passionate community of leaders dedicated to making a difference. We take pride in our volunteering projects, strong teamwork, and commitment to personal and community growth!
                     </span>
                     <Link to="/about">
-                        <button className="ml-4 mt-10 bg-fcclared-100 px-6 py-3 font-museoSans font-medium text-white transition-colors hover:bg-fcclared-200">
+                        <button className="ml-4 mt-10 bg-fcclared-100 px-6 py-3 font-museo-sans font-medium text-white transition-colors hover:bg-fcclared-200">
                             LEARN MORE
                         </button>
                     </Link>
@@ -162,14 +162,14 @@ function Landing({ lenis }: LandingProps) {
 
             <div className="mt-20 flex flex-col items-center justify-center lg:flex-row" ref={section3}>
                 <div className="flex w-4/5 flex-col items-center gap-4 lg:w-1/2">
-                    <span className="text-center font-museoSans text-6xl font-semibold leading-tight">
+                    <span className="text-center font-museo-sans text-6xl font-semibold leading-tight">
                         Interested in joining?
                     </span>
                     <span className="block text-center font-montserrat text-xl font-light leading-8 tracking-widest">
                         We are always looking for new members!
                     </span>
                     <Link to="/about#join">
-                        <button className="mt-2 w-fit bg-fcclared-100 px-6 py-3 font-museoSans font-medium text-white transition-colors hover:bg-fcclared-200">
+                        <button className="mt-2 w-fit bg-fcclared-100 px-6 py-3 font-museo-sans font-medium text-white transition-colors hover:bg-fcclared-200">
                             JOIN NOW
                         </button>
                     </Link>

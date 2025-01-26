@@ -4,7 +4,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 
 function Footer() {
     return (
-        <div className="relative z-10 mt-20 h-auto w-full bg-charcoal p-4 text-gray-300 shadow lg:h-64">
+        <div className="relative z-10 mt-20 h-auto w-full bg-charcoal p-4 text-gray-300 shadow-sm lg:h-64">
             {/* Main content columns */}
             <div className="mb-6 mt-4 flex w-full flex-col justify-between lg:mb-0 lg:flex-row">
                 <div className="mb-8 flex w-full items-center justify-center lg:mb-0 lg:w-1/3">

@@ -4,7 +4,7 @@ function Awards() {
             <title>Chapter Awards | Issaquah FCCLA</title>
             <div className="mt-40 flex h-screen w-screen flex-col items-center gap-14">
                 <div className="flex w-[90%] flex-col items-center gap-4 lg:w-1/2">
-                    <span className="text-center font-museoSans text-6xl font-semibold leading-tight">
+                    <span className="text-center font-museo-sans text-6xl font-semibold leading-tight">
                         Chapter Awards
                     </span>
                     <span className="block text-center font-montserrat text-xl font-light leading-8 tracking-widest">

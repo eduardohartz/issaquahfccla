@@ -4,7 +4,7 @@ function Officers() {
             <title>Chapter Officers | Issaquah FCCLA</title>
             <div className="mt-40 flex h-screen w-screen flex-col items-center gap-14">
                 <div className="flex w-[90%] flex-col items-center gap-4 lg:w-1/2">
-                    <span className="text-center font-museoSans text-6xl font-semibold leading-tight">
+                    <span className="text-center font-museo-sans text-6xl font-semibold leading-tight">
                         Chapter Officers
                     </span>
                     <span className="block text-center font-montserrat text-xl font-light leading-8 tracking-widest">
@@ -22,16 +22,16 @@ function Officers() {
                         className="h-[550px] w-full self-center rounded-2xl object-cover"
                         alt="IHS Chapter Officer"
                     />
-                    <span className="my-2 ml-2 font-museoSans text-3xl font-semibold leading-tight">
+                    <span className="my-2 ml-2 font-museo-sans text-3xl font-semibold leading-tight">
                         President - Kaylene Forister
                     </span>
-                    <span className="ml-2 font-museoSans text-xl font-semibold leading-tight">
+                    <span className="ml-2 font-museo-sans text-xl font-semibold leading-tight">
                         Responsabilities
                     </span>
                     <span className="ml-2 block font-montserrat text-lg font-light leading-8 tracking-widest">
                         Creating the club agenda by providing event updates for everyone, creating club-wide activities, and distributing tasks amongst other members of leadership. I also handle part of the bureaucracy of school forms and communication.
                     </span>
-                    <span className="ml-2 font-museoSans text-xl font-semibold leading-tight">
+                    <span className="ml-2 font-museo-sans text-xl font-semibold leading-tight">
                         FCCLA and career goals
                     </span>
                     <span className="ml-2 block font-montserrat text-lg font-light leading-8 tracking-widest">
@@ -45,16 +45,16 @@ function Officers() {
                         className="h-[550px] w-full self-center rounded-2xl object-cover"
                         alt="IHS Chapter Officer"
                     />
-                    <span className="my-2 ml-2 font-museoSans text-3xl font-semibold leading-tight">
+                    <span className="my-2 ml-2 font-museo-sans text-3xl font-semibold leading-tight">
                         Vice President - Melissa Lee
                     </span>
-                    <span className="ml-2 font-museoSans text-xl font-semibold leading-tight">
+                    <span className="ml-2 font-museo-sans text-xl font-semibold leading-tight">
                         Responsabilities
                     </span>
                     <span className="ml-2 block font-montserrat text-lg font-light leading-8 tracking-widest">
                         As the FCCLA Vice President, my responsibilities include assisting the President in planning and leading meetings, creating presentations and projects to support our initiatives, and organizing fundraisers to support our goals. I also promote the club to encourage membership and ensure active participation, while keeping track of attendance to maintain engagement.
                     </span>
-                    <span className="ml-2 font-museoSans text-xl font-semibold leading-tight">
+                    <span className="ml-2 font-museo-sans text-xl font-semibold leading-tight">
                         FCCLA and career goals
                     </span>
                     <span className="ml-2 block font-montserrat text-lg font-light leading-8 tracking-widest">
@@ -68,17 +68,17 @@ function Officers() {
                         className="h-[550px] w-full self-center rounded-2xl object-cover"
                         alt="IHS Chapter Officer"
                     />
-                    <span className="my-2 ml-2 font-museoSans text-3xl font-semibold leading-tight">
+                    <span className="my-2 ml-2 font-museo-sans text-3xl font-semibold leading-tight">
                         Treasurer - Aashi Puthran
                     </span>
-                    <span className="ml-2 font-museoSans text-xl font-semibold leading-tight">
+                    <span className="ml-2 font-museo-sans text-xl font-semibold leading-tight">
                         Responsabilities
                     </span>
                     <span className="ml-2 block font-montserrat text-lg font-light leading-8 tracking-widest">
                         As the treasurer, I help create & keep written communication for the club. I am also responsible for getting & completing fundraising requests to the bookkeeper. Lastly, I handle anything that has to do with money for our club.
                         {" "}
                     </span>
-                    <span className="ml-2 font-museoSans text-xl font-semibold leading-tight">
+                    <span className="ml-2 font-museo-sans text-xl font-semibold leading-tight">
                         FCCLA and career goals
                     </span>
                     <span className="ml-2 block font-montserrat text-lg font-light leading-8 tracking-widest">
@@ -92,7 +92,7 @@ function Officers() {
                         className="h-[550px] w-full self-center rounded-2xl object-cover"
                         alt="IHS Chapter Officer"
                     />
-                    <span className="my-2 ml-2 font-museoSans text-3xl font-semibold leading-tight">
+                    <span className="my-2 ml-2 font-museo-sans text-3xl font-semibold leading-tight">
                         Secretary - Sean Pawelczyk
                     </span>
                     <span className="ml-2 block font-montserrat text-lg font-light leading-8 tracking-widest">
@@ -109,16 +109,16 @@ function Officers() {
                         className="h-[550px] w-full self-center rounded-2xl object-cover"
                         alt="IHS Chapter Officer"
                     />
-                    <span className="my-2 ml-2 font-museoSans text-3xl font-semibold leading-tight">
+                    <span className="my-2 ml-2 font-museo-sans text-3xl font-semibold leading-tight">
                         Dir. of Community Service - Lucy Jones
                     </span>
-                    <span className="ml-2 font-museoSans text-xl font-semibold leading-tight">
+                    <span className="ml-2 font-museo-sans text-xl font-semibold leading-tight">
                         Responsabilities
                     </span>
                     <span className="ml-2 block font-montserrat text-lg font-light leading-8 tracking-widest">
                         I help organize community service events.
                     </span>
-                    <span className="ml-2 font-museoSans text-xl font-semibold leading-tight">
+                    <span className="ml-2 font-museo-sans text-xl font-semibold leading-tight">
                         FCCLA and career goals
                     </span>
                     <span className="ml-2 block font-montserrat text-lg font-light leading-8 tracking-widest">
@@ -132,16 +132,16 @@ function Officers() {
                         className="h-[550px] w-full self-center rounded-2xl object-cover object-[50%_20%]"
                         alt="IHS Chapter Officerr"
                     />
-                    <span className="my-2 ml-2 font-museoSans text-3xl font-semibold leading-tight">
+                    <span className="my-2 ml-2 font-museo-sans text-3xl font-semibold leading-tight">
                         Dir. of PR - Jacob Forister
                     </span>
-                    <span className="ml-2 font-museoSans text-xl font-semibold leading-tight">
+                    <span className="ml-2 font-museo-sans text-xl font-semibold leading-tight">
                         Responsabilities
                     </span>
                     <span className="ml-2 block font-montserrat text-lg font-light leading-8 tracking-widest">
                         Most of my responsibilities revolve around public outreach through the management of the social media account (Instagram), creating posts and ads as well as direct outreach with others. If another officer(s) are absent for the day, I may need to oversee the club meeting.
                     </span>
-                    <span className="ml-2 font-museoSans text-xl font-semibold leading-tight">
+                    <span className="ml-2 font-museo-sans text-xl font-semibold leading-tight">
                         FCCLA and career goals
                     </span>
                     <span className="ml-2 block font-montserrat text-lg font-light leading-8 tracking-widest">

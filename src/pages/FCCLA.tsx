@@ -31,7 +31,7 @@ function FCCLA() {
             <title>What is FCCLA | Issaquah FCCLA</title>
             <div className="mt-40 flex h-screen w-screen flex-col items-center gap-14">
                 <div className="flex w-[90%] flex-col items-center gap-4 lg:w-1/2">
-                    <span className="text-center font-museoSans text-6xl font-semibold leading-tight">
+                    <span className="text-center font-museo-sans text-6xl font-semibold leading-tight">
                         What is FCCLA
                     </span>
                     <span className="block text-center font-montserrat text-xl font-light leading-8 tracking-widest">
@@ -44,7 +44,7 @@ function FCCLA() {
             <div className="mx-auto flex w-[90%] max-w-[1000px] flex-col items-center justify-center gap-16">
 
                 <div className="flex flex-col gap-6" id="desc">
-                    <span className="font-museoSans text-5xl font-semibold leading-tight">
+                    <span className="font-museo-sans text-5xl font-semibold leading-tight">
                         What FCCLA does
                     </span>
                     <span className="block font-montserrat text-xl font-light leading-8 tracking-widest">
@@ -52,7 +52,7 @@ function FCCLA() {
                     </span>
                 </div>
                 <div className="flex flex-col gap-6" id="fcs">
-                    <span className="font-museoSans text-5xl font-semibold leading-tight">
+                    <span className="font-museo-sans text-5xl font-semibold leading-tight">
                         Family and Consumer Sciences
                     </span>
                     <span className="block font-montserrat text-xl font-light leading-8 tracking-widest">
@@ -60,7 +60,7 @@ function FCCLA() {
                     </span>
                 </div>
                 <div className="flex flex-col gap-6" id="benefits">
-                    <span className="font-museoSans text-5xl font-semibold leading-tight">
+                    <span className="font-museo-sans text-5xl font-semibold leading-tight">
                         How FCCLA Helps
                         {" "}
                         <b className="underline">YOU</b>
@@ -70,7 +70,7 @@ function FCCLA() {
                     </span>
                 </div>
                 <Link to="/about#join">
-                    <button className="bg-fcclared-100 px-6 py-3 font-museoSans font-medium text-white transition-colors hover:bg-fcclared-200">
+                    <button className="bg-fcclared-100 px-6 py-3 font-museo-sans font-medium text-white transition-colors hover:bg-fcclared-200">
                         LEARN HOW TO JOIN
                     </button>
                 </Link>

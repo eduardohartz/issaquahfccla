@@ -41,7 +41,7 @@ function About() {
             <title>About Us | Issaquah FCCLA</title>
             <div className="mt-40 flex h-screen w-screen flex-col items-center gap-14">
                 <div className="flex w-[90%] flex-col items-center gap-4 lg:w-1/2">
-                    <span className="text-center font-museoSans text-6xl font-semibold leading-tight">
+                    <span className="text-center font-museo-sans text-6xl font-semibold leading-tight">
                         About our Chapter
                     </span>
                     <span className="block text-center font-montserrat text-xl font-light leading-8 tracking-widest">
@@ -54,7 +54,7 @@ function About() {
             <div className="mx-auto flex w-[90%] max-w-[1000px] flex-col items-center justify-center gap-16">
 
                 <div className="flex flex-col gap-6" id="who">
-                    <span className="font-museoSans text-5xl font-semibold leading-tight">
+                    <span className="font-museo-sans text-5xl font-semibold leading-tight">
                         Who we are
                     </span>
                     <span className="block font-montserrat text-xl font-light leading-8 tracking-widest">
@@ -62,7 +62,7 @@ function About() {
                     </span>
                 </div>
                 <div className="flex flex-col gap-6" id="what">
-                    <span className="font-museoSans text-5xl font-semibold leading-tight">
+                    <span className="font-museo-sans text-5xl font-semibold leading-tight">
                         What we do
                     </span>
                     <span className="block font-montserrat text-xl font-light leading-8 tracking-widest">
@@ -70,7 +70,7 @@ function About() {
                     </span>
                 </div>
                 <div className="flex flex-col gap-6" id="pow">
-                    <span className="font-museoSans text-5xl font-semibold leading-tight">
+                    <span className="font-museo-sans text-5xl font-semibold leading-tight">
                         Our program of work (POW)
                     </span>
                     <span className="block font-montserrat text-xl font-light leading-8 tracking-widest">
@@ -78,7 +78,7 @@ function About() {
                     </span>
                 </div>
                 <div className="flex flex-col gap-6" id="join">
-                    <span className="font-museoSans text-5xl font-semibold leading-tight">
+                    <span className="font-museo-sans text-5xl font-semibold leading-tight">
                         How to join
                     </span>
                     <span className="block font-montserrat text-xl font-light leading-8 tracking-widest">
@@ -86,10 +86,10 @@ function About() {
                     </span>
                 </div>
                 <div className="flex w-full flex-col gap-6" id="join">
-                    <span className="font-museoSans text-5xl font-semibold leading-tight">
+                    <span className="font-museo-sans text-5xl font-semibold leading-tight">
                         Our activities calendar
                     </span>
-                    <iframe src="https://calendar.google.com/calendar/embed?src=l9295di59jgvf82ufu5gunv4ts%40group.calendar.google.com&ctz=America%2FLos_Angeles" height="600" className="w-full outline-none"></iframe>
+                    <iframe src="https://calendar.google.com/calendar/embed?src=l9295di59jgvf82ufu5gunv4ts%40group.calendar.google.com&ctz=America%2FLos_Angeles" height="600" className="w-full outline-hidden"></iframe>
                 </div>
             </div>
         </>
