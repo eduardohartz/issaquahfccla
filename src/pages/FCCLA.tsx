@@ -70,7 +70,7 @@ function FCCLA() {
                     </span>
                 </div>
                 <Link to="/about#join">
-                    <button className="bg-fcclared-100 px-6 py-3 font-museo-sans font-medium text-white transition-colors hover:bg-fcclared-200">
+                    <button className="bg-fcclared-100 px-6 py-3 font-museo-sans font-medium text-white transition-colors hover:bg-fcclared-200 hover:cursor-pointer">
                         LEARN HOW TO JOIN
                     </button>
                 </Link>

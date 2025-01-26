@@ -11,7 +11,7 @@ function Unknown() {
                     <span className="text-fcclared-100">0</span>
                     4
                 </span>
-                <span className="mt-46 select-none font-museo-sans text-2xl">huh... how did you get here?</span>
+                <span className="mt-22 select-none font-museo-sans text-2xl">huh... how did you get here?</span>
                 <Link to="/" className="mt-10"><span className="select-none font-museo-sans text-2xl text-fcclared-100 transition-colors hover:text-fcclared-200">Click here to go home</span></Link>
             </div>
         </>
