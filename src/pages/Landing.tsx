@@ -7,16 +7,16 @@ import { Link } from "react-router-dom"
 
 const images = [
     {
-        original: "/imgs/ourchapter/slide_1.jpg",
+        original: "/assets/imgs/ourchapter/slide_1.jpg",
     },
     {
-        original: "/imgs/ourchapter/slide_2.jpg",
+        original: "/assets/imgs/ourchapter/slide_2.jpg",
     },
     {
-        original: "/imgs/ourchapter/slide_3.jpg",
+        original: "/assets/imgs/ourchapter/slide_3.jpg",
     },
     {
-        original: "/imgs/ourchapter/slide_4.jpg",
+        original: "/assets/imgs/ourchapter/slide_4.jpg",
     },
 ]
 
@@ -126,7 +126,7 @@ function Landing({ lenis }: LandingProps) {
 
                 <div className="order-2 mt-12 w-4/5 lg:order-1 lg:ml-20 lg:mt-0 lg:w-1/2">
                     <img
-                        src="/imgs/fccla/nationals.png"
+                        src="/assets/imgs/fccla/nationals.png"
                         className="mx-auto max-h-[550px] max-w-full rounded-[55px] object-cover lg:mx-0 lg:max-w-[550px]"
                         alt="FCCLA Nationals 2024"
                     />
@@ -153,7 +153,7 @@ function Landing({ lenis }: LandingProps) {
                 </div>
                 <div className="mt-12 w-4/5 lg:mt-0 lg:w-1/2">
                     <img
-                        src="/imgs/ourchapter/volunteering1.jpg"
+                        src="/assets/imgs/ourchapter/volunteering1.jpg"
                         className="mx-auto max-h-[550px] max-w-full rounded-[55px] object-cover lg:mx-0 lg:max-w-[550px]"
                         alt="IHS Chapter Volunteering"
                     />

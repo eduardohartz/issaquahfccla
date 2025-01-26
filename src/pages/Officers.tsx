@@ -11,14 +11,14 @@ function Officers() {
                         Our chapter officers are the cornerstone of our chapter. They lead our chapter in all of our activities and events. Learn more about them below.
                     </span>
                 </div>
-                <img src="/imgs/ourchapter/officers/allofficers.jpg" className="h-[350px] w-[90%] max-w-[1000px] rounded-3xl object-cover object-[50%_30%]" alt="IHS Chapter Officers" />
+                <img src="/assets/imgs/ourchapter/officers/allofficers.jpg" className="h-[350px] w-[90%] max-w-[1000px] rounded-3xl object-cover object-[50%_30%]" alt="IHS Chapter Officers" />
             </div>
 
             <div className="mx-auto grid w-fit max-w-[90%] grid-cols-1 justify-items-center gap-16 lg:grid-cols-2">
                 {/* ^ md:grid-cols-2 lg:grid-cols-3 */}
                 <div className="flex max-w-[525px] flex-col gap-4 rounded-3xl bg-greyscale-100 p-8">
                     <img
-                        src="/imgs/fccla/students.jpg"
+                        src="/assets/imgs/fccla/students.jpg"
                         className="h-[550px] w-full self-center rounded-2xl object-cover"
                         alt="IHS Chapter Officer"
                     />
@@ -41,7 +41,7 @@ function Officers() {
 
                 <div className="flex max-w-[525px] flex-col gap-4 rounded-3xl bg-greyscale-100 p-8">
                     <img
-                        src="/imgs/fccla/students.jpg"
+                        src="/assets/imgs/fccla/students.jpg"
                         className="h-[550px] w-full self-center rounded-2xl object-cover"
                         alt="IHS Chapter Officer"
                     />
@@ -64,7 +64,7 @@ function Officers() {
 
                 <div className="flex max-w-[525px] flex-col gap-4 rounded-3xl bg-greyscale-100 p-8">
                     <img
-                        src="/imgs/fccla/students.jpg"
+                        src="/assets/imgs/fccla/students.jpg"
                         className="h-[550px] w-full self-center rounded-2xl object-cover"
                         alt="IHS Chapter Officer"
                     />
@@ -88,7 +88,7 @@ function Officers() {
 
                 <div className="flex max-w-[525px] flex-col gap-4 rounded-3xl bg-greyscale-100 p-8">
                     <img
-                        src="/imgs/fccla/students.jpg"
+                        src="/assets/imgs/fccla/students.jpg"
                         className="h-[550px] w-full self-center rounded-2xl object-cover"
                         alt="IHS Chapter Officer"
                     />
@@ -105,7 +105,7 @@ function Officers() {
 
                 <div className="flex max-w-[525px] flex-col gap-4 rounded-3xl bg-greyscale-100 p-8">
                     <img
-                        src="/imgs/ourchapter/officers/LucyJones.jpg"
+                        src="/assets/imgs/ourchapter/officers/LucyJones.jpg"
                         className="h-[550px] w-full self-center rounded-2xl object-cover"
                         alt="IHS Chapter Officer"
                     />
@@ -128,7 +128,7 @@ function Officers() {
 
                 <div className="flex max-w-[525px] flex-col gap-4 rounded-3xl bg-greyscale-100 p-8">
                     <img
-                        src="/imgs/ourchapter/officers/JacobForister.png"
+                        src="/assets/imgs/ourchapter/officers/JacobForister.png"
                         className="h-[550px] w-full self-center rounded-2xl object-cover object-[50%_20%]"
                         alt="IHS Chapter Officerr"
                     />

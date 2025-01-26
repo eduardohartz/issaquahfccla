@@ -12,9 +12,9 @@ function Supporters() {
                     </span>
                 </div>
                 <div className="mt-12 flex items-center gap-16">
-                    <img src="/imgs/isd.png" className="h-24" alt="IHS Chapter Supporters" />
-                    <img src="/imgs/ihslogo3.png" className="h-24" alt="IHS Chapter Supporters" />
-                    <img src="/imgs/boosters.jpg" className="h-28" alt="IHS Chapter Supporters" />
+                    <img src="/assets/imgs/isd.png" className="h-24" alt="IHS Chapter Supporters" />
+                    <img src="/assets/imgs/ihslogo3.png" className="h-24" alt="IHS Chapter Supporters" />
+                    <img src="/assets/imgs/boosters.jpg" className="h-28" alt="IHS Chapter Supporters" />
                 </div>
             </div>
         </>
