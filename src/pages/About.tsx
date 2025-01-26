@@ -74,7 +74,50 @@ function About() {
                         Our program of work (POW)
                     </span>
                     <span className="block font-montserrat text-xl font-light leading-8 tracking-widest">
-                        TODO Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc posuere accumsan nunc, vitae bibendum risus molestie et. Maecenas iaculis convallis velit, id posuere tortor convallis non. Vivamus vehicula turpis nec elit consectetur blandit. Duis congue eleifend facilisis. Duis volutpat, ipsum at cursus aliquet, erat tortor ullamcorper enim, at efficitur nisl velit sed felis. Vestibulum vitae facilisis lacus. Nunc augue est, aliquet id pretium in, tincidunt ac risus.
+                        Our chapter’s Program of Work is designed to provide a well-rounded experience for all members, focusing on personal growth, leadership development, and community impact. Every activity we host or participate in reflects the following core components:
+                    </span>
+                    <span className="block font-montserrat text-xl font-light leading-8 tracking-widest">
+                        <ul className="list-disc ml-8 my-4">
+                            <li>Organization and Management</li>
+                            <li>Planning and Evaluation</li>
+                            <li>Community Service</li>
+                            <li>Leadership Development and Demonstration</li>
+                            <li>Finance and Fundraising</li>
+                            <li>Competitive Events</li>
+                            <li>Employability and Career Skills</li>
+                            <li>Student Recognition</li>
+                            <li>Recreational and Social Activities</li>
+                            <li>Public Relations and Advocacy</li>
+                        </ul>
+                    </span>
+                    <span className="font-museo-sans text-3xl font-semibold leading-tight ml-3">
+                        National and State Events
+                    </span>
+                    <span className="block font-montserrat text-xl font-light leading-8 tracking-widest ml-3">
+                        As a chapter, we actively participate in FCCLA conferences to connect with members from across the state and nation:
+                    </span>
+                    <span className="block font-montserrat text-xl font-light leading-8 tracking-widest ml-3">
+                        <ul className="list-disc ml-8 my-4">
+                            <li>Region 4 Fall Conference</li>
+                            <li>Region 4 Regionals Conference</li>
+                            <li>Washington State Leadership Conference</li>
+                            <li>National Leadership Conference</li>
+                        </ul>
+                    </span>
+                    <span className="font-museo-sans text-3xl font-semibold leading-tight ml-3">
+                        Locally Planned Events
+                    </span>
+                    <span className="block font-montserrat text-xl font-light leading-8 tracking-widest ml-3">
+                        In addition to state and national programs, our chapter organizes a variety of local activities to keep members engaged and involved in our community:
+                    </span>
+                    <span className="block font-montserrat text-xl font-light leading-8 tracking-widest ml-3">
+                        <ul className="list-disc ml-8 mt-4">
+                            <li>Weekly Chapter Meetings</li>
+                            <li>Chapter Officer Meetings</li>
+                            <li>Club Fairs</li>
+                            <li>Fundraising Events</li>
+                            <li>FCCLA Week</li>
+                        </ul>
                     </span>
                 </div>
                 <div className="flex flex-col gap-6" id="join">
@@ -91,7 +134,7 @@ function About() {
                     </span>
                     <iframe src="https://calendar.google.com/calendar/embed?src=l9295di59jgvf82ufu5gunv4ts%40group.calendar.google.com&ctz=America%2FLos_Angeles" height="600" className="w-full outline-hidden rounded-lg"></iframe>
                 </div>
-            </div>
+            </div >
         </>
     )
 }
