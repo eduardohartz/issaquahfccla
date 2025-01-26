@@ -79,21 +79,21 @@ function Landing({ lenis }: LandingProps) {
     return (
         <>
             <title>Home | Issaquah FCCLA</title>
-            <div className="flex lg:flex-row flex-col justify-between items-center mt-32 lg:mt-10 w-screen h-screen">
-                <div className="lg:ml-24 w-4/5 lg:w-1/2 h-[500px]" ref={titleLoad}>
-                    <span className="font-museoSans font-semibold text-5xl lg:text-6xl leading-tight lg:leading-tight">
+            <div className="mt-32 flex h-screen w-screen flex-col items-center justify-between lg:mt-10 lg:flex-row">
+                <div className="h-[500px] w-4/5 lg:ml-24 lg:w-1/2" ref={titleLoad}>
+                    <span className="font-museoSans text-5xl font-semibold leading-tight lg:text-6xl lg:leading-tight">
                         Issaquah High School FCCLA Chapter
                         {" "}
                         <br />
                         {" "}
                         Website
                     </span>
-                    <span className="block mt-6 lg:mr-20 lg:ml-4 font-light font-montserrat text-xl leading-8 tracking-widest">
+                    <span className="mt-6 block font-montserrat text-xl font-light leading-8 tracking-widest lg:ml-4 lg:mr-20">
                         Explore Issaquah High FCCLA, where students lead, grow, and create lasting impact. Learn more and get involved!
                     </span>
                 </div>
-                <div className="mt-8 lg:mt-0 w-4/5 lg:w-1/2">
-                    <div className="lg:m-0 mx-auto rounded-[42px] lg:rounded-[62px] max-w-[550px] max-h-[550px] overflow-clip">
+                <div className="mt-8 w-4/5 lg:mt-0 lg:w-1/2">
+                    <div className="mx-auto max-h-[550px] max-w-[550px] overflow-clip rounded-[42px] lg:m-0 lg:rounded-[62px]">
                         <ImageGallery
                             items={images}
                             showThumbnails={false}
@@ -108,68 +108,68 @@ function Landing({ lenis }: LandingProps) {
                 </div>
             </div>
 
-            <div className="flex lg:flex-row flex-col justify-center items-center mt-20" ref={section1}>
+            <div className="mt-20 flex flex-col items-center justify-center lg:flex-row" ref={section1}>
 
-                <div className="order-1 lg:order-2 mt-8 w-4/5 lg:w-1/2">
-                    <span className="font-museoSans font-semibold text-6xl leading-tight">
+                <div className="order-1 mt-8 w-4/5 lg:order-2 lg:w-1/2">
+                    <span className="font-museoSans text-6xl font-semibold leading-tight">
                         So... What even is FCCLA?
                     </span>
-                    <span className="block mt-6 lg:mr-20 lg:ml-4 w-auto font-light font-montserrat text-xl leading-8 tracking-widest">
+                    <span className="mt-6 block w-auto font-montserrat text-xl font-light leading-8 tracking-widest lg:ml-4 lg:mr-20">
                         It’s a student-led organization focused on leadership, personal growth, and making a difference in your community!
                     </span>
                     <Link to="/fccla">
-                        <button className="bg-fcclared-100 hover:bg-fcclared-200 mt-10 ml-4 px-6 py-3 font-medium font-museoSans text-white transition-colors">
+                        <button className="ml-4 mt-10 bg-fcclared-100 px-6 py-3 font-museoSans font-medium text-white transition-colors hover:bg-fcclared-200">
                             LEARN MORE
                         </button>
                     </Link>
                 </div>
 
-                <div className="order-2 lg:order-1 mt-12 lg:mt-0 lg:ml-20 w-4/5 lg:w-1/2">
+                <div className="order-2 mt-12 w-4/5 lg:order-1 lg:ml-20 lg:mt-0 lg:w-1/2">
                     <img
                         src="/imgs/fccla/nationals.png"
-                        className="mx-auto lg:mx-0 rounded-[55px] max-w-full lg:max-w-[550px] max-h-[550px] object-cover"
+                        className="mx-auto max-h-[550px] max-w-full rounded-[55px] object-cover lg:mx-0 lg:max-w-[550px]"
                         alt="FCCLA Nationals 2024"
                     />
                 </div>
             </div>
 
-            <div className="flex lg:flex-row flex-col justify-center items-center mt-20" ref={section2}>
-                <div className="mt-8 lg:ml-24 w-4/5 lg:w-1/2">
-                    <span className="font-museoSans font-semibold text-6xl leading-tight">
+            <div className="mt-20 flex flex-col items-center justify-center lg:flex-row" ref={section2}>
+                <div className="mt-8 w-4/5 lg:ml-24 lg:w-1/2">
+                    <span className="font-museoSans text-6xl font-semibold leading-tight">
                         FCCLA at
                         {" "}
                         <br />
                         {" "}
                         Issaquah High
                     </span>
-                    <span className="block mt-6 lg:mr-20 lg:ml-4 font-light font-montserrat text-xl leading-8 tracking-widest">
+                    <span className="mt-6 block font-montserrat text-xl font-light leading-8 tracking-widest lg:ml-4 lg:mr-20">
                         Our chapter stands out with a passionate community of leaders dedicated to making a difference. We take pride in our volunteering projects, strong teamwork, and commitment to personal and community growth!
                     </span>
                     <Link to="/about">
-                        <button className="bg-fcclared-100 hover:bg-fcclared-200 mt-10 ml-4 px-6 py-3 font-medium font-museoSans text-white transition-colors">
+                        <button className="ml-4 mt-10 bg-fcclared-100 px-6 py-3 font-museoSans font-medium text-white transition-colors hover:bg-fcclared-200">
                             LEARN MORE
                         </button>
                     </Link>
                 </div>
-                <div className="mt-12 lg:mt-0 w-4/5 lg:w-1/2">
+                <div className="mt-12 w-4/5 lg:mt-0 lg:w-1/2">
                     <img
                         src="/imgs/ourchapter/volunteering1.jpg"
-                        className="mx-auto lg:mx-0 rounded-[55px] max-w-full lg:max-w-[550px] max-h-[550px] object-cover"
+                        className="mx-auto max-h-[550px] max-w-full rounded-[55px] object-cover lg:mx-0 lg:max-w-[550px]"
                         alt="IHS Chapter Volunteering"
                     />
                 </div>
             </div>
 
-            <div className="flex lg:flex-row flex-col justify-center items-center mt-20" ref={section3}>
-                <div className="flex flex-col items-center gap-4 w-4/5 lg:w-1/2">
-                    <span className="font-museoSans font-semibold text-6xl text-center leading-tight">
+            <div className="mt-20 flex flex-col items-center justify-center lg:flex-row" ref={section3}>
+                <div className="flex w-4/5 flex-col items-center gap-4 lg:w-1/2">
+                    <span className="text-center font-museoSans text-6xl font-semibold leading-tight">
                         Interested in joining?
                     </span>
-                    <span className="block font-light font-montserrat text-center text-xl leading-8 tracking-widest">
+                    <span className="block text-center font-montserrat text-xl font-light leading-8 tracking-widest">
                         We are always looking for new members!
                     </span>
-                    <Link to={"/about#join"}>
-                        <button className="bg-fcclared-100 hover:bg-fcclared-200 mt-2 px-6 py-3 w-fit font-medium font-museoSans text-white transition-colors">
+                    <Link to="/about#join">
+                        <button className="mt-2 w-fit bg-fcclared-100 px-6 py-3 font-museoSans font-medium text-white transition-colors hover:bg-fcclared-200">
                             JOIN NOW
                         </button>
                     </Link>

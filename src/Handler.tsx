@@ -59,11 +59,11 @@ function Handler() {
     return (
         <>
             {isPageLoaded
-                && (
-                    <PageTransition key="navbar">
-                        <Navbar page={currentRoute} />
-                    </PageTransition>
-                )}
+            && (
+                <PageTransition key="navbar">
+                    <Navbar page={currentRoute} />
+                </PageTransition>
+            )}
             <AnimatePresence mode="wait">
                 <Routes location={location} key={currentRoute}>
                     {/* Main routes */}
@@ -136,11 +136,11 @@ function Handler() {
                 </Routes>
             </AnimatePresence>
             {isPageLoaded
-                && (
-                    <PageTransition key="footer">
-                        <Footer />
-                    </PageTransition>
-                )}
+            && (
+                <PageTransition key="footer">
+                    <Footer />
+                </PageTransition>
+            )}
         </>
     )
 }
