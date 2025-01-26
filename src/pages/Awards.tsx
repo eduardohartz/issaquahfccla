@@ -12,7 +12,7 @@ function Awards() {
                         Our chapter has won numerous awards at the state and national level. We are proud of our members and their hard work. Learn more about our awards below.
                     </span>
                 </div>
-                <img src="/imgs/ourchapter/medals.jpg" className="rounded-3xl w-[90%] max-w-[1000px] h-[350px] object-[50%_10%] object-cover" alt="FCCLA nationals 2024" />
+                <img src="/imgs/ourchapter/medals.jpg" className="rounded-3xl w-[90%] max-w-[1000px] h-[350px] object-[50%_10%] object-cover" alt="IHS Chapter Medals" />
             </div>
         </>
     )

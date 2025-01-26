@@ -9,10 +9,14 @@ function Supporters() {
                         Chapter Supporters
                     </span>
                     <span className="block font-light font-montserrat text-center text-xl leading-8 tracking-widest">
-                        We would like to thank our supporters for their generous donations and support of our chapter. We couldn't do it without you!
+                        We would like to thank our supporters for their generous donations and support of our chapter. We couldn't do it without you! Learn more about our supporters below.
                     </span>
                 </div>
-                <img src="/imgs/fccla/students.jpg" className="rounded-3xl w-[90%] max-w-[1000px] h-[350px] object-[50%_30%] object-cover" alt="FCCLA nationals 2024" />
+                <div className="flex items-center gap-16 mt-12">
+                    <img src="/imgs/isd.png" className="h-24" alt="IHS Chapter Supporters" />
+                    <img src="/imgs/ihslogo3.png" className="h-24" alt="IHS Chapter Supporters" />
+                    <img src="/imgs/boosters.jpg" className="h-28" alt="IHS Chapter Supporters" />
+                </div>
             </div>
         </>
     )

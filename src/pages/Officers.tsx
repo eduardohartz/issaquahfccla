@@ -12,7 +12,7 @@ function Officers() {
                         Our chapter officers are the cornerstone of our chapter. They lead our chapter in all of our activities and events. Learn more about them below.
                     </span>
                 </div>
-                <img src="/imgs/fccla/students.jpg" className="rounded-3xl w-[90%] max-w-[1000px] h-[350px] object-[50%_30%] object-cover" alt="FCCLA nationals 2024" />
+                <img src="/imgs/ourchapter/officers/allofficers.jpg" className="rounded-3xl w-[90%] max-w-[1000px] h-[350px] object-[50%_30%] object-cover" alt="IHS Chapter Officers" />
             </div>
 
             <div className="justify-items-center gap-16 grid grid-cols-1 lg:grid-cols-2 mx-auto w-fit max-w-[90%]">
@@ -21,16 +21,22 @@ function Officers() {
                     <img
                         src="/imgs/fccla/students.jpg"
                         className="rounded-2xl w-full h-[550px] object-cover self-center"
-                        alt="FCCLA nationals 2024"
+                        alt="IHS Chapter Officer"
                     />
                     <span className="my-2 ml-2 font-museoSans font-semibold text-3xl leading-tight">
                         President - Kaylene Forister
                     </span>
+                    <span className="ml-2 font-museoSans font-semibold text-xl leading-tight">
+                        Responsabilities
+                    </span>
                     <span className="block ml-2 font-light font-montserrat text-lg leading-8 tracking-widest">
-                        John Doe is a senior at Issaquah High School. He has been a member of FCCLA
-                        for 3 years and has served as an officer for 2 years. John is passionate
-                        about community service and has led numerous projects in the Issaquah
-                        community.
+                        Creating the club agenda by providing event updates for everyone, creating club-wide activities, and distributing tasks amongst other members of leadership. I also handle part of the bureaucracy of school forms and communication.
+                    </span>
+                    <span className="ml-2 font-museoSans font-semibold text-xl leading-tight">
+                        FCCLA and career goals
+                    </span>
+                    <span className="block ml-2 font-light font-montserrat text-lg leading-8 tracking-widest">
+                        I want to gain a greater understanding of what leadership looks like amongst peers! There isn't much that sets me apart from others besides the fact that I want to actively teach others about service. Generally, my career goals are to develop working-class skills so I can uplift myself and the average person.
                     </span>
                 </div>
 
@@ -38,7 +44,7 @@ function Officers() {
                     <img
                         src="/imgs/fccla/students.jpg"
                         className="rounded-2xl w-full h-[550px] object-cover self-center"
-                        alt="FCCLA nationals 2024"
+                        alt="IHS Chapter Officer"
                     />
                     <span className="my-2 ml-2 font-museoSans font-semibold text-3xl leading-tight">
                         Vice President - Melissa Lee
@@ -61,7 +67,7 @@ function Officers() {
                     <img
                         src="/imgs/fccla/students.jpg"
                         className="rounded-2xl w-full h-[550px] object-cover self-center"
-                        alt="FCCLA nationals 2024"
+                        alt="IHS Chapter Officer"
                     />
                     <span className="my-2 ml-2 font-museoSans font-semibold text-3xl leading-tight">
                         Treasurer - Aashi Puthran
@@ -83,7 +89,7 @@ function Officers() {
                     <img
                         src="/imgs/fccla/students.jpg"
                         className="rounded-2xl w-full h-[550px] object-cover self-center"
-                        alt="FCCLA nationals 2024"
+                        alt="IHS Chapter Officer"
                     />
                     <span className="my-2 ml-2 font-museoSans font-semibold text-3xl leading-tight">
                         Secretary - Sean Pawelczyk
@@ -100,7 +106,7 @@ function Officers() {
                     <img
                         src="/imgs/ourchapter/officers/LucyJones.jpg"
                         className="rounded-2xl w-full h-[550px] object-cover self-center"
-                        alt="FCCLA nationals 2024"
+                        alt="IHS Chapter Officer"
                     />
                     <span className="my-2 ml-2 font-museoSans font-semibold text-3xl leading-tight">
                         Dir. of Community Service - Lucy Jones
@@ -123,7 +129,7 @@ function Officers() {
                     <img
                         src="/imgs/ourchapter/officers/JacobForister.png"
                         className="rounded-2xl w-full h-[550px] object-[50%_20%] object-cover self-center"
-                        alt="Director of Public Relations - Jacob Forister"
+                        alt="IHS Chapter Officerr"
                     />
                     <span className="my-2 ml-2 font-museoSans font-semibold text-3xl leading-tight">
                         Dir. of PR - Jacob Forister

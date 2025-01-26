@@ -128,7 +128,7 @@ function Landing({ lenis }: LandingProps) {
                     <img
                         src="/imgs/fccla/nationals.png"
                         className="mx-auto lg:mx-0 rounded-[55px] max-w-full lg:max-w-[550px] max-h-[550px] object-cover"
-                        alt="FCCLA Meeting"
+                        alt="FCCLA Nationals 2024"
                     />
                 </div>
             </div>
@@ -155,7 +155,7 @@ function Landing({ lenis }: LandingProps) {
                     <img
                         src="/imgs/ourchapter/volunteering1.jpg"
                         className="mx-auto lg:mx-0 rounded-[55px] max-w-full lg:max-w-[550px] max-h-[550px] object-cover"
-                        alt="FCCLA Meeting"
+                        alt="IHS Chapter Volunteering"
                     />
                 </div>
             </div>

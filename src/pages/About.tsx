@@ -48,7 +48,7 @@ function About() {
                         Issaquah FCCLA is a nationally recognized chapter that has been making a positive impact in the Issaquah community for over 10 years. Learn more about our chapter below!
                     </span>
                 </div>
-                <img src="/imgs/ourchapter/volunteering2.jpg" className="rounded-3xl w-[90%] max-w-[1000px] h-[350px] object-[50%_45%] object-cover" alt="FCCLA nationals 2024" />
+                <img src="/imgs/ourchapter/volunteering2.jpg" className="rounded-3xl w-[90%] max-w-[1000px] h-[350px] object-[50%_45%] object-cover" alt="IHS Chapter Volunteering" />
             </div>
 
             <div className="flex flex-col justify-center items-center gap-16 mx-auto w-[90%] max-w-[1000px]">
@@ -84,6 +84,12 @@ function About() {
                     <span className="block font-light font-montserrat text-xl leading-8 tracking-widest">
                         Joining our chapter is very straight forward! To become an official member, there is a club fee of $20, plus you need an ASB membership, which is $65. While the official deadline to join and qualify for national recognition programs and competitions is November 1st, you’re welcome to join anytime throughout the year. To sign up, come to one of our Monday meetings (snacks provided!) after school and talk to Mrs. Orton, our advisor. Want to learn more about FCCLA? Visit our club fair booth at the start of the school year, attend our STAR Events workshop, or join us for FCCLA trivia. For updates and more insights into what we do, follow us on Instagram!
                     </span>
+                </div>
+                <div className="flex flex-col gap-6 w-full" id="join">
+                    <span className="font-museoSans font-semibold text-5xl leading-tight">
+                        Our activities calendar
+                    </span>
+                    <iframe src="https://calendar.google.com/calendar/embed?src=l9295di59jgvf82ufu5gunv4ts%40group.calendar.google.com&ctz=America%2FLos_Angeles" height="600" className="w-full outline-none"></iframe>
                 </div>
             </div>
         </>
