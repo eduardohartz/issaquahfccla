@@ -9,16 +9,16 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 
 const images = [
     {
-        original: "/assets/imgs/ourchapter/slide_1.webp",
+        original: "/assets/imgs/chapter/slide_1.webp",
     },
     {
-        original: "/assets/imgs/ourchapter/slide_2.webp",
+        original: "/assets/imgs/chapter/slide_2.webp",
     },
     {
-        original: "/assets/imgs/ourchapter/slide_3.webp",
+        original: "/assets/imgs/chapter/slide_3.webp",
     },
     {
-        original: "/assets/imgs/ourchapter/slide_4.webp",
+        original: "/assets/imgs/chapter/slide_4.webp",
     },
 ]
 
@@ -157,7 +157,7 @@ function Landing({ lenis }: LandingProps) {
                 </div>
                 <div className="mt-12 w-4/5 lg:mt-0 lg:w-1/2">
                     <img
-                        src="/assets/imgs/ourchapter/volunteering1.webp"
+                        src="/assets/imgs/chapter/volunteering1.webp"
                         className="mx-auto max-h-[550px] max-w-full rounded-[55px] object-cover lg:mx-0 lg:max-w-[550px]"
                         alt="IHS Chapter Volunteering"
                     />

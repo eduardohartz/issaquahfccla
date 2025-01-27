@@ -11,7 +11,7 @@ function Awards() {
                         Our chapter has won numerous awards at the state and national level. We are proud of our members and their hard work. Learn more about our awards below.
                     </span>
                 </div>
-                <img src="/assets/imgs/ourchapter/medals.webp" className="h-[350px] w-[90%] max-w-[1000px] rounded-3xl object-cover object-[50%_10%]" alt="IHS Chapter Medals" />
+                <img src="/assets/imgs/chapter/medals.webp" className="h-[350px] w-[90%] max-w-[1000px] rounded-3xl object-cover object-[50%_10%]" alt="IHS Chapter Medals" />
             </div>
         </>
     )

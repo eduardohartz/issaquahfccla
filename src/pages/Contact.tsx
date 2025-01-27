@@ -14,7 +14,7 @@ function Contact() {
                         Got questions about our FCCLA chapter? We're here to help! Reach out to us below for more information about our programs, events, or how you can get involved.
                     </span>
                 </div>
-                <img src="/assets/imgs/ourchapter/building.webp" className="h-[350px] w-[90%] max-w-[1000px] rounded-3xl object-cover object-[50%_45%]" alt="IHS Chapter Building" />
+                <img src="/assets/imgs/chapter/building.webp" className="h-[350px] w-[90%] max-w-[1000px] rounded-3xl object-cover object-[50%_45%]" alt="IHS Chapter Building" />
             </div>
             <div className="mx-auto flex w-[90%] max-w-[650px] flex-col items-center justify-center gap-16">
                 <span className="block text-center font-montserrat text-xl font-light leading-8 tracking-widest">
