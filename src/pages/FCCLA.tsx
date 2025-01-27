@@ -48,15 +48,15 @@ function FCCLA() {
                         What FCCLA does
                     </span>
                     <span className="block font-montserrat text-xl font-light leading-8 tracking-widest">
-                        FCCLA helps students connect classroom learning with real-world applications. FCCLA focuses on core skills like child development, sustainable living, career planning, and more! This is done through hands on projects and competitions. Not only that, FCCLA fosters leadership, teamwork, and community engagement by encouraging students to take active roles in their schools and communities.
+                        <a href="https://fcclainc.org" target="_blank" className="text-fcclared-100 underline transition-colors hover:text-fcclared-200">FCCLA</a> helps students connect classroom learning with real-world applications. FCCLA focuses on core skills like child development, sustainable living, career planning, and more! This is done through hands on projects and competitions. Not only that, FCCLA fosters leadership, teamwork, and community engagement by encouraging students to take active roles in their schools and communities.
                     </span>
                 </div>
                 <div className="flex flex-col gap-6" id="fcs">
                     <span className="font-museo-sans text-5xl font-semibold leading-tight">
-                        Family and Consumer Sciences
+                        Family and Consumer Sciences (FCS)
                     </span>
                     <span className="block font-montserrat text-xl font-light leading-8 tracking-widest">
-                        FCCLA is deeply rooted in Family and Consumer Sciences (FCS), which is a field dedicated to helping individuals develop practical skills that center on family, work, and community. FCS focuses on daily life skills, such as promoting well-being, building meaningful relationships, and managing resources. FCS helps people foster healthier life styles, and contribute to stronger families and communities. FCS Skills are essential for personal and professional success.
+                        FCCLA is deeply rooted in <a href="https://www.aafcs.org/about/what-is-fcs" target="_blank" className="text-fcclared-100 underline transition-colors hover:text-fcclared-200">Family and Consumer Sciences</a> (FCS), which is a field dedicated to helping individuals develop practical skills that center on family, work, and community. FCS focuses on daily life skills, such as promoting well-being, building meaningful relationships, and managing resources. FCS helps people foster healthier life styles, and contribute to stronger families and communities. FCS Skills are essential for personal and professional success.
                     </span>
                 </div>
                 <div className="flex flex-col gap-6" id="benefits">
@@ -66,7 +66,8 @@ function FCCLA() {
                         <b className="underline">YOU</b>
                     </span>
                     <span className="block font-montserrat text-xl font-light leading-8 tracking-widest">
-                        Members of FCCLA gain access to various opportunities, including scholarships, awards, and national recognition programs. Participation in FCCLA enhances leadership, teamwork, and initiative, as well as critical thinking and problem solving. These are all essential skills many colleges and institutions look for in potential applicants. But FCCLA doesn't just boost your college applications, its a stepping stone to all of your personal and professional goals.                    </span>
+                        Members of FCCLA gain access to various opportunities, including scholarships, awards, and national recognition programs. Participation in FCCLA enhances leadership, teamwork, and initiative, as well as critical thinking and problem solving. These are all essential skills many colleges and institutions look for in potential applicants. But FCCLA doesn't just boost your college applications, its a huge stepping stone to achieving your personal and professional goals.
+                    </span>
                 </div>
                 <Link to="/about#join">
                     <button className="bg-fcclared-100 px-6 py-3 font-museo-sans font-medium text-white transition-colors hover:bg-fcclared-200 hover:cursor-pointer">

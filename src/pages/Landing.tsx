@@ -4,6 +4,8 @@ import { ScrollTrigger } from "gsap/ScrollTrigger"
 import { useEffect, useRef } from "react"
 import ImageGallery from "react-image-gallery"
 import { Link } from "react-router-dom"
+import { faFacebookSquare, faInstagram } from "@fortawesome/free-brands-svg-icons"
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 
 const images = [
     {
@@ -175,6 +177,41 @@ function Landing({ lenis }: LandingProps) {
                             JOIN NOW
                         </button>
                     </Link>
+                </div>
+            </div>
+            <div className="flex w-full items-center justify-center mt-16 gap-6">
+                <div>
+                    <a
+                        href="https://www.instagram.com/issaquahfccla"
+                        target="_blank"
+                        rel="noreferrer noopener"
+                        className="flex items-center gap-2 text-xl font-montserrat font-medium text-charcoal"
+                    >
+                        <FontAwesomeIcon icon={faInstagram} size="2xl" />
+                        Instagram
+                    </a>
+                </div>
+                <div>
+                    <a
+                        href="https://www.facebook.com/issaquah.fccla"
+                        target="_blank"
+                        rel="noreferrer noopener"
+                        className="flex items-center gap-2 text-xl font-montserrat font-medium text-charcoal"
+                    >
+                        <FontAwesomeIcon icon={faFacebookSquare} size="2xl" />
+                        Facebook
+                    </a>
+                </div>
+                <div>
+                    <a
+                        href="https://groupme.com/join_group/102806035/9KEzZ6yP"
+                        target="_blank"
+                        rel="noreferrer noopener"
+                        className="flex items-center gap-2 text-xl font-montserrat font-medium text-charcoal"
+                    >
+                        <img src="/assets/imgs/groupme.svg" className="w-11" />
+                        GroupMe!
+                    </a>
                 </div>
             </div>
         </>
