@@ -55,7 +55,7 @@ function About() {
                         Issaquah FCCLA is a nationally recognized chapter that has been making a positive impact in the Issaquah community for over 10 years. Learn more about our chapter below!
                     </span>
                 </div>
-                <img src="/assets/imgs/ourchapter/volunteering2.jpg" className="h-[350px] w-[90%] max-w-[1000px] rounded-3xl object-cover object-[50%_45%]" alt="IHS Chapter Volunteering" />
+                <img src="/assets/imgs/ourchapter/volunteering2.webp" className="h-[350px] w-[90%] max-w-[1000px] rounded-3xl object-cover object-[50%_45%]" alt="IHS Chapter Volunteering" />
             </div>
 
             <div className="mx-auto flex w-[90%] max-w-[1000px] flex-col items-center justify-center gap-16">
