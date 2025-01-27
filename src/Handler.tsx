@@ -37,7 +37,6 @@ function Handler() {
     useEffect(() => {
         const handleLoad = () => {
             setIsPageLoaded(true)
-            lenis.start()
         }
         handleLoad()
     }, [lenis])
@@ -46,6 +45,8 @@ function Handler() {
         if (isPageLoaded && !location.hash) {
             lenis.start()
             lenis.scrollTo(0)
+        } else if (isPageLoaded) {
+            lenis.start()
         }
     }, [location, isPageLoaded, lenis])
 
