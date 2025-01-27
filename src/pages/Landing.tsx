@@ -213,7 +213,7 @@ function Landing({ lenis }: LandingProps) {
                         rel="noreferrer noopener"
                         className="flex items-center gap-2 text-xl font-montserrat font-medium text-charcoal"
                     >
-                        <img src="/assets/imgs/logos/groupme.svg" className="w-11" />
+                        <img src="/assets/imgs/logos/groupme.svg" className="w-11" alt="Group Me Logo" />
                         GroupMe!
                     </a>
                 </div>
