@@ -86,19 +86,19 @@ function Landing({ lenis }: LandingProps) {
         <>
             <link rel="prefetch" href="/assets/imgs/chapter/slide_1.webp" />
             <title>Home | Issaquah FCCLA</title>
-            <div className="w-full justify-center flex">
-                <div className="mt-36 lg:mt-0 flex h-screen w-full flex-col items-center justify-center xl:mt-10 lg:flex-row lg:max-w-[85%] max-w-[95%]">
-                    <div className="h-[500px] w-4/5 lg:w-1/2" ref={titleLoad}>
-                        <span className="font-museo-sans text-5xl font-semibold leading-tight lg:text-6xl lg:leading-tight">
+            <div className="mt-40 sm:mt-20 md:mt-20 lg:mt-0 w-full justify-center flex">
+                <div className="flex h-screen w-full flex-col items-center justify-center xl:mt-10 lg:flex-row lg:max-w-[85%] max-w-[95%]">
+                    <div className="h-[500px] w-4/5 lg:w-1/2 h-fit" ref={titleLoad}>
+                        <span className="font-museo-sans text-5xl font-semibold leading-tight lg:text-6xl 2xl:text-7xl lg:leading-tight">
                             Issaquah High School FCCLA Chapter
                             Website
                         </span>
-                        <span className="mt-6 block font-montserrat text-xl font-light leading-8 tracking-widest lg:ml-4 lg:mr-12">
+                        <span className="mt-6 block font-montserrat text-xl 2xl:text-2xl font-light leading-8 tracking-widest lg:ml-4 lg:mr-12">
                             Explore Issaquah High FCCLA, where students lead, grow, and create lasting impact. Learn more and get involved! Files for the STAR Event are available on the footer.
                         </span>
                     </div>
-                    <div className="mt-8 w-4/5 lg:mt-0 lg:w-1/2 flex lg:justify-end justify-center">
-                        <div className="max-h-[550px] max-w-[550px] overflow-clip rounded-[42px] lg:rounded-[62px]">
+                    <div className="mt-12 w-4/5 lg:mt-0 lg:w-1/2 flex lg:justify-end justify-center lg:pl-18 lg:px-0 sm:px-0">
+                        <div className="overflow-clip rounded-[42px] lg:rounded-[62px]">
                             <ImageGallery
                                 items={images}
                                 showThumbnails={false}
