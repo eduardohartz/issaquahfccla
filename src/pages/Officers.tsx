@@ -15,11 +15,10 @@ function Officers() {
             </div>
 
             <div className="mx-auto grid w-fit max-w-[90%] grid-cols-1 justify-items-center gap-16 lg:grid-cols-2">
-                {/* ^ md:grid-cols-2 lg:grid-cols-3 */}
                 <div className="flex max-w-[525px] flex-col gap-4 rounded-3xl bg-greyscale-100 p-8">
                     <img
                         src="/assets/imgs/fccla/students.jpg"
-                        className="h-[550px] w-full self-center rounded-2xl object-cover"
+                        className="lg:h-[525px] md:h-[450px] h-[350px] w-full self-center rounded-2xl object-cover"
                         alt="IHS Chapter Officer"
                     />
                     <span className="my-2 ml-2 font-museo-sans text-3xl font-semibold leading-tight">
@@ -42,7 +41,7 @@ function Officers() {
                 <div className="flex max-w-[525px] flex-col gap-4 rounded-3xl bg-greyscale-100 p-8">
                     <img
                         src="/assets/imgs/fccla/students.jpg"
-                        className="h-[550px] w-full self-center rounded-2xl object-cover"
+                        className="lg:h-[525px] md:h-[450px] h-[350px] w-full self-center rounded-2xl object-cover"
                         alt="IHS Chapter Officer"
                     />
                     <span className="my-2 ml-2 font-museo-sans text-3xl font-semibold leading-tight">
@@ -65,7 +64,7 @@ function Officers() {
                 <div className="flex max-w-[525px] flex-col gap-4 rounded-3xl bg-greyscale-100 p-8">
                     <img
                         src="/assets/imgs/fccla/students.jpg"
-                        className="h-[550px] w-full self-center rounded-2xl object-cover"
+                        className="lg:h-[525px] md:h-[450px] h-[350px] w-full self-center rounded-2xl object-cover"
                         alt="IHS Chapter Officer"
                     />
                     <span className="my-2 ml-2 font-museo-sans text-3xl font-semibold leading-tight">
@@ -89,7 +88,7 @@ function Officers() {
                 <div className="flex max-w-[525px] flex-col gap-4 rounded-3xl bg-greyscale-100 p-8">
                     <img
                         src="/assets/imgs/fccla/students.jpg"
-                        className="h-[550px] w-full self-center rounded-2xl object-cover"
+                        className="lg:h-[525px] md:h-[450px] h-[350px] w-full self-center rounded-2xl object-cover"
                         alt="IHS Chapter Officer"
                     />
                     <span className="my-2 ml-2 font-museo-sans text-3xl font-semibold leading-tight">
@@ -106,7 +105,7 @@ function Officers() {
                 <div className="flex max-w-[525px] flex-col gap-4 rounded-3xl bg-greyscale-100 p-8">
                     <img
                         src="/assets/imgs/ourchapter/officers/LucyJones.jpg"
-                        className="h-[550px] w-full self-center rounded-2xl object-cover"
+                        className="lg:h-[525px] md:h-[450px] h-[350px] w-full self-center rounded-2xl object-cover"
                         alt="IHS Chapter Officer"
                     />
                     <span className="my-2 ml-2 font-museo-sans text-3xl font-semibold leading-tight">
