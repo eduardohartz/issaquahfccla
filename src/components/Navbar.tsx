@@ -14,8 +14,8 @@ function Navbar({ page }: { page: string }) {
         <>
             <div className="fixed top-0 z-10 hidden h-32 w-full items-center justify-between bg-white p-4 text-black xl:flex">
                 <div className="flex items-center justify-start">
-                    <img src="/assets/imgs/fcclalogo.webp" className="ml-16 h-24 w-auto" alt="FCCLA Logo" />
-                    <img src="/assets/imgs/ihslogo.webp" className="ml-6 h-20 w-auto" alt="IHS Logo" />
+                    <img src="/assets/imgs/logos/fcclalogo.webp" className="ml-16 h-24 w-auto" alt="FCCLA Logo" />
+                    <img src="/assets/imgs/logos/ihslogo1.webp" className="ml-6 h-20 w-auto" alt="IHS Logo" />
                 </div>
                 <div className="mr-16 flex items-center justify-end space-x-8 font-museo-sans text-sm font-medium uppercase">
                     <Link to="/" className={page === "/" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}>Home</Link>
@@ -36,11 +36,11 @@ function Navbar({ page }: { page: string }) {
             <div className="fixed top-0 z-10 flex h-28 w-full items-center justify-between bg-white p-4 text-black xl:hidden">
                 <div className="flex items-center justify-start">
                     <img
-                        src="/assets/imgs/fcclalogo.webp"
+                        src="/assets/imgs/logos/sfcclalogo.webp"
                         className="ml-2 h-20 w-auto sm:ml-4 md:ml-8 lg:ml-16"
                         alt="FCCLA Logo"
                     />
-                    <img src="/assets/imgs/ihslogo.webp" className="ml-6 h-12 w-auto" alt="IHS Logo" />
+                    <img src="/assets/imgs/logos/ihslogo1.webp" className="ml-6 h-12 w-auto" alt="IHS Logo" />
                 </div>
                 <div className="fixed right-10 top-8 z-10 xl:hidden">
                     <button onClick={toggleMenu} className="focus:outline-hidden hover:cursor-pointer">
