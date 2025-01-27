@@ -1,7 +1,7 @@
 import { AnimatePresence } from "framer-motion"
 import Lenis from "lenis"
 import { useEffect, useMemo, useState } from "react"
-import { Route, Routes, useLocation } from "react-router-dom"
+import { Route, Routes, useLocation } from "react-router"
 
 import Footer from "./components/Footer"
 // utils
@@ -36,13 +36,10 @@ function Handler() {
 
     useEffect(() => {
         const handleLoad = () => {
-            setTimeout(() => {
-                setIsPageLoaded(true)
-                lenis.start()
-            }, 100)
+            setIsPageLoaded(true)
+            lenis.start()
         }
-        window.addEventListener("load", handleLoad)
-        return () => window.removeEventListener("load", handleLoad)
+        handleLoad()
     }, [lenis])
 
     useEffect(() => {
@@ -59,11 +56,11 @@ function Handler() {
     return (
         <>
             {isPageLoaded
-            && (
-                <PageTransition key="navbar">
-                    <Navbar page={currentRoute} />
-                </PageTransition>
-            )}
+                && (
+                    <PageTransition key="navbar">
+                        <Navbar page={currentRoute} />
+                    </PageTransition>
+                )}
             <AnimatePresence mode="wait">
                 <Routes location={location} key={currentRoute}>
                     {/* Main routes */}
@@ -136,11 +133,11 @@ function Handler() {
                 </Routes>
             </AnimatePresence>
             {isPageLoaded
-            && (
-                <PageTransition key="footer">
-                    <Footer />
-                </PageTransition>
-            )}
+                && (
+                    <PageTransition key="footer">
+                        <Footer />
+                    </PageTransition>
+                )}
         </>
     )
 }

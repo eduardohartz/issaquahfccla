@@ -3,7 +3,7 @@ import { gsap } from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
 import { useEffect, useRef } from "react"
 import ImageGallery from "react-image-gallery"
-import { Link } from "react-router-dom"
+import { Link } from "react-router"
 import { faFacebookSquare, faInstagram } from "@fortawesome/free-brands-svg-icons"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 
@@ -36,7 +36,7 @@ function Landing({ lenis }: LandingProps) {
     useEffect(() => {
         gsap.fromTo(
             titleLoad.current,
-            { opacity: 0, y: 30 },
+            { opacity: 0, y: 80 },
             { opacity: 1, y: 0, duration: 1, ease: "power2.out" },
         )
     }, [])
