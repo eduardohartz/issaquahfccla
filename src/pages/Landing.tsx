@@ -87,13 +87,10 @@ function Landing({ lenis }: LandingProps) {
             <link rel="prefetch" href="/assets/imgs/chapter/slide_1.webp" />
             <title>Home | Issaquah FCCLA</title>
             <div className="w-full justify-center flex">
-                <div className="mt-32 lg:mt-0 flex h-screen w-full flex-col items-center justify-center xl:mt-10 lg:flex-row lg:max-w-[85%] max-w-[95%]">
+                <div className="mt-36 lg:mt-0 flex h-screen w-full flex-col items-center justify-center xl:mt-10 lg:flex-row lg:max-w-[85%] max-w-[95%]">
                     <div className="h-[500px] w-4/5 lg:w-1/2" ref={titleLoad}>
                         <span className="font-museo-sans text-5xl font-semibold leading-tight lg:text-6xl lg:leading-tight">
                             Issaquah High School FCCLA Chapter
-                            {" "}
-                            <br />
-                            {" "}
                             Website
                         </span>
                         <span className="mt-6 block font-montserrat text-xl font-light leading-8 tracking-widest lg:ml-4 lg:mr-12">
@@ -184,7 +181,7 @@ function Landing({ lenis }: LandingProps) {
                     </Link>
                 </div>
             </div>
-            <div className="flex w-full items-center justify-center mt-16 gap-6">
+            <div className="flex w-full items-center justify-center mt-16 gap-6 flex-col md:flex-row">
                 <div>
                     <a
                         href="https://www.instagram.com/issaquahfccla"

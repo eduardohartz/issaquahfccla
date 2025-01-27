@@ -36,7 +36,7 @@ function Navbar({ page }: { page: string }) {
             <div className="fixed top-0 z-10 flex h-28 w-full items-center justify-between bg-white p-4 text-black xl:hidden">
                 <div className="flex items-center justify-start">
                     <img
-                        src="/assets/imgs/logos/sfcclalogo.webp"
+                        src="/assets/imgs/logos/fcclalogo.webp"
                         className="ml-2 h-20 w-auto sm:ml-4 md:ml-8 lg:ml-16"
                         alt="FCCLA Logo"
                     />
@@ -44,16 +44,16 @@ function Navbar({ page }: { page: string }) {
                 </div>
                 <div className="fixed right-10 top-8 z-10 xl:hidden">
                     <button onClick={toggleMenu} className="focus:outline-hidden hover:cursor-pointer" aria-label="Open Navigation Menu">
-                        <FontAwesomeIcon icon={faBars} size="3x" />
+                        <FontAwesomeIcon icon={faBars} size="3x" className="w-9" />
                     </button>
                 </div>
             </div>
-            <div className={`fixed inset-0 z-20 bg-greyscale-100 transition-transform duration-200 ${isMenuOpen ? "translate-x-0" : "translate-x-full"}`}>
-                <button onClick={toggleMenu} className="absolute right-14 top-10 z-30 hover:cursor-pointer" aria-label="Close Navigation Menu">
+            <div className={`fixed inset-0 z-20 bg-white transition-transform duration-200 ${isMenuOpen ? "translate-x-0" : "translate-x-full"}`}>
+                <button onClick={toggleMenu} className="absolute right-10 top-8 z-30 hover:cursor-pointer" aria-label="Close Navigation Menu">
                     <FontAwesomeIcon icon={faXmark} size="3x" />
                 </button>
                 <div className="ml-8 flex flex-col gap-6">
-                    <span className="mt-28 text-4xl font-bold">
+                    <span className="mt-28 text-5xl">
                         Issaquah High
                         <br />
                         FCCLA
