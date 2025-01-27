@@ -38,7 +38,7 @@ function Footer() {
                                 </a>
                             </li>
                             <li>
-                                <a href="/PPS.pdf" className="underline transition-colors hover:text-fcclared-100">
+                                <a href="/workscited.pdf" className="underline transition-colors hover:text-fcclared-100">
                                     Works Cited
                                 </a>
                             </li>

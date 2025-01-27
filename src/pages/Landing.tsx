@@ -10,15 +10,19 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 const images = [
     {
         original: "/assets/imgs/chapter/slide_1.webp",
+        originalAlt: "FCCLA Fall Conference 2024",
     },
     {
         original: "/assets/imgs/chapter/slide_2.webp",
+        originalAlt: "FCCLA Fall Conference 2024",
     },
     {
         original: "/assets/imgs/chapter/slide_3.webp",
+        originalAlt: "Volunteering at the Issaquah High",
     },
     {
         original: "/assets/imgs/chapter/slide_4.webp",
+        originalAlt: "Member working on their project",
     },
 ]
 
@@ -122,7 +126,7 @@ function Landing({ lenis }: LandingProps) {
                         FCCLA is a student-led organization focused on leadership, personal growth, and making a difference in your community!
                     </span>
                     <Link to="/fccla">
-                        <button className="ml-4 mt-10 bg-fcclared-100 px-6 py-3 font-museo-sans font-medium text-white transition-colors hover:bg-fcclared-200 hover:cursor-pointer">
+                        <button className="ml-4 mt-10 bg-fcclared-100 px-6 py-3 font-museo-sans font-medium text-white transition-colors hover:bg-fcclared-200 hover:cursor-pointer" aria-label="Learn More">
                             LEARN MORE
                         </button>
                     </Link>
@@ -150,7 +154,7 @@ function Landing({ lenis }: LandingProps) {
                         Our chapter stands out with a passionate community of leaders dedicated to making a difference. We take pride in our volunteering projects, strong teamwork, and commitment to personal and community growth!
                     </span>
                     <Link to="/about">
-                        <button className="ml-4 mt-10 bg-fcclared-100 px-6 py-3 font-museo-sans font-medium text-white transition-colors hover:bg-fcclared-200 hover:cursor-pointer">
+                        <button className="ml-4 mt-10 bg-fcclared-100 px-6 py-3 font-museo-sans font-medium text-white transition-colors hover:bg-fcclared-200 hover:cursor-pointer" aria-label="Learn More">
                             LEARN MORE
                         </button>
                     </Link>
@@ -173,7 +177,7 @@ function Landing({ lenis }: LandingProps) {
                         We are always looking for new members!
                     </span>
                     <Link to="/about#join">
-                        <button className="mt-2 w-fit bg-fcclared-100 px-6 py-3 font-museo-sans font-medium text-white transition-colors hover:bg-fcclared-200 hover:cursor-pointer">
+                        <button className="mt-2 w-fit bg-fcclared-100 px-6 py-3 font-museo-sans font-medium text-white transition-colors hover:bg-fcclared-200 hover:cursor-pointer" aria-label="Join Now">
                             JOIN NOW
                         </button>
                     </Link>

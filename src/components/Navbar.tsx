@@ -26,7 +26,7 @@ function Navbar({ page }: { page: string }) {
                     <Link to="/supporters" className={page === "/supporters" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}>Supporters</Link>
                     <Link to="/contact" className={page === "/contact" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}>Contact</Link>
                     <Link to="/about#join" className={page === "/contact" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}>
-                        <button className="bg-fcclared-100 px-6 py-3 font-museo-sans font-medium text-white transition-colors hover:bg-fcclared-200 hover:cursor-pointer">
+                        <button className="bg-fcclared-100 px-6 py-3 font-museo-sans font-medium text-white transition-colors hover:bg-fcclared-200 hover:cursor-pointer" aria-label="Join Now">
                             JOIN NOW
                         </button>
                     </Link>
@@ -43,13 +43,13 @@ function Navbar({ page }: { page: string }) {
                     <img src="/assets/imgs/logos/ihslogo1.webp" className="ml-6 h-12 w-auto" alt="IHS Logo" />
                 </div>
                 <div className="fixed right-10 top-8 z-10 xl:hidden">
-                    <button onClick={toggleMenu} className="focus:outline-hidden hover:cursor-pointer">
+                    <button onClick={toggleMenu} className="focus:outline-hidden hover:cursor-pointer" aria-label="Open Navigation Menu">
                         <FontAwesomeIcon icon={faBars} size="3x" />
                     </button>
                 </div>
             </div>
             <div className={`fixed inset-0 z-20 bg-greyscale-100 transition-transform duration-200 ${isMenuOpen ? "translate-x-0" : "translate-x-full"}`}>
-                <button onClick={toggleMenu} className="absolute right-14 top-10 z-30 hover:cursor-pointer">
+                <button onClick={toggleMenu} className="absolute right-14 top-10 z-30 hover:cursor-pointer" aria-label="Close Navigation Menu">
                     <FontAwesomeIcon icon={faXmark} size="3x" />
                 </button>
                 <div className="ml-8 flex flex-col gap-6">
@@ -66,7 +66,7 @@ function Navbar({ page }: { page: string }) {
                     <Link to="/supporters" onClick={toggleMenu}><span className={`font-museo-sans text-2xl uppercase ${page === "/supporters" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}`}>Supporters</span></Link>
                     <Link to="/contact" onClick={toggleMenu}><span className={`font-museo-sans text-2xl uppercase ${page === "/contact" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}`}>Contact</span></Link>
                     <Link to="/about#join" onClick={toggleMenu}>
-                        <button className="bg-fcclared-100 px-6 py-3 font-museo-sans font-medium text-white transition-colors hover:bg-fcclared-200 hover:cursor-pointer">
+                        <button className="bg-fcclared-100 px-6 py-3 font-museo-sans font-medium text-white transition-colors hover:bg-fcclared-200 hover:cursor-pointer" aria-label="Join Now">
                             JOIN NOW
                         </button>
                     </Link>
