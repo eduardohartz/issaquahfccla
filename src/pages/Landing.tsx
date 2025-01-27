@@ -84,6 +84,7 @@ function Landing({ lenis }: LandingProps) {
 
     return (
         <>
+            <link rel="prefetch" href="/assets/imgs/chapter/slide_1.webp" />
             <title>Home | Issaquah FCCLA</title>
             <div className="w-full justify-center flex">
                 <div className="mt-32 lg:mt-0 flex h-screen w-full flex-col items-center justify-center xl:mt-10 lg:flex-row lg:max-w-[85%] max-w-[95%]">
