@@ -96,8 +96,8 @@ function Landing({ lenis }: LandingProps) {
                             {" "}
                             Website
                         </span>
-                        <span className="mt-6 block font-montserrat text-xl font-light leading-8 tracking-widest lg:ml-4 lg:mr-6">
-                            Explore Issaquah High FCCLA, where students lead, grow, and create lasting impact. Learn more and get involved!
+                        <span className="mt-6 block font-montserrat text-xl font-light leading-8 tracking-widest lg:ml-4 lg:mr-12">
+                            Explore Issaquah High FCCLA, where students lead, grow, and create lasting impact. Learn more and get involved! Files for the STAR Event are available on the footer.
                         </span>
                     </div>
                     <div className="mt-8 w-4/5 lg:mt-0 lg:w-1/2 flex lg:justify-end justify-center">
