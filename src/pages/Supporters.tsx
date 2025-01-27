@@ -11,15 +11,15 @@ function Supporters() {
                         We would like to thank our supporters for their generous donations and support of our chapter. We couldn't do it without you! Learn more about our supporters below.
                     </span>
                 </div>
-                <div className="mt-12 flex items-center gap-16 lg:flex-row flex-col">
+                <div className="mt-6 md:mt-12 flex items-center gap-8 md:gap-16 lg:flex-row flex-col">
                     <a href="https://isd411.org" target="_blank" rel="noreferrer">
-                        <img src="/assets/imgs/logos/isd.webp" className="h-24" alt="IHS Chapter Supporters" />
+                        <img src="/assets/imgs/logos/isd.webp" className="h-16 sm:h-24" alt="IHS Chapter Supporters" />
                     </a>
                     <a href="https://issaquahhigh.isd411.org/" target="_blank" rel="noreferrer">
-                        <img src="/assets/imgs/logos/ihslogo2.webp" className="h-24" alt="IHS Chapter Supporters" />
+                        <img src="/assets/imgs/logos/ihslogo2.webp" className="h-16 sm:h-24" alt="IHS Chapter Supporters" />
                     </a>
                     <a href="https://ihsboosters.org/Home" target="_blank" rel="noreferrer">
-                        <img src="/assets/imgs/logos/boosters.webp" className="h-28" alt="IHS Chapter Supporters" />
+                        <img src="/assets/imgs/logos/boosters.webp" className="h-18 sm:h-28" alt="IHS Chapter Supporters" />
                     </a>
                 </div>
             </div>

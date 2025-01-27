@@ -42,13 +42,16 @@ function Handler() {
     }, [lenis])
 
     useEffect(() => {
-        if (isPageLoaded && !location.hash) {
-            lenis.start()
-            lenis.scrollTo(0)
-        } else if (isPageLoaded) {
-            lenis.start()
+        if (isPageLoaded) {
+            lenis.stop();
+
+            if (!location.hash) {
+                lenis.scrollTo(0);
+            }
+
+            lenis.start();
         }
-    }, [location, isPageLoaded, lenis])
+    }, [location, isPageLoaded, lenis]);
 
     if (!isPageLoaded && lenis instanceof Lenis) {
         return
