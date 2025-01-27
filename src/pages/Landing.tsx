@@ -117,7 +117,7 @@ function Landing({ lenis }: LandingProps) {
                         So... What even is FCCLA?
                     </span>
                     <span className="mt-6 block w-auto font-montserrat text-xl font-light leading-8 tracking-widest lg:ml-4 lg:mr-20">
-                        It’s a student-led organization focused on leadership, personal growth, and making a difference in your community!
+                        FCCLA is a student-led organization focused on leadership, personal growth, and making a difference in your community!
                     </span>
                     <Link to="/fccla">
                         <button className="ml-4 mt-10 bg-fcclared-100 px-6 py-3 font-museo-sans font-medium text-white transition-colors hover:bg-fcclared-200 hover:cursor-pointer">
