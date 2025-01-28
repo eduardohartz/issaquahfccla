@@ -33,7 +33,7 @@ function Footer() {
                                 </a>
                             </li>
                             <li>
-                                <a href="/PPS.pdf" className="hover:text-fcclared-100 underline transition-colors">
+                                <a href="/SummaryForm.pdf" className="hover:text-fcclared-100 underline transition-colors">
                                     Evidence of Online Summary Form Submission
                                 </a>
                             </li>
