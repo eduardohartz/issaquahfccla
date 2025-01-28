@@ -44,12 +44,10 @@ function Handler() {
     useEffect(() => {
         if (isPageLoaded) {
             lenis.stop();
-
+            lenis.start();
             if (!location.hash) {
                 lenis.scrollTo(0);
             }
-
-            lenis.start();
         }
     }, [location, isPageLoaded, lenis]);
 
