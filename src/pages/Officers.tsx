@@ -17,7 +17,7 @@ function Officers() {
             <div className="justify-items-center gap-16 grid grid-cols-1 lg:grid-cols-2 mx-auto w-fit max-w-[90%]">
                 <div className="flex flex-col gap-4 bg-greyscale-100 p-8 rounded-3xl max-w-[525px]">
                     <img
-                        src="/assets/imgs/chapter/officers/filler.webp"
+                        src="/assets/imgs/chapter/officers/KayleneForister.webp"
                         className="rounded-2xl w-full h-[350px] md:h-[450px] lg:h-[525px] object-cover self-center"
                         alt="IHS Chapter Officer"
                     />
@@ -40,7 +40,7 @@ function Officers() {
 
                 <div className="flex flex-col gap-4 bg-greyscale-100 p-8 rounded-3xl max-w-[525px]">
                     <img
-                        src="/assets/imgs/chapter/officers/filler.webp"
+                        src="/assets/imgs/chapter/officers/MelissaLee.webp"
                         className="rounded-2xl w-full h-[350px] md:h-[450px] lg:h-[525px] object-cover self-center"
                         alt="IHS Chapter Officer"
                     />
@@ -63,7 +63,7 @@ function Officers() {
 
                 <div className="flex flex-col gap-4 bg-greyscale-100 p-8 rounded-3xl max-w-[525px]">
                     <img
-                        src="/assets/imgs/chapter/officers/filler.webp"
+                        src="/assets/imgs/chapter/officers/AashiPuthran.webp"
                         className="rounded-2xl w-full h-[350px] md:h-[450px] lg:h-[525px] object-cover self-center"
                         alt="IHS Chapter Officer"
                     />
@@ -87,7 +87,7 @@ function Officers() {
 
                 <div className="flex flex-col gap-4 bg-greyscale-100 p-8 rounded-3xl max-w-[525px]">
                     <img
-                        src="/assets/imgs/chapter/officers/filler.webp"
+                        src="/assets/imgs/chapter/officers/SeanPawelczyk.webp"
                         className="rounded-2xl w-full h-[350px] md:h-[450px] lg:h-[525px] object-cover self-center"
                         alt="IHS Chapter Officer"
                     />
@@ -98,13 +98,13 @@ function Officers() {
                         Responsabilities
                     </span>
                     <span className="block ml-2 font-light font-montserrat text-lg leading-8 tracking-widest">
-                        TODO
+                        I take meeting minutes, inputs attendance, and manages emails.
                     </span>
                     <span className="ml-2 font-museo-sans font-semibold text-xl leading-tight">
                         FCCLA and career goals
                     </span>
                     <span className="block ml-2 font-light font-montserrat text-lg leading-8 tracking-widest">
-                        TODO
+                        As the FCCLA secretary, I want to improve my organization and leadership skills while contributing to the group. Being part of FCCLA gives me experience working on projects and communicating with others, which I think will help with my future career. It’s also a good opportunity to learn how to manage responsibilities and work as a team.
                     </span>
                 </div>
 
