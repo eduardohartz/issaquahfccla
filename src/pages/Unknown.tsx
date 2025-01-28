@@ -5,14 +5,14 @@ function Unknown() {
     return (
         <>
             <title>Page Not Found | Issaquah FCCLA</title>
-            <div className="flex h-screen w-full flex-col items-center align-middle">
-                <span className="mt-36 select-none font-museo-sans text-[125px] font-extrabold lg:text-[250px]">
+            <div className="flex flex-col items-center w-full h-screen align-middle">
+                <span className="mt-36 font-extrabold font-museo-sans text-[125px] lg:text-[250px] select-none">
                     4
                     <span className="text-fcclared-100">0</span>
                     4
                 </span>
-                <span className="mt-22 select-none font-museo-sans text-2xl">huh... how did you get here?</span>
-                <Link to="/" className="mt-10"><span className="select-none font-museo-sans text-2xl text-fcclared-100 transition-colors hover:text-fcclared-200">Click here to go home</span></Link>
+                <span className="mt-22 font-museo-sans text-2xl select-none">huh... how did you get here?</span>
+                <Link to="/" className="mt-10"><span className="font-museo-sans text-2xl text-fcclared-100 hover:text-fcclared-200 transition-colors select-none">Click here to go home</span></Link>
             </div>
         </>
     )

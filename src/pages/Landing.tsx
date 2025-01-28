@@ -86,19 +86,19 @@ function Landing({ lenis }: LandingProps) {
         <>
             <link rel="prefetch" href="/assets/imgs/chapter/slide_1.webp" />
             <title>Home | Issaquah FCCLA</title>
-            <div className="mt-40 sm:mt-20 md:mt-20 lg:mt-0 w-full justify-center flex">
-                <div className="flex h-screen w-full flex-col items-center justify-center xl:mt-10 lg:flex-row lg:max-w-[85%] max-w-[95%]">
-                    <div className="h-[500px] w-4/5 lg:w-1/2 h-fit" ref={titleLoad}>
-                        <span className="font-museo-sans text-5xl font-semibold leading-tight lg:text-6xl 2xl:text-7xl lg:leading-tight">
+            <div className="flex justify-center mt-50 lg:mt-10 w-full">
+                <div className="flex lg:flex-row flex-col justify-center items-center w-full max-w-[95%] lg:max-w-[85%] h-screen">
+                    <div className="w-4/5 lg:w-1/2 h-fit" ref={titleLoad}>
+                        <span className="font-museo-sans font-semibold text-5xl lg:text-6xl 2xl:text-7xl leading-tight lg:leading-tight">
                             Issaquah High School FCCLA Chapter
                             Website
                         </span>
-                        <span className="mt-6 block font-montserrat text-xl 2xl:text-2xl font-light leading-8 tracking-widest lg:ml-4 lg:mr-12">
+                        <span className="block mt-6 lg:mr-12 lg:ml-4 font-light font-montserrat text-xl 2xl:text-2xl leading-8 tracking-widest">
                             Explore Issaquah High FCCLA, where students lead, grow, and create lasting impact. Learn more and get involved! Files for the STAR Event are available on the footer.
                         </span>
                     </div>
-                    <div className="mt-12 w-4/5 lg:mt-0 lg:w-1/2 flex lg:justify-end justify-center lg:pl-18 lg:px-0 sm:px-0">
-                        <div className="overflow-clip rounded-[42px] lg:rounded-[62px]">
+                    <div className="flex justify-center lg:justify-end mt-10 lg:mt-0 sm:px-0 lg:px-0 lg:pl-18 w-[90%] md:w-[70%] lg:w-1/2">
+                        <div className="rounded-[42px] lg:rounded-[62px] overflow-clip">
                             <ImageGallery
                                 items={images}
                                 showThumbnails={false}
@@ -114,80 +114,82 @@ function Landing({ lenis }: LandingProps) {
                 </div>
             </div>
 
-            <div className="mt-20 flex flex-col items-center justify-center lg:flex-row" ref={section1}>
+            <div className="flex lg:flex-row flex-col justify-between items-center mx-auto mt-38 lg:mt-10 w-full max-w-[95%] lg:max-w-[85%]" ref={section1}>
 
-                <div className="order-1 mt-8 w-4/5 lg:order-2 lg:w-1/2">
-                    <span className="font-museo-sans text-6xl font-semibold leading-tight">
-                        So... What even is FCCLA?
-                    </span>
-                    <span className="mt-6 block w-auto font-montserrat text-xl font-light leading-8 tracking-widest lg:ml-4 lg:mr-20">
-                        FCCLA is a student-led organization focused on leadership, personal growth, and making a difference in your community!
-                    </span>
-                    <Link to="/fccla">
-                        <button className="ml-4 mt-10 bg-fcclared-100 px-6 py-3 font-museo-sans font-medium text-white transition-colors hover:bg-fcclared-200 hover:cursor-pointer" aria-label="Learn More">
-                            LEARN MORE
-                        </button>
-                    </Link>
-                </div>
-
-                <div className="order-2 mt-12 w-4/5 lg:order-1 lg:ml-20 lg:mt-0 lg:w-1/2">
+                <div className="order-2 lg:order-1 mt-12 lg:mt-0 w-[90%] md:w-[70%] lg:w-1/2 lg:self-start">
                     <img
                         src="/assets/imgs/fccla/nationals.webp"
-                        className="mx-auto max-h-[550px] max-w-full rounded-[55px] object-cover lg:mx-0 lg:max-w-[550px]"
+                        className="mx-auto lg:mx-0 rounded-[55px] max-w-full lg:max-w-[550px] lg:max-h-[550px] object-cover"
                         alt="FCCLA Nationals 2024"
                     />
                 </div>
+
+                <div className="flex justify-end order-1 lg:order-2 mt-8 w-4/5 lg:w-1/2 lg:self-center">
+                    <div className="w-fit">
+                        <span className="font-museo-sans font-semibold text-6xl leading-tight">
+                            So... What even is FCCLA?
+                        </span>
+                        <span className="block mt-6 w-auto font-light font-montserrat text-xl leading-8 tracking-widest">
+                            FCCLA is a student-led organization focused on leadership, personal growth, and making a difference in your community!
+                        </span>
+                        <Link to="/fccla">
+                            <button className="bg-fcclared-100 hover:bg-fcclared-200 mt-10 px-6 py-3 font-medium font-museo-sans text-white transition-colors hover:cursor-pointer" aria-label="Learn More">
+                                LEARN MORE
+                            </button>
+                        </Link>
+                    </div>
+                </div>
             </div>
 
-            <div className="mt-20 flex flex-col items-center justify-center lg:flex-row" ref={section2}>
-                <div className="mt-8 w-4/5 lg:ml-24 lg:w-1/2">
-                    <span className="font-museo-sans text-6xl font-semibold leading-tight">
+            <div className="flex lg:flex-row flex-col justify-between items-center mx-auto mt-38 w-full max-w-[95%] lg:max-w-[85%]" ref={section2}>
+                <div className="order-1 lg:order-1 lg:mr-auto w-4/5 lg:w-1/2 lg:self-center">
+                    <span className="font-museo-sans font-semibold text-6xl leading-tight">
                         FCCLA at
                         {" "}
                         <br />
                         {" "}
                         Issaquah High
                     </span>
-                    <span className="mt-6 block font-montserrat text-xl font-light leading-8 tracking-widest lg:ml-4 lg:mr-20">
+                    <span className="block mt-6 font-light font-montserrat text-xl leading-8 tracking-widest">
                         Our chapter stands out with a passionate community of leaders dedicated to making a difference. We take pride in our volunteering projects, strong teamwork, and commitment to personal and community growth!
                     </span>
                     <Link to="/about">
-                        <button className="ml-4 mt-10 bg-fcclared-100 px-6 py-3 font-museo-sans font-medium text-white transition-colors hover:bg-fcclared-200 hover:cursor-pointer" aria-label="Learn More">
+                        <button className="bg-fcclared-100 hover:bg-fcclared-200 mt-10 px-6 py-3 font-medium font-museo-sans text-white transition-colors hover:cursor-pointer" aria-label="Learn More">
                             LEARN MORE
                         </button>
                     </Link>
                 </div>
-                <div className="mt-12 w-4/5 lg:mt-0 lg:w-1/2">
+                <div className="flex lg:justify-end order-2 lg:order-2 mt-12 lg:mt-0 w-[90%] md:w-[70%] lg:w-1/2 lg:self-center">
                     <img
                         src="/assets/imgs/chapter/volunteering1.webp"
-                        className="mx-auto max-h-[550px] max-w-full rounded-[55px] object-cover lg:mx-0 lg:max-w-[550px]"
+                        className="mx-auto lg:mx-0 rounded-[55px] max-w-full lg:max-w-[550px] lg:max-h-[550px] object-cover"
                         alt="IHS Chapter Volunteering"
                     />
                 </div>
             </div>
 
-            <div className="mt-20 flex flex-col items-center justify-center lg:flex-row" ref={section3}>
-                <div className="flex w-4/5 flex-col items-center gap-4 lg:w-1/2">
-                    <span className="text-center font-museo-sans text-6xl font-semibold leading-tight">
+            <div className="flex lg:flex-row flex-col justify-center items-center mt-20" ref={section3}>
+                <div className="flex flex-col items-center gap-4 w-4/5 lg:w-1/2">
+                    <span className="font-museo-sans font-semibold text-6xl text-center leading-tight">
                         Interested in joining?
                     </span>
-                    <span className="block text-center font-montserrat text-xl font-light leading-8 tracking-widest">
+                    <span className="block font-light font-montserrat text-center text-xl leading-8 tracking-widest">
                         We are always looking for new members!
                     </span>
                     <Link to="/about#join">
-                        <button className="mt-2 w-fit bg-fcclared-100 px-6 py-3 font-museo-sans font-medium text-white transition-colors hover:bg-fcclared-200 hover:cursor-pointer" aria-label="Join Now">
+                        <button className="bg-fcclared-100 hover:bg-fcclared-200 mt-2 px-6 py-3 w-fit font-medium font-museo-sans text-white transition-colors hover:cursor-pointer" aria-label="Join Now">
                             JOIN NOW
                         </button>
                     </Link>
                 </div>
             </div>
-            <div className="flex w-full items-center justify-center mt-16 gap-6 flex-col md:flex-row">
+            <div className="flex md:flex-row flex-col justify-center items-center gap-6 mt-16 w-full">
                 <div>
                     <a
                         href="https://www.instagram.com/issaquahfccla"
                         target="_blank"
                         rel="noreferrer noopener"
-                        className="flex items-center gap-2 text-xl font-montserrat font-medium text-charcoal"
+                        className="flex items-center gap-2 font-medium font-montserrat text-charcoal text-xl"
                     >
                         <FontAwesomeIcon icon={faInstagram} size="2xl" />
                         Instagram
@@ -198,7 +200,7 @@ function Landing({ lenis }: LandingProps) {
                         href="https://www.facebook.com/issaquah.fccla"
                         target="_blank"
                         rel="noreferrer noopener"
-                        className="flex items-center gap-2 text-xl font-montserrat font-medium text-charcoal"
+                        className="flex items-center gap-2 font-medium font-montserrat text-charcoal text-xl"
                     >
                         <FontAwesomeIcon icon={faFacebookSquare} size="2xl" />
                         Facebook
@@ -209,7 +211,7 @@ function Landing({ lenis }: LandingProps) {
                         href="https://groupme.com/join_group/102806035/9KEzZ6yP"
                         target="_blank"
                         rel="noreferrer noopener"
-                        className="flex items-center gap-2 text-xl font-montserrat font-medium text-charcoal"
+                        className="flex items-center gap-2 font-medium font-montserrat text-charcoal text-xl"
                     >
                         <img src="/assets/imgs/logos/groupme.svg" className="w-11" alt="Group Me Logo" />
                         GroupMe!

@@ -4,12 +4,12 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 
 function Footer() {
     return (
-        <div className="relative z-10 mt-20 h-auto w-full bg-charcoal p-4 text-gray-300 shadow-sm lg:h-64">
+        <div className="relative z-10 bg-charcoal shadow-sm mt-20 p-4 w-full h-auto lg:h-64 text-gray-300">
             {/* Main content columns */}
-            <div className="mb-6 mt-4 flex w-full flex-col justify-between lg:mb-0 lg:flex-row">
-                <div className="mb-8 flex w-full items-center justify-center lg:mb-0 lg:w-1/3">
-                    <div className="flex w-full max-w-sm flex-col items-start gap-4 px-4 lg:ml-24 lg:px-0">
-                        <span className="font-tabletGothic text-xl font-bold">
+            <div className="flex lg:flex-row flex-col justify-between mt-4 mb-6 lg:mb-0 w-full">
+                <div className="flex justify-center items-center mb-8 lg:mb-0 w-full lg:w-1/3">
+                    <div className="flex flex-col items-start gap-4 lg:ml-24 px-4 lg:px-0 w-full max-w-sm">
+                        <span className="font-bold font-tabletGothic text-xl">
                             Issaquah High School FCCLA
                         </span>
                         <span className="font-montserrat leading-relaxed">
@@ -18,34 +18,34 @@ function Footer() {
                         </span>
                     </div>
                 </div>
-                <div className="mb-8 flex w-full justify-center lg:mb-0 lg:w-1/3">
+                <div className="flex justify-center mb-8 lg:mb-0 w-full lg:w-1/3">
                     <div className="flex flex-col gap-4">
-                        <span className="font-tabletGothic text-xl font-bold">Required PDF Files</span>
-                        <ul className="list-disc font-montserrat">
+                        <span className="font-bold font-tabletGothic text-xl">Required PDF Files</span>
+                        <ul className="font-montserrat list-disc">
                             <li>
-                                <a href="/ProjectIdentificationPage.pdf" className="underline transition-colors hover:text-fcclared-100">
+                                <a href="/ProjectIdentificationPage.pdf" className="hover:text-fcclared-100 underline transition-colors">
                                     Project Identification Page
                                 </a>
                             </li>
                             <li>
-                                <a href="/PPS.pdf" className="underline transition-colors hover:text-fcclared-100">
+                                <a href="/PPS.pdf" className="hover:text-fcclared-100 underline transition-colors">
                                     Planning Process Summary Page
                                 </a>
                             </li>
                             <li>
-                                <a href="/PPS.pdf" className="underline transition-colors hover:text-fcclared-100">
+                                <a href="/PPS.pdf" className="hover:text-fcclared-100 underline transition-colors">
                                     Evidence of Online Summary Form Submission
                                 </a>
                             </li>
                             <li>
-                                <a href="/workscited.pdf" className="underline transition-colors hover:text-fcclared-100">
+                                <a href="/workscited.pdf" className="hover:text-fcclared-100 underline transition-colors">
                                     Works Cited
                                 </a>
                             </li>
                         </ul>
                     </div>
                 </div>
-                <div className="flex w-full items-center justify-center lg:w-1/3">
+                <div className="flex justify-center items-center w-full lg:w-1/3">
                     <div className="items-center">
                         <div className="flex flex-col gap-4 font-montserrat">
                             <a
@@ -80,12 +80,12 @@ function Footer() {
                 </div>
             </div>
             {/* Footer bottom bar */}
-            <div className="relative flex flex-col justify-between border-t border-solid border-[#8f8f8f4a] pt-4 lg:absolute lg:inset-x-10 lg:bottom-6 lg:flex-row lg:pt-0">
-                <div className="ml-2 mt-3 text-center lg:ml-2 lg:text-left">
-                    <span className="text-xs text-gray-300">© 2025 Issaquah High School FCCLA</span>
+            <div className="relative lg:bottom-6 lg:absolute lg:inset-x-10 flex lg:flex-row flex-col justify-between border-[#8f8f8f4a] pt-4 lg:pt-0 border-t border-solid">
+                <div className="mt-3 ml-2 lg:ml-2 text-center lg:text-left">
+                    <span className="text-gray-300 text-xs">© 2025 Issaquah High School FCCLA</span>
                 </div>
-                <div className="mr-2 mt-3 text-center lg:mr-2 lg:text-right">
-                    <span className="text-xs text-gray-300">
+                <div className="lg:text-right mt-3 mr-2 lg:mr-2 text-center">
+                    <span className="text-gray-300 text-xs">
                         Made by
                         {" "}
                         <a href="https://eduardohartz.dev" target="_blank" className="underline">
