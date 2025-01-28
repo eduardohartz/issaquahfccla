@@ -30,7 +30,7 @@ function Contact() {
                     <div className="p-4">
                         <span className="block font-light font-montserrat text-center text-xl leading-8 tracking-widest">
                             <FontAwesomeIcon icon={faPhone} className="mr-2 text-greyscale-800" />
-                            (425) 837-6000
+                            (425) 837-6072
                         </span>
                     </div>
                     <div className="p-4">
