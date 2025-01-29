@@ -97,8 +97,8 @@ function Landing({ lenis }: LandingProps) {
                             Explore Issaquah High FCCLA, where students lead, grow, and create lasting impact. Learn more and get involved! Files for the STAR Event are available on the footer.
                         </span>
                     </div>
-                    <div className="flex justify-center lg:justify-end mt-10 lg:mt-0 sm:px-0 lg:px-0 lg:pl-18 w-[90%] md:w-[70%] lg:w-1/2">
-                        <div className="rounded-[42px] lg:rounded-[62px] overflow-clip">
+                    <div className="flex justify-center lg:justify-end mt-10 lg:mt-0 sm:px-0 lg:px-0 lg:w-1/2">
+                        <div className="rounded-[42px] lg:rounded-[62px] w-[90%] md:w-[88%] overflow-clip">
                             <ImageGallery
                                 items={images}
                                 showThumbnails={false}
@@ -116,10 +116,10 @@ function Landing({ lenis }: LandingProps) {
 
             <div className="flex lg:flex-row flex-col justify-between items-center mx-auto mt-38 lg:mt-10 w-full max-w-[95%] lg:max-w-[85%]" ref={section1}>
 
-                <div className="order-2 lg:order-1 mt-12 lg:mt-0 w-[90%] md:w-[70%] lg:w-1/2 lg:self-start">
+                <div className="order-2 lg:order-1 mt-12 lg:mt-0 lg:w-1/2 lg:self-start">
                     <img
                         src="/assets/imgs/fccla/nationals.webp"
-                        className="mx-auto lg:mx-0 rounded-[55px] max-w-full lg:max-w-[550px] lg:max-h-[550px] object-cover"
+                        className="mx-auto lg:mx-0 rounded-[55px] w-[90%] md:w-[88%] object-cover"
                         alt="FCCLA Nationals 2024"
                     />
                 </div>
@@ -159,10 +159,10 @@ function Landing({ lenis }: LandingProps) {
                         </button>
                     </Link>
                 </div>
-                <div className="flex lg:justify-end order-2 lg:order-2 mt-12 lg:mt-0 w-[90%] md:w-[70%] lg:w-1/2 lg:self-center">
+                <div className="flex lg:justify-end order-2 lg:order-2 mt-12 lg:w-1/2 lg:self-center">
                     <img
                         src="/assets/imgs/chapter/volunteering1.webp"
-                        className="mx-auto lg:mx-0 rounded-[55px] max-w-full lg:max-w-[550px] lg:max-h-[550px] object-cover"
+                        className="mx-auto lg:mx-0 rounded-[55px] w-[90%] md:w-[88%] object-cover"
                         alt="IHS Chapter Volunteering"
                     />
                 </div>
