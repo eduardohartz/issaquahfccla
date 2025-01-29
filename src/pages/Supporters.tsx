@@ -52,6 +52,22 @@ function Supporters() {
                     <span className="block ml-2 font-light font-montserrat text-xl leading-8 tracking-widest">
                         Issaquah Boosters provides us with extra funding and support for our club, which helps run our club's operations and events. Thank you!
                     </span>
+                    <span className="font-museo-sans font-semibold text-3xl leading-tight">
+                        <a href="https://wa-fccla.org" target="_blank" className="text-supporting-electric-blue hover:text-charcoal underline transition-colors">
+                            Washington State FCCLA
+                        </a>
+                    </span>
+                    <span className="block ml-2 font-light font-montserrat text-xl leading-8 tracking-widest">
+                        Our state's FCCLA branch provides us with resources, leadership opportunities, events and more. They also ensure we stay aligned with state-level initiatives. Thank you!
+                    </span>
+                    <span className="font-museo-sans font-semibold text-3xl leading-tight">
+                        <a href="https://fcclainc.org" target="_blank" className="text-supporting-electric-blue hover:text-charcoal underline transition-colors">
+                            National FCCLA
+                        </a>
+                    </span>
+                    <span className="block ml-2 font-light font-montserrat text-xl leading-8 tracking-widest">
+                        The national FCCLA organization sets the framework for the entire FCCLA organization, developing our programs, competitions, initiatives, and core FCCLA values. Thank you so much!
+                    </span>
                 </div>
                 <div className="flex flex-col gap-6" id="who">
                     <span className="font-museo-sans font-semibold text-5xl leading-tight">

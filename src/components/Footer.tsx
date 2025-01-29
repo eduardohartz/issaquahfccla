@@ -81,8 +81,9 @@ function Footer() {
             </div>
             {/* Footer bottom bar */}
             <div className="relative lg:bottom-6 lg:absolute lg:inset-x-10 flex lg:flex-row flex-col justify-between border-[#8f8f8f4a] pt-4 lg:pt-0 border-t border-solid">
-                <div className="mt-3 ml-2 lg:ml-2 text-center lg:text-left">
-                    <span className="text-gray-300 text-xs">© 2025 Issaquah High School FCCLA</span>
+                <div className="flex mt-3 ml-2 lg:ml-2 text-center lg:text-left">
+                    <span className="text-gray-300 text-xs"> Issaquah High School FCCLA © 2025 licensed under CC BY-NC-ND 4.0</span>
+                    <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/"><img src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" className="mb-1 ml-1" /></a>
                 </div>
                 <div className="lg:text-right mt-3 mr-2 lg:mr-2 text-center">
                     <span className="text-gray-300 text-xs">

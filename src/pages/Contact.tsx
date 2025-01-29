@@ -18,25 +18,34 @@ function Contact() {
             </div>
             <div className="flex flex-col justify-center items-center gap-16 mx-auto w-[90%] max-w-[650px]">
                 <span className="block font-light font-montserrat text-center text-xl leading-8 tracking-widest">
-                    You can contact our chapter using the contact methods below. We'll get back to you as soon as possible!
+                    You can contact our chapter using the contact methods below. Please do not call between school hours (8:00am-3:00pm). We'll get back to you as soon as possible!
                 </span>
-                <div className="flex flex-col gap-2 rounded-lg">
-                    <div className="p-4">
+                <div className="flex flex-col gap-6 rounded-lg">
+                    <div className="flex flex-col items-center">
                         <span className="block font-light font-montserrat text-md md:text-xl lg:text-xl leading-8 tracking-widest">
                             <FontAwesomeIcon icon={faEnvelope} className="mr-2 text-greyscale-800" />
                             contact@issaquahfccla.org
                         </span>
+                        <span className="block font-light font-montserrat text-sm leading-8 tracking-widest">
+                            Main chapter email
+                        </span>
                     </div>
-                    <div className="p-4">
+                    <div className="flex flex-col items-center">
                         <span className="block font-light font-montserrat text-center text-xl leading-8 tracking-widest">
                             <FontAwesomeIcon icon={faPhone} className="mr-2 text-greyscale-800" />
                             (425) 837-6072
                         </span>
+                        <span className="block font-light font-montserrat text-sm leading-8 tracking-widest">
+                            Advisor's office phone
+                        </span>
                     </div>
-                    <div className="p-4">
+                    <div className="flex flex-col items-center">
                         <span className="block font-light font-montserrat text-center text-xl leading-8 tracking-widest">
                             <FontAwesomeIcon icon={faUser} className="mr-2 text-greyscale-800" />
                             Advisor - Mrs. Orton
+                        </span>
+                        <span className="block font-light font-montserrat text-sm leading-8 tracking-widest">
+                            Our chapter advisor
                         </span>
                     </div>
 
