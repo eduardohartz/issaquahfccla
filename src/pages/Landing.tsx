@@ -98,7 +98,7 @@ function Landing({ lenis }: LandingProps) {
                         </span>
                     </div>
                     <div className="flex justify-center lg:justify-end mt-10 lg:mt-0 sm:px-0 lg:px-0 lg:w-1/2">
-                        <div className="rounded-[42px] lg:rounded-[62px] w-[90%] xl:w-[70%] 3xl:w-[65%] overflow-clip">
+                        <div className="rounded-[42px] lg:rounded-[62px] w-[90%] 2xl:w-[80%] 3xl:w-[70%] overflow-clip">
                             <ImageGallery
                                 items={images}
                                 showThumbnails={false}
@@ -119,7 +119,7 @@ function Landing({ lenis }: LandingProps) {
                 <div className="order-2 lg:order-1 mt-12 lg:mt-0 lg:w-1/2 lg:self-start">
                     <img
                         src="/assets/imgs/fccla/nationals.webp"
-                        className="mx-auto lg:mx-0 rounded-[55px] w-[90%] xl:w-[70%] 3xl:w-[60%] object-cover"
+                        className="mx-auto lg:mx-0 rounded-[55px] w-[90%] 2xl:w-[80%] 3xl:w-[70%] object-cover"
                         alt="FCCLA Nationals 2024"
                         title="FCCLA. FCCLA Nationals 2024. Facebook"
                     />
@@ -163,7 +163,7 @@ function Landing({ lenis }: LandingProps) {
                 <div className="flex lg:justify-end order-2 lg:order-2 mt-12 lg:w-1/2 lg:self-center">
                     <img
                         src="/assets/imgs/chapter/volunteering1.webp"
-                        className="mx-auto lg:mx-0 rounded-[55px] w-[90%] xl:w-[70%] 3xl:w-[60%] object-cover"
+                        className="mx-auto lg:mx-0 rounded-[55px] w-[90%] 2xl:w-[80%] 3xl:w-[70%] object-cover"
                         alt="IHS Chapter Volunteering"
                     />
                 </div>

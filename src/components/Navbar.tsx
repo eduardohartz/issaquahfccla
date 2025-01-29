@@ -12,7 +12,7 @@ function Navbar({ page }: { page: string }) {
 
     return (
         <>
-            <div className="top-0 z-10 fixed xl:flex justify-between items-center hidden bg-white p-4 w-full h-32 text-black">
+            <div className="top-0 z-10 fixed nav:flex justify-between items-center hidden bg-white p-4 w-full h-32 text-black">
                 <div className="flex justify-start items-center">
                     <img src="/assets/imgs/logos/fcclalogo.webp" className="ml-16 w-auto h-24" alt="FCCLA Logo" />
                     <img src="/assets/imgs/logos/ihslogo1.webp" className="ml-6 w-auto h-20" alt="IHS Logo" />
@@ -33,7 +33,7 @@ function Navbar({ page }: { page: string }) {
                 </div>
 
             </div>
-            <div className="top-0 z-10 fixed flex justify-between items-center xl:hidden bg-white p-4 w-full h-28 text-black">
+            <div className="top-0 z-10 fixed flex justify-between items-center nav:hidden bg-white p-4 w-full h-28 text-black">
                 <div className="flex justify-start items-center">
                     <img
                         src="/assets/imgs/logos/fcclalogo.webp"
@@ -42,7 +42,7 @@ function Navbar({ page }: { page: string }) {
                     />
                     <img src="/assets/imgs/logos/ihslogo1.webp" className="ml-6 w-auto h-12" alt="IHS Logo" />
                 </div>
-                <div className="top-8 right-10 z-10 fixed xl:hidden">
+                <div className="top-8 right-10 z-10 fixed nav:hidden">
                     <button onClick={toggleMenu} className="focus:outline-hidden hover:cursor-pointer" aria-label="Open Navigation Menu">
                         <FontAwesomeIcon icon={faBars} size="3x" className="w-9" />
                     </button>
