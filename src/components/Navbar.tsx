@@ -17,7 +17,7 @@ function Navbar({ page }: { page: string }) {
                     <img src="/assets/imgs/logos/fcclalogo.webp" className="ml-16 w-auto h-24" alt="FCCLA Logo" />
                     <img src="/assets/imgs/logos/ihslogo1.webp" className="ml-6 w-auto h-20" alt="IHS Logo" />
                 </div>
-                <div className="flex justify-end items-center space-x-8 mr-16 font-medium font-museo-sans text-sm 2xl:text-lg xl:text-base uppercase">
+                <div className="flex justify-end items-center space-x-8 mr-16 font-medium font-museo-sans text-sm 2xl:text-lg uppercase">
                     <Link to="/" className={page === "/" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}>Home</Link>
                     <Link to="/fccla" className={page === "/fccla" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}>What is FCCLA</Link>
                     <Link to="/about" className={page === "/about" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}>About us</Link>
