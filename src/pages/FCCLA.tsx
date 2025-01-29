@@ -38,7 +38,7 @@ function FCCLA() {
                         Family, Career and Community Leaders of America (FCCLA) is a national Career and Technical Student Organization! Learn more below.
                     </span>
                 </div>
-                <img src="/assets/imgs/fccla/students.webp" className="rounded-3xl w-[90%] max-w-[1000px] h-[350px] object-[50%_30%] object-cover" alt="FCCLA National Officers" />
+                <img src="/assets/imgs/fccla/students.webp" className="rounded-3xl w-[90%] max-w-[1000px] h-[350px] object-[50%_30%] object-cover" alt="FCCLA National Officers" title="FCCLA. FCCLA National Officers 2025. Fcclainc.org" />
             </div>
 
             <div className="flex flex-col justify-center items-center gap-16 mx-auto w-[90%] max-w-[1000px]">

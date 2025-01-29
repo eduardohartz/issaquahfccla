@@ -121,6 +121,7 @@ function Landing({ lenis }: LandingProps) {
                         src="/assets/imgs/fccla/nationals.webp"
                         className="mx-auto lg:mx-0 rounded-[55px] w-[90%] md:w-[88%] object-cover"
                         alt="FCCLA Nationals 2024"
+                        title="FCCLA. FCCLA Nationals 2024. Facebook"
                     />
                 </div>
 
