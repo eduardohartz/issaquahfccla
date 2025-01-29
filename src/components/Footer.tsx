@@ -23,7 +23,7 @@ function Footer() {
                         <span className="font-bold font-tabletGothic text-xl">Required PDF Files</span>
                         <ul className="font-montserrat list-disc">
                             <li>
-                                <a href="/ProjectIdentificationPage.pdf" className="hover:text-fcclared-100 underline transition-colors">
+                                <a href="/PIP.pdf" className="hover:text-fcclared-100 underline transition-colors">
                                     Project Identification Page
                                 </a>
                             </li>
@@ -33,7 +33,7 @@ function Footer() {
                                 </a>
                             </li>
                             <li>
-                                <a href="/PIP.pdf" className="hover:text-fcclared-100 underline transition-colors">
+                                <a href="/SFS.pdf" className="hover:text-fcclared-100 underline transition-colors">
                                     Evidence of Online Summary Form Submission
                                 </a>
                             </li>
