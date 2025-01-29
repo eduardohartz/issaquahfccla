@@ -98,7 +98,7 @@ function Landing({ lenis }: LandingProps) {
                         </span>
                     </div>
                     <div className="flex justify-center lg:justify-end mt-10 lg:mt-0 sm:px-0 lg:px-0 lg:w-1/2">
-                        <div className="rounded-[42px] lg:rounded-[62px] w-[90%] md:w-[88%] overflow-clip">
+                        <div className="rounded-[42px] lg:rounded-[62px] w-[90%] md:w-[88%] xl:w-[70%] overflow-clip">
                             <ImageGallery
                                 items={images}
                                 showThumbnails={false}
@@ -119,7 +119,7 @@ function Landing({ lenis }: LandingProps) {
                 <div className="order-2 lg:order-1 mt-12 lg:mt-0 lg:w-1/2 lg:self-start">
                     <img
                         src="/assets/imgs/fccla/nationals.webp"
-                        className="mx-auto lg:mx-0 rounded-[55px] w-[90%] md:w-[88%] object-cover"
+                        className="mx-auto lg:mx-0 rounded-[55px] w-[90%] md:w-[88%] xl:w-[70%] object-cover"
                         alt="FCCLA Nationals 2024"
                         title="FCCLA. FCCLA Nationals 2024. Facebook"
                     />
@@ -127,14 +127,14 @@ function Landing({ lenis }: LandingProps) {
 
                 <div className="flex justify-end order-1 lg:order-2 mt-8 w-4/5 lg:w-1/2 lg:self-center">
                     <div className="w-fit">
-                        <span className="font-museo-sans font-semibold text-6xl leading-tight">
+                        <span className="font-museo-sans font-semibold text-5xl lg:text-6xl 2xl:text-7xl leading-tight">
                             So... What even is FCCLA?
                         </span>
-                        <span className="block mt-6 w-auto font-light font-montserrat text-xl leading-8 tracking-widest">
+                        <span className="block mt-6 w-auto font-light font-montserrat text-xl 2xl:text-2xl leading-8 tracking-widest">
                             FCCLA is a student-led organization focused on leadership, personal growth, and making a difference in your community!
                         </span>
                         <Link to="/fccla">
-                            <button className="bg-fcclared-100 hover:bg-fcclared-200 mt-10 px-6 py-3 font-medium font-museo-sans text-white transition-colors hover:cursor-pointer" aria-label="Learn More">
+                            <button className="bg-fcclared-100 hover:bg-fcclared-200 mt-10 px-6 2xl:px-8 py-3 2xl:py-4 font-medium font-museo-sans text-white transition-colors hover:cursor-pointer" aria-label="Learn More">
                                 LEARN MORE
                             </button>
                         </Link>
@@ -144,18 +144,18 @@ function Landing({ lenis }: LandingProps) {
 
             <div className="flex lg:flex-row flex-col justify-between items-center mx-auto mt-38 w-full max-w-[95%] lg:max-w-[85%]" ref={section2}>
                 <div className="order-1 lg:order-1 lg:mr-auto w-4/5 lg:w-1/2 lg:self-center">
-                    <span className="font-museo-sans font-semibold text-6xl leading-tight">
+                    <span className="font-museo-sans font-semibold text-5xl lg:text-6xl 2xl:text-7xl leading-tight">
                         FCCLA at
                         {" "}
                         <br />
                         {" "}
                         Issaquah High
                     </span>
-                    <span className="block mt-6 font-light font-montserrat text-xl leading-8 tracking-widest">
+                    <span className="block mt-6 font-light font-montserrat text-xl 2xl:text-2xl leading-8 tracking-widest">
                         Our chapter stands out with a passionate community of leaders dedicated to making a difference. We take pride in our volunteering projects, strong teamwork, and commitment to personal and community growth!
                     </span>
                     <Link to="/about">
-                        <button className="bg-fcclared-100 hover:bg-fcclared-200 mt-10 px-6 py-3 font-medium font-museo-sans text-white transition-colors hover:cursor-pointer" aria-label="Learn More">
+                        <button className="bg-fcclared-100 hover:bg-fcclared-200 mt-10 px-6 2xl:px-8 py-3 2xl:py-4 font-medium font-museo-sans text-white transition-colors hover:cursor-pointer" aria-label="Learn More">
                             LEARN MORE
                         </button>
                     </Link>
@@ -163,7 +163,7 @@ function Landing({ lenis }: LandingProps) {
                 <div className="flex lg:justify-end order-2 lg:order-2 mt-12 lg:w-1/2 lg:self-center">
                     <img
                         src="/assets/imgs/chapter/volunteering1.webp"
-                        className="mx-auto lg:mx-0 rounded-[55px] w-[90%] md:w-[88%] object-cover"
+                        className="mx-auto lg:mx-0 rounded-[55px] w-[90%] md:w-[88%] xl:w-[70%] object-cover"
                         alt="IHS Chapter Volunteering"
                     />
                 </div>
@@ -171,14 +171,14 @@ function Landing({ lenis }: LandingProps) {
 
             <div className="flex lg:flex-row flex-col justify-center items-center mt-20" ref={section3}>
                 <div className="flex flex-col items-center gap-4 w-4/5 lg:w-1/2">
-                    <span className="font-museo-sans font-semibold text-6xl text-center leading-tight">
+                    <span className="font-museo-sans font-semibold text-5xl text-center lg:text-6xl 2xl:text-7xl leading-tight">
                         Interested in joining?
                     </span>
-                    <span className="block font-light font-montserrat text-center text-xl leading-8 tracking-widest">
+                    <span className="block font-light font-montserrat text-center text-xl 2xl:text-2xl leading-8 tracking-widest">
                         We are always looking for new members!
                     </span>
                     <Link to="/about#join">
-                        <button className="bg-fcclared-100 hover:bg-fcclared-200 mt-2 px-6 py-3 w-fit font-medium font-museo-sans text-white transition-colors hover:cursor-pointer" aria-label="Join Now">
+                        <button className="bg-fcclared-100 hover:bg-fcclared-200 mt-2 px-6 2xl:px-8 py-3 2xl:py-4 w-fit font-medium font-museo-sans text-white transition-colors hover:cursor-pointer" aria-label="Join Now">
                             JOIN NOW
                         </button>
                     </Link>

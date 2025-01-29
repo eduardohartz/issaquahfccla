@@ -29,6 +29,8 @@ layer(base);
   --font-montserrat: Montserrat, sans-serif;
   --font-museo-sans: MuseoSans, sans-serif;
   --font-tablet-gothic: TabletGothic, sans-serif;
+
+  --breakpoint-3xl: 161rem;
 }
 
 /*

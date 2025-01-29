@@ -17,7 +17,7 @@ function Navbar({ page }: { page: string }) {
                     <img src="/assets/imgs/logos/fcclalogo.webp" className="ml-16 w-auto h-24" alt="FCCLA Logo" />
                     <img src="/assets/imgs/logos/ihslogo1.webp" className="ml-6 w-auto h-20" alt="IHS Logo" />
                 </div>
-                <div className="flex justify-end items-center space-x-8 mr-16 font-medium font-museo-sans text-sm uppercase">
+                <div className="flex justify-end items-center space-x-8 mr-16 font-medium font-museo-sans text-sm 2xl:text-lg xl:text-base uppercase">
                     <Link to="/" className={page === "/" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}>Home</Link>
                     <Link to="/fccla" className={page === "/fccla" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}>What is FCCLA</Link>
                     <Link to="/about" className={page === "/about" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}>About us</Link>
@@ -26,7 +26,7 @@ function Navbar({ page }: { page: string }) {
                     <Link to="/supporters" className={page === "/supporters" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}>Supporters</Link>
                     <Link to="/contact" className={page === "/contact" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}>Contact</Link>
                     <Link to="/about#join" className={page === "/contact" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}>
-                        <button className="bg-fcclared-100 hover:bg-fcclared-200 px-6 py-3 font-medium font-museo-sans text-white transition-colors hover:cursor-pointer" aria-label="Join Now">
+                        <button className="bg-fcclared-100 hover:bg-fcclared-200 px-6 2xl:px-8 py-3 2xl:py-4 font-medium font-museo-sans text-white transition-colors hover:cursor-pointer" aria-label="Join Now">
                             JOIN NOW
                         </button>
                     </Link>

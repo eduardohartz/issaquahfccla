@@ -4,14 +4,14 @@ function Officers() {
             <title>Chapter Officers | Issaquah FCCLA</title>
             <div className="flex flex-col items-center gap-14 mt-40 w-screen h-screen">
                 <div className="flex flex-col items-center gap-4 w-[90%] lg:w-1/2">
-                    <span className="font-museo-sans font-semibold text-6xl text-center leading-tight">
+                    <span className="font-museo-sans font-semibold text-5xl text-center lg:text-6xl 2xl:text-7xl leading-tight">
                         Chapter Officers
                     </span>
-                    <span className="block font-light font-montserrat text-center text-xl leading-8 tracking-widest">
+                    <span className="block font-light font-montserrat text-center text-xl 2xl:text-2xl leading-8 tracking-widest">
                         Our chapter officers are the cornerstone of our chapter. They lead our chapter in all of our activities and events. Learn more about them below.
                     </span>
                 </div>
-                <img src="/assets/imgs/chapter/officers/allofficers.webp" className="rounded-3xl w-[90%] max-w-[1000px] h-[350px] object-[50%_30%] object-cover" alt="IHS Chapter Officers" />
+                <img src="/assets/imgs/chapter/officers/allofficers.webp" className="rounded-3xl w-[90%] xl:w-[60%] 2xl:w-[65%] 3xl:w-[55%] h-auto md:aspect-[1000/350] object-[50%_30%] object-cover" alt="IHS Chapter Officers" />
             </div>
 
             <div className="justify-items-center gap-16 grid grid-cols-1 lg:grid-cols-2 mx-auto w-fit max-w-[90%]">
