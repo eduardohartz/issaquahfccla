@@ -74,7 +74,7 @@ function About() {
                         Our program of work (POW)
                     </span>
                     <span className="block font-light font-montserrat text-xl 2xl:text-2xl leading-8 tracking-widest">
-                        Our chapter’s <Link to={"/POW.pdf"} className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors">Program of Work</Link> is designed to provide a well-rounded experience for all members, focusing on personal growth, leadership development, and community impact. Every activity we host or participate in reflects the following core components:
+                        Our chapter’s <a href="/POW.pdf" className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors" target="_blank">Program of Work</a> is designed to provide a well-rounded experience for all members, focusing on personal growth, leadership development, and community impact. Every activity we host or participate in reflects the following core components:
                     </span>
                     <span className="block font-light font-montserrat text-xl 2xl:text-2xl leading-8 tracking-widest">
                         <ul className="my-4 ml-8 list-disc">
