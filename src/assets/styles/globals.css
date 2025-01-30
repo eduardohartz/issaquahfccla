@@ -31,7 +31,8 @@ layer(base);
   --font-tablet-gothic: TabletGothic, sans-serif;
 
   --breakpoint-3xl: 161rem;
-  --breakpoint-nav: 81.5rem;
+  --breakpoint-nav: 88.5rem;
+  --breakpoint-navtext: 101.5rem;
 }
 
 /*

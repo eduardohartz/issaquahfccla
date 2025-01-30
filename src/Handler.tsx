@@ -19,6 +19,7 @@ import Officers from "./pages/Officers"
 import Supporters from "./pages/Supporters"
 // 404
 import Unknown from "./pages/Unknown"
+import Calendar from "./pages/Calendar"
 
 function Handler() {
     const location = useLocation()
@@ -79,6 +80,14 @@ function Handler() {
                         element={(
                             <PageTransition key={currentRoute}>
                                 <About />
+                            </PageTransition>
+                        )}
+                    />
+                    <Route
+                        path="/calendar"
+                        element={(
+                            <PageTransition key={currentRoute}>
+                                <Calendar />
                             </PageTransition>
                         )}
                     />
