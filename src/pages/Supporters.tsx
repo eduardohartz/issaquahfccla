@@ -13,13 +13,13 @@ function Supporters() {
                 </div>
                 <div className="flex lg:flex-row flex-col items-center gap-8 md:gap-16 mt-6 md:mt-12">
                     <a href="https://isd411.org" target="_blank" rel="noreferrer">
-                        <img src="/assets/imgs/logos/isd.webp" className="h-16 sm:h-24 xl:h-32" alt="IHS Chapter Supporters" />
+                        <img src="/assets/imgs/logos/isd.webp" className="h-16 sm:h-24 2xl:h-32" alt="IHS Chapter Supporters" />
                     </a>
                     <a href="https://issaquahhigh.isd411.org/" target="_blank" rel="noreferrer">
-                        <img src="/assets/imgs/logos/ihslogo2.webp" className="h-16 sm:h-24 xl:h-32" alt="IHS Chapter Supporters" />
+                        <img src="/assets/imgs/logos/ihslogo2.webp" className="h-16 sm:h-24 2xl:h-32" alt="IHS Chapter Supporters" />
                     </a>
                     <a href="https://ihsboosters.org/Home" target="_blank" rel="noreferrer">
-                        <img src="/assets/imgs/logos/boosters.webp" className="h-18 sm:h-28 xl:h-32" alt="IHS Chapter Supporters" />
+                        <img src="/assets/imgs/logos/boosters.webp" className="h-18 sm:h-28 2xl:h-32" alt="IHS Chapter Supporters" />
                     </a>
                 </div>
             </div>
