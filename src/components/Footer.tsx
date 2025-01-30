@@ -23,22 +23,22 @@ function Footer() {
                         <span className="font-bold font-tabletGothic text-xl xl:text-2xl">Required PDF Files</span>
                         <ul className="ml-4 w-full font-montserrat xl:text-lg list-disc">
                             <li className="w-fit">
-                                <a href="/PIP.pdf" className="hover:text-fcclared-100 underline transition-colors">
+                                <a href="/PIP.pdf" className="hover:text-fcclared-100 underline transition-colors" target="_blank">
                                     Project Identification Page
                                 </a>
                             </li>
                             <li className="w-fit">
-                                <a href="/PPS.pdf" className="hover:text-fcclared-100 underline transition-colors">
+                                <a href="/PPS.pdf" className="hover:text-fcclared-100 underline transition-colors" target="_blank">
                                     Planning Process Summary Page
                                 </a>
                             </li>
                             <li className="w-fit">
-                                <a href="/SFS.pdf" className="hover:text-fcclared-100 underline transition-colors">
+                                <a href="/SFS.pdf" className="hover:text-fcclared-100 underline transition-colors" target="_blank">
                                     Evidence of Online Summary Form Submission
                                 </a>
                             </li>
                             <li className="w-fit">
-                                <a href="/workscited.pdf" className="hover:text-fcclared-100 underline transition-colors">
+                                <a href="/workscited.pdf" className="hover:text-fcclared-100 underline transition-colors" target="_blank">
                                     Works Cited
                                 </a>
                             </li>
@@ -83,13 +83,13 @@ function Footer() {
             <div className="flex lg:flex-row flex-col justify-between border-[#8f8f8f4a] lg:mx-5 mt-10 border-t border-solid text-xs xl:text-sm">
                 <div className="flex lg:flex-row flex-col items-center gap-2 mt-3 lg:ml-3 text-center lg:text-left">
                     <span className="text-gray-300"> Issaquah High School FCCLA © 2025 licensed under CC BY-NC-ND 4.0</span>
-                    <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/"><img src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" /></a>
+                    <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noreferrer noopener"><img src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" /></a>
                 </div>
                 <div className="lg:text-right mt-3 lg:mr-3 text-center">
                     <span className="text-gray-300">
                         Made by
                         {" "}
-                        <a href="https://eduardohartz.dev" target="_blank" className="underline">
+                        <a href="https://eduardohartz.dev" target="_blank" className="underline" rel="noreferrer noopener">
                             Eduardo Hartz
                         </a>
                         {" "}

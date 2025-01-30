@@ -12,13 +12,13 @@ function Supporters() {
                     </span>
                 </div>
                 <div className="flex lg:flex-row flex-col items-center gap-8 md:gap-16 mt-6 md:mt-12">
-                    <a href="https://isd411.org" target="_blank" rel="noreferrer">
+                    <a href="https://isd411.org" target="_blank" rel="noreferrer noopener">
                         <img src="/assets/imgs/logos/isd.webp" className="h-16 sm:h-24 2xl:h-32" alt="IHS Chapter Supporters" />
                     </a>
-                    <a href="https://issaquahhigh.isd411.org/" target="_blank" rel="noreferrer">
+                    <a href="https://issaquahhigh.isd411.org/" target="_blank" rel="noreferrer noopener">
                         <img src="/assets/imgs/logos/ihslogo2.webp" className="h-16 sm:h-24 2xl:h-32" alt="IHS Chapter Supporters" />
                     </a>
-                    <a href="https://ihsboosters.org/Home" target="_blank" rel="noreferrer">
+                    <a href="https://ihsboosters.org/Home" target="_blank" rel="noreferrer noopener">
                         <img src="/assets/imgs/logos/boosters.webp" className="h-18 sm:h-28 2xl:h-32" alt="IHS Chapter Supporters" />
                     </a>
                 </div>
@@ -29,7 +29,7 @@ function Supporters() {
                         Supporters
                     </span>
                     <span className="font-museo-sans font-semibold text-3xl 2xl:text-5xl leading-tight">
-                        <a href="https://isd411.org" target="_blank" className="text-supporting-electric-blue hover:text-charcoal underline transition-colors">
+                        <a href="https://isd411.org" target="_blank" className="text-supporting-electric-blue hover:text-charcoal underline transition-colors" rel="noreferrer noopener">
                             Issaquah School District
                         </a>
                     </span>
@@ -37,7 +37,7 @@ function Supporters() {
                         The Issaquah School District supports us in many ways, including providing us grants and venues to help us host our events. Thank you!
                     </span>
                     <span className="font-museo-sans font-semibold text-3xl 2xl:text-5xl leading-tight">
-                        <a href="https://issaquahhigh.isd411.org" target="_blank" className="text-supporting-electric-blue hover:text-charcoal underline transition-colors">
+                        <a href="https://issaquahhigh.isd411.org" target="_blank" className="text-supporting-electric-blue hover:text-charcoal underline transition-colors" rel="noreferrer noopener">
                             Issaquah High School
                         </a>
                     </span>
@@ -45,7 +45,7 @@ function Supporters() {
                         Issaquah High School and ASB help us by providing us with funding and promoting for our club. Thank you!
                     </span>
                     <span className="font-museo-sans font-semibold text-3xl 2xl:text-5xl leading-tight">
-                        <a href="https://ihsboosters.org" target="_blank" className="text-supporting-electric-blue hover:text-charcoal underline transition-colors">
+                        <a href="https://ihsboosters.org" target="_blank" className="text-supporting-electric-blue hover:text-charcoal underline transition-colors" rel="noreferrer noopener">
                             Issaquah Boosters
                         </a>
                     </span>
@@ -53,7 +53,7 @@ function Supporters() {
                         Issaquah Boosters provides us with extra funding and support for our club, which helps run our club's operations and events. Thank you!
                     </span>
                     <span className="font-museo-sans font-semibold text-3xl 2xl:text-5xl leading-tight">
-                        <a href="https://wa-fccla.org" target="_blank" className="text-supporting-electric-blue hover:text-charcoal underline transition-colors">
+                        <a href="https://wa-fccla.org" target="_blank" className="text-supporting-electric-blue hover:text-charcoal underline transition-colors" rel="noreferrer noopener">
                             Washington State FCCLA
                         </a>
                     </span>
@@ -61,7 +61,7 @@ function Supporters() {
                         Our state's FCCLA branch provides us with resources, leadership opportunities, events and more. They also ensure we stay aligned with state-level initiatives. Thank you!
                     </span>
                     <span className="font-museo-sans font-semibold text-3xl 2xl:text-5xl leading-tight">
-                        <a href="https://fcclainc.org" target="_blank" className="text-supporting-electric-blue hover:text-charcoal underline transition-colors">
+                        <a href="https://fcclainc.org" target="_blank" className="text-supporting-electric-blue hover:text-charcoal underline transition-colors" rel="noreferrer noopener">
                             National FCCLA
                         </a>
                     </span>
