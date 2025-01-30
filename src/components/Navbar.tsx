@@ -21,7 +21,7 @@ function Navbar({ page }: { page: string }) {
                     <Link to="/" className={page === "/" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}>Home</Link>
                     <Link to="/fccla" className={page === "/fccla" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}>What is FCCLA</Link>
                     <Link to="/about" className={page === "/about" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}>About us</Link>
-                    <Link to="/about" className={page === "/calendar" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}>Calendar</Link>
+                    <Link to="/calendar" className={page === "/calendar" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}>Calendar</Link>
                     <Link to="/awards" className={page === "/awards" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}>Awards</Link>
                     <Link to="/officers" className={page === "/officers" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}>Officers</Link>
                     <Link to="/supporters" className={page === "/supporters" ? "text-fcclared-100" : "transition-colors hover:text-fcclared-100"}>Supporters</Link>
