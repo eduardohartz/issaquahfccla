@@ -207,16 +207,9 @@ function Landing({ lenis }: LandingProps) {
                         Facebook
                     </a>
                 </div>
-                <div>
-                    <a
-                        href="https://groupme.com/join_group/102806035/9KEzZ6yP"
-                        target="_blank"
-                        rel="noreferrer noopener"
-                        className="flex items-center gap-2 font-medium font-montserrat text-charcoal text-xl"
-                    >
-                        <img src="/assets/imgs/logos/groupme.svg" className="w-11" alt="Group Me Logo" />
-                        GroupMe!
-                    </a>
+                <div className="flex items-center gap-2 font-medium font-montserrat text-charcoal text-xl hover:cursor-pointer" aria-label="To join the GroupMe, come to a meeting." title="To join the GroupMe, come to a meeting." onClick={() => alert("To join the GroupMe, come to a meeting.")}>
+                    <img src="/assets/imgs/logos/groupme.svg" className="w-11" alt="Group Me Logo" />
+                    GroupMe!
                 </div>
             </div>
         </>
