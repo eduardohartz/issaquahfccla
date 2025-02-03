@@ -1,4 +1,4 @@
-import { AnimatePresence } from "framer-motion"
+import { AnimatePresence } from "motion/react"
 import Lenis from "lenis"
 import { useEffect, useMemo, useState } from "react"
 import { Route, Routes, useLocation } from "react-router"
