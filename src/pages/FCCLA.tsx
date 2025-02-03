@@ -48,7 +48,9 @@ function FCCLA() {
                         What FCCLA does
                     </span>
                     <span className="block font-light font-montserrat text-xl 2xl:text-2xl leading-8 tracking-widest">
-                        <a href="https://fcclainc.org" target="_blank" className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors" rel="noreferrer noopener">FCCLA</a> helps students connect classroom learning with real-world applications. FCCLA focuses on core skills like child development, sustainable living, career planning, and more! This is done through hands on projects and competitions. Not only that, FCCLA fosters leadership, teamwork, and community engagement by encouraging students to take active roles in their schools and communities.
+                        <a href="https://fcclainc.org" target="_blank" className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors" rel="noreferrer noopener">FCCLA</a>
+                        {" "}
+                        helps students connect classroom learning with real-world applications. FCCLA focuses on core skills like child development, sustainable living, career planning, and more! This is done through hands on projects and competitions. Not only that, FCCLA fosters leadership, teamwork, and community engagement by encouraging students to take active roles in their schools and communities.
                     </span>
                 </div>
                 <div className="flex flex-col gap-6" id="fcs">
@@ -56,7 +58,17 @@ function FCCLA() {
                         Family and Consumer Sciences (FCS)
                     </span>
                     <span className="block font-light font-montserrat text-xl 2xl:text-2xl leading-8 tracking-widest">
-                        FCCLA is deeply rooted in <a href="https://www.aafcs.org/about/what-is-fcs" target="_blank" className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors" rel="noreferrer noopener">Family and Consumer Sciences</a> (FCS), which is a field dedicated to helping individuals develop practical skills that center on family, work, and community. FCS focuses on daily life skills, such as promoting well-being, building meaningful relationships, and managing resources. FCS helps people foster healthier life styles, and contribute to stronger families and communities. In Washington, some colleges that offer a degree FCS include Washington State University (<a href="https://hd.wsu.edu/ba-in-human-development/areas-of-study-certificates/family-and-consumer-sciences-teacher-certification/" target="_blank" className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors" rel="noreferrer noopener">WSU</a>), Central Washington University (<a href="https://www.cwu.edu/academics/family-consumer/" target="_blank" className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors" rel="noreferrer noopener">CWU</a>), and Seattle Pacific University (<a href="https://spu.edu/academics/college-of-arts-sciences/family-consumer-sciences" target="_blank" className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors" rel="noreferrer noopener">SPU</a>). This degree helps prepare individuals for careers in education, human services, and many other fields. FCS Skills are essential for personal and professional success.
+                        FCCLA is deeply rooted in
+                        {" "}
+                        <a href="https://www.aafcs.org/about/what-is-fcs" target="_blank" className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors" rel="noreferrer noopener">Family and Consumer Sciences</a>
+                        {" "}
+                        (FCS), which is a field dedicated to helping individuals develop practical skills that center on family, work, and community. FCS focuses on daily life skills, such as promoting well-being, building meaningful relationships, and managing resources. FCS helps people foster healthier life styles, and contribute to stronger families and communities. In Washington, some colleges that offer a degree FCS include Washington State University (
+                        <a href="https://hd.wsu.edu/ba-in-human-development/areas-of-study-certificates/family-and-consumer-sciences-teacher-certification/" target="_blank" className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors" rel="noreferrer noopener">WSU</a>
+                        ), Central Washington University (
+                        <a href="https://www.cwu.edu/academics/family-consumer/" target="_blank" className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors" rel="noreferrer noopener">CWU</a>
+                        ), and Seattle Pacific University (
+                        <a href="https://spu.edu/academics/college-of-arts-sciences/family-consumer-sciences" target="_blank" className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors" rel="noreferrer noopener">SPU</a>
+                        ). This degree helps prepare individuals for careers in education, human services, and many other fields. FCS Skills are essential for personal and professional success.
                     </span>
                 </div>
                 <div className="flex flex-col gap-6" id="benefits">

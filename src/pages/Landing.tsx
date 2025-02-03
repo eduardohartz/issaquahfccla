@@ -1,11 +1,11 @@
 import type Lenis from "lenis"
+import { faFacebookSquare, faInstagram } from "@fortawesome/free-brands-svg-icons"
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { gsap } from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
 import { useEffect, useRef } from "react"
 import ImageGallery from "react-image-gallery"
 import { Link } from "react-router"
-import { faFacebookSquare, faInstagram } from "@fortawesome/free-brands-svg-icons"
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 
 const images = [
     {

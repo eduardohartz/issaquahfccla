@@ -74,7 +74,11 @@ function Supporters() {
                         Becoming a supporter
                     </span>
                     <span className="block font-light font-montserrat text-xl 2xl:text-2xl leading-8 tracking-widest">
-                        Thank you so much for considering supporting our chapter! Becoming a supporter is very straight forward. Reach out to our club email at <a href="mailto:contact@issaquahfccla.org" className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors">contact@issaquahfccla.org</a> explaining how you want to support our club (this can be anything, from continued funding to volunteering opportunities), and we will get back to you as soon as possible! We appreciate your support.
+                        Thank you so much for considering supporting our chapter! Becoming a supporter is very straight forward. Reach out to our club email at
+                        {" "}
+                        <a href="mailto:contact@issaquahfccla.org" className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors">contact@issaquahfccla.org</a>
+                        {" "}
+                        explaining how you want to support our club (this can be anything, from continued funding to volunteering opportunities), and we will get back to you as soon as possible! We appreciate your support.
                     </span>
                 </div>
             </div>

@@ -58,7 +58,11 @@ function About() {
                         Who we are
                     </span>
                     <span className="block font-light font-montserrat text-xl 2xl:text-2xl leading-8 tracking-widest">
-                        We are Issaquah FCCLA, a long standing, nationally recognized FCCLA chapter. Our chapter reflects the core FCCLA values by fostering hands on skills such as communication, teamwork, and critical thinking. Our members actively engage in service projects that help improve our local community, while also building on their own skills. With lots of awards, and a history of harboring leaders, our chapter stands out as a leader in promoting <Link to={"/fccla#fcs"} className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors">FCS education</Link> and FCCLA's mission.
+                        We are Issaquah FCCLA, a long standing, nationally recognized FCCLA chapter. Our chapter reflects the core FCCLA values by fostering hands on skills such as communication, teamwork, and critical thinking. Our members actively engage in service projects that help improve our local community, while also building on their own skills. With lots of awards, and a history of harboring leaders, our chapter stands out as a leader in promoting
+                        {" "}
+                        <Link to="/fccla#fcs" className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors">FCS education</Link>
+                        {" "}
+                        and FCCLA's mission.
                     </span>
                 </div>
                 <div className="flex flex-col gap-6" id="what">
@@ -66,7 +70,14 @@ function About() {
                         What we do
                     </span>
                     <span className="block font-light font-montserrat text-xl 2xl:text-2xl leading-8 tracking-widest">
-                        Our chapter has many activities, all of our <Link to={"/calendar"} className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors">daily meetings and events</Link> are planned by our dedicated officers according to our <Link to={"/about#pow"} className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors">Program of Work</Link>. We host a lot of different events, including fundraisers, community service projects, and skill-building workshops that benefit both our members and in turn the Issaquah community. All of these events help our members gain valuable skills such as leadership, decision making, and creativity. Not only that, we help our members create passion projects to make a real impact on the community, as well as compete at regionals, state, and national FCCLA competitions.
+                        Our chapter has many activities, all of our
+                        {" "}
+                        <Link to="/calendar" className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors">daily meetings and events</Link>
+                        {" "}
+                        are planned by our dedicated officers according to our
+                        {" "}
+                        <Link to="/about#pow" className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors">Program of Work</Link>
+                        . We host a lot of different events, including fundraisers, community service projects, and skill-building workshops that benefit both our members and in turn the Issaquah community. All of these events help our members gain valuable skills such as leadership, decision making, and creativity. Not only that, we help our members create passion projects to make a real impact on the community, as well as compete at regionals, state, and national FCCLA competitions.
                     </span>
                 </div>
                 <div className="flex flex-col gap-6" id="pow">
@@ -74,7 +85,11 @@ function About() {
                         Our program of work (POW)
                     </span>
                     <span className="block font-light font-montserrat text-xl 2xl:text-2xl leading-8 tracking-widest">
-                        Our chapter’s <a href="/POW.pdf" className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors" target="_blank">Program of Work</a> is designed to provide a well-rounded experience for all members, focusing on personal growth, leadership development, and community impact. Every activity we host or participate in reflects the following core components:
+                        Our chapter’s
+                        {" "}
+                        <a href="/POW.pdf" className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors" target="_blank">Program of Work</a>
+                        {" "}
+                        is designed to provide a well-rounded experience for all members, focusing on personal growth, leadership development, and community impact. Every activity we host or participate in reflects the following core components:
                     </span>
                     <span className="block font-light font-montserrat text-xl 2xl:text-2xl leading-8 tracking-widest">
                         <ul className="my-4 ml-8 list-disc">
@@ -125,10 +140,34 @@ function About() {
                         How to join
                     </span>
                     <span className="block font-light font-montserrat text-xl 2xl:text-2xl leading-8 tracking-widest">
-                        Joining our chapter is very straight forward! To become an official member, there is a club fee of <u>$20</u>, plus you need an ASB membership, which is <u>$65</u>. While the official deadline to join and qualify for national recognition programs and competitions is <u>November 1st</u>, you’re welcome to join anytime throughout the year. To sign up, come to one of our Monday meetings (<u>snacks provided!</u>) after school and talk to Mrs. Orton, our advisor. Want to learn more about FCCLA? Visit our <u>club fair booth</u> at the start of the school year, attend our <u>STAR Events workshop</u>, or join us for <u>FCCLA trivia</u>. For updates and more insights into what we do, follow us on <a href="https://www.instagram.com/issaquahfccla" target="_blank" rel="noreferrer noopener" className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors">Instagram</a>!
+                        Joining our chapter is very straight forward! To become an official member, there is a club fee of
+                        {" "}
+                        <u>$20</u>
+                        , plus you need an ASB membership, which is
+                        {" "}
+                        <u>$65</u>
+                        . While the official deadline to join and qualify for national recognition programs and competitions is
+                        {" "}
+                        <u>November 1st</u>
+                        , you’re welcome to join anytime throughout the year. To sign up, come to one of our Monday meetings (
+                        <u>snacks provided!</u>
+                        ) after school and talk to Mrs. Orton, our advisor. Want to learn more about FCCLA? Visit our
+                        {" "}
+                        <u>club fair booth</u>
+                        {" "}
+                        at the start of the school year, attend our
+                        {" "}
+                        <u>STAR Events workshop</u>
+                        , or join us for
+                        {" "}
+                        <u>FCCLA trivia</u>
+                        . For updates and more insights into what we do, follow us on
+                        {" "}
+                        <a href="https://www.instagram.com/issaquahfccla" target="_blank" rel="noreferrer noopener" className="text-fcclared-100 hover:text-fcclared-200 underline transition-colors">Instagram</a>
+                        !
                     </span>
                 </div>
-            </div >
+            </div>
         </>
     )
 }

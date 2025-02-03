@@ -1,5 +1,5 @@
-import { AnimatePresence } from "motion/react"
 import Lenis from "lenis"
+import { AnimatePresence } from "motion/react"
 import { useEffect, useMemo, useState } from "react"
 import { Route, Routes, useLocation } from "react-router"
 
@@ -11,15 +11,15 @@ import PageTransition from "./components/PageTransition"
 // Routes
 import About from "./pages/About"
 import Awards from "./pages/Awards"
+import Calendar from "./pages/Calendar"
 import Contact from "./pages/Contact"
 import FCCLA from "./pages/FCCLA"
 import Landing from "./pages/Landing"
-import Officers from "./pages/Officers"
 
+import Officers from "./pages/Officers"
 import Supporters from "./pages/Supporters"
 // 404
 import Unknown from "./pages/Unknown"
-import Calendar from "./pages/Calendar"
 
 function Handler() {
     const location = useLocation()
@@ -44,13 +44,13 @@ function Handler() {
 
     useEffect(() => {
         if (isPageLoaded) {
-            lenis.stop();
-            lenis.start();
+            lenis.stop()
+            lenis.start()
             if (!location.hash) {
-                lenis.scrollTo(0);
+                lenis.scrollTo(0)
             }
         }
-    }, [location, isPageLoaded, lenis]);
+    }, [location, isPageLoaded, lenis])
 
     if (!isPageLoaded && lenis instanceof Lenis) {
         return
@@ -59,11 +59,11 @@ function Handler() {
     return (
         <>
             {isPageLoaded
-                && (
-                    <PageTransition key="navbar">
-                        <Navbar page={currentRoute} />
-                    </PageTransition>
-                )}
+            && (
+                <PageTransition key="navbar">
+                    <Navbar page={currentRoute} />
+                </PageTransition>
+            )}
             <AnimatePresence mode="wait">
                 <Routes location={location} key={currentRoute}>
                     {/* Main routes */}
@@ -144,11 +144,11 @@ function Handler() {
                 </Routes>
             </AnimatePresence>
             {isPageLoaded
-                && (
-                    <PageTransition key="footer">
-                        <Footer />
-                    </PageTransition>
-                )}
+            && (
+                <PageTransition key="footer">
+                    <Footer />
+                </PageTransition>
+            )}
         </>
     )
 }
