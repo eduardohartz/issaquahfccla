@@ -4,42 +4,26 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 
 function Footer() {
     return (
-        <div className="relative z-10 bg-charcoal shadow-sm mt-20 p-4 w-full text-gray-300">
+        <div className="z-10 relative bg-charcoal shadow-sm mt-20 p-4 w-full text-gray-300">
             {/* Main content columns */}
             <div className="flex lg:flex-row flex-col justify-between mt-6 w-full">
                 <div className="flex justify-center items-center mb-8 lg:mb-0 w-full lg:w-1/3">
                     <div className="flex flex-col items-start gap-4 px-4 lg:px-0 w-full lg:max-w-[80%]">
-                        <span className="font-bold font-tabletGothic text-xl xl:text-2xl">
-                            Issaquah High School FCCLA
-                        </span>
-                        <span className="font-montserrat xl:text-lg leading-relaxed">
-                            Made for 2025 FCCLA Chapter Website STAR Event.
-                            You can find the required PDF files to the right
-                        </span>
+                        <span className="font-tabletGothic font-bold text-xl xl:text-2xl">Issaquah High School FCCLA</span>
+                        <span className="font-montserrat xl:text-lg leading-relaxed">Made for 2025 FCCLA Chapter Website STAR Event. Now being used as the official website for our chapter.</span>
                     </div>
                 </div>
                 <div className="flex justify-center mb-8 lg:mb-0 w-full lg:w-1/3">
                     <div className="flex flex-col gap-4 px-4">
-                        <span className="font-bold font-tabletGothic text-xl xl:text-2xl">Required PDF Files</span>
+                        <span className="font-tabletGothic font-bold text-xl xl:text-2xl">Resources</span>
                         <ul className="ml-4 w-full font-montserrat xl:text-lg list-disc">
                             <li className="w-fit">
-                                <a href="/PIP.pdf" className="hover:text-fcclared-100 underline transition-colors" target="_blank">
-                                    Project Identification Page
-                                </a>
-                            </li>
-                            <li className="w-fit">
-                                <a href="/PPS.pdf" className="hover:text-fcclared-100 underline transition-colors" target="_blank">
-                                    Planning Process Summary Page
-                                </a>
-                            </li>
-                            <li className="w-fit">
-                                <a href="/SFS.pdf" className="hover:text-fcclared-100 underline transition-colors" target="_blank">
-                                    Evidence of Online Summary Form Submission
-                                </a>
-                            </li>
-                            <li className="w-fit">
-                                <a href="/workscited.pdf" className="hover:text-fcclared-100 underline transition-colors" target="_blank">
-                                    Works Cited
+                                <a
+                                    href="/assets/files/STAR_Events_25-26.zip"
+                                    className="hover:text-fcclared-100 underline transition-colors"
+                                    target="_blank"
+                                >
+                                    25-26 STAR Event Files
                                 </a>
                             </li>
                         </ul>
@@ -54,7 +38,10 @@ function Footer() {
                                 rel="noreferrer noopener"
                                 className="flex items-center gap-2"
                             >
-                                <FontAwesomeIcon icon={faInstagram} size="xl" />
+                                <FontAwesomeIcon
+                                    icon={faInstagram}
+                                    size="xl"
+                                />
                                 @issaquahfccla
                             </a>
                             <a
@@ -63,7 +50,11 @@ function Footer() {
                                 rel="noreferrer noopener"
                                 className="flex items-center gap-2"
                             >
-                                <FontAwesomeIcon icon={faLocationDot} size="xl" className="mr-1" />
+                                <FontAwesomeIcon
+                                    icon={faLocationDot}
+                                    size="xl"
+                                    className="mr-1"
+                                />
                                 Issaquah High School, WA
                             </a>
                             <a
@@ -72,7 +63,11 @@ function Footer() {
                                 rel="noreferrer noopener"
                                 className="flex items-center gap-2"
                             >
-                                <FontAwesomeIcon icon={faEnvelope} size="lg" className="mr-[2px]" />
+                                <FontAwesomeIcon
+                                    icon={faEnvelope}
+                                    size="lg"
+                                    className="mr-[2px]"
+                                />
                                 contact@issaquahfccla.org
                             </a>
                         </div>
@@ -80,16 +75,27 @@ function Footer() {
                 </div>
             </div>
             {/* Footer bottom bar */}
-            <div className="flex lg:flex-row flex-col justify-between border-[#8f8f8f4a] lg:mx-5 mt-10 border-t border-solid text-xs xl:text-sm">
-                <div className="flex lg:flex-row flex-col items-center gap-2 mt-3 lg:ml-3 text-center lg:text-left">
-                    <span className="text-gray-300"> Issaquah High School FCCLA © 2025 licensed under CC BY-NC-ND 4.0</span>
-                    <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noreferrer noopener"><img src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" /></a>
+            <div className="flex lg:flex-row flex-col justify-between lg:mx-5 mt-10 border-[#8f8f8f4a] border-t border-solid text-xs xl:text-sm">
+                <div className="flex lg:flex-row flex-col items-center gap-2 mt-3 lg:ml-3 lg:text-left text-center">
+                    <span className="text-gray-300"> Issaquah High School FCCLA © 2026 licensed under CC BY-NC-ND 4.0</span>
+                    <a
+                        href="https://creativecommons.org/licenses/by-nc-nd/4.0/"
+                        target="_blank"
+                        rel="noreferrer noopener"
+                    >
+                        <img src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" />
+                    </a>
                 </div>
-                <div className="lg:text-right mt-3 lg:mr-3 text-center">
+                <div className="mt-3 lg:mr-3 text-center lg:text-right">
                     <span className="text-gray-300">
                         Made by
                         {" "}
-                        <a href="https://eduardohartz.dev" target="_blank" className="underline" rel="noreferrer noopener">
+                        <a
+                            href="https://eduardohartz.dev"
+                            target="_blank"
+                            className="underline"
+                            rel="noreferrer noopener"
+                        >
                             Eduardo Hartz
                         </a>
                         {" "}

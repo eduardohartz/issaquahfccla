@@ -19,73 +19,76 @@ function Officers() {
             <div className="justify-items-center gap-16 grid grid-cols-1 lg:grid-cols-2 mx-auto w-fit max-w-[90%]">
                 <div className="flex flex-col gap-4 bg-greyscale-100 p-8 rounded-3xl max-w-[525px]">
                     <img
-                        src="/assets/imgs/chapter/officers/KayleneForister.webp"
-                        className="self-center rounded-2xl w-full h-[350px] md:h-[450px] lg:h-[525px] object-cover"
+                        src="/assets/imgs/chapter/officers/EduardoHartz.webp"
+                        className="self-center rounded-2xl w-full h-[350px] md:h-[450px] lg:h-[525px] object-[70%_20%] object-cover"
                         alt="IHS Chapter Officer"
                     />
-                    <span className="my-2 ml-2 font-museo-sans font-semibold text-3xl leading-tight">President - Kaylene Forister</span>
+                    <span className="my-2 ml-2 font-museo-sans font-semibold text-3xl leading-tight">President - Eduardo Hartz</span>
                     <span className="ml-2 font-museo-sans font-semibold text-xl leading-tight">Responsibilities</span>
                     <span className="block ml-2 font-montserrat font-light text-lg leading-8 tracking-widest">
-                        As President, I create the club agenda, provide event updates, organize chapter-wide activities, and I assign tasks to officers to keep everything running smoothly and ensure our Program
-                        of Work is being followed. I also manage behind-the-scenes responsibilities such as completing school forms and handling formal communication with administration and outside partners.
+                        As FCCLA Chapter President, I lead the planning and execution of club activities by creating meeting agendas, providing updates on events, and coordinating chapter-wide
+                        initiatives. I delegate responsibilities to officers to ensure smooth operations and alignment with our Program of Work. In addition, I manage administrative tasks such as
+                        completing required school documentation and maintaining professional communication with school administration and community partners.
                     </span>
                     <span className="ml-2 font-museo-sans font-semibold text-xl leading-tight">FCCLA and career goals</span>
                     <span className="block ml-2 font-montserrat font-light text-lg leading-8 tracking-widest">
-                        I want to gain a greater understanding of what leadership looks like amongst peers! There isn't much that sets me apart from others besides the fact that I want to actively teach others
-                        about service. Generally, my career goals are to develop working-class skills so I can uplift myself and the average person.
+                        Through FCCLA, I aim to strengthen my leadership skills by working collaboratively with my peers and leading through service. I am committed to helping others understand the
+                        value of community involvement and service-based leadership. These experiences support my broader career goal of developing practical, transferable skills that allow me to grow
+                        professionally while contributing positively to my community.
                     </span>
                 </div>
 
                 <div className="flex flex-col gap-4 bg-greyscale-100 p-8 rounded-3xl max-w-[525px]">
                     <img
-                        src="/assets/imgs/chapter/officers/MelissaLee.webp"
+                        src="/assets/imgs/chapter/officers/JacobForister.webp"
                         className="self-center rounded-2xl w-full h-[350px] md:h-[450px] lg:h-[525px] object-cover"
                         alt="IHS Chapter Officer"
                     />
-                    <span className="my-2 ml-2 font-museo-sans font-semibold text-3xl leading-tight">Vice President - Melissa Lee</span>
+                    <span className="my-2 ml-2 font-museo-sans font-semibold text-3xl leading-tight">Vice President - Jacob Forister</span>
                     <span className="ml-2 font-museo-sans font-semibold text-xl leading-tight">Responsibilities</span>
                     <span className="block ml-2 font-montserrat font-light text-lg leading-8 tracking-widest">
-                        As the FCCLA Vice President, my responsibilities include assisting the President in planning and leading meetings, creating presentations and projects to support our initiatives, and
-                        organizing fundraisers to support our goals. I also promote the club to encourage membership and ensure active participation, while keeping track of attendance to maintain engagement.
+                        Help manage, plan, and run meetings as well as support or fill in for any of the officers. Assist in council meetings and contribute in discussions/decisions.
                     </span>
                     <span className="ml-2 font-museo-sans font-semibold text-xl leading-tight">FCCLA and career goals</span>
                     <span className="block ml-2 font-montserrat font-light text-lg leading-8 tracking-widest">
-                        My service goal is to actively engage in volunteering to make a direct and positive impact on my community, helping people in need and supporting meaningful causes. My career goal is to
-                        become a leader who guides and uplifts others, using my skills to create opportunities and improve lives. FCCLA will help me develop leadership abilities, communication skills, and
-                        hands-on experience in serving others, preparing me to make a difference both now and in my future career. Through this organization, I can grow as a leader and help people in meaningful
-                        and lasting ways.
+                        I hope to grow my public speaking and leadership skills. This club is a great opportunity to do so whether you're on the board or not. I also hope to gain some experience in
+                        more professional career settings through competition and outreach to the community.
                     </span>
                 </div>
 
                 <div className="flex flex-col gap-4 bg-greyscale-100 p-8 rounded-3xl max-w-[525px]">
                     <img
-                        src="/assets/imgs/chapter/officers/AashiPuthran.webp"
+                        src="/assets/imgs/chapter/officers/FranceskaAcosta.webp"
                         className="self-center rounded-2xl w-full h-[350px] md:h-[450px] lg:h-[525px] object-cover"
                         alt="IHS Chapter Officer"
                     />
-                    <span className="my-2 ml-2 font-museo-sans font-semibold text-3xl leading-tight">Treasurer - Aashi Puthran</span>
+                    <span className="my-2 ml-2 font-museo-sans font-semibold text-3xl leading-tight">Treasurer - Franceska Acosta</span>
                     <span className="ml-2 font-museo-sans font-semibold text-xl leading-tight">Responsibilities</span>
                     <span className="block ml-2 font-montserrat font-light text-lg leading-8 tracking-widest">
-                        As the treasurer, I manage financial records, submit fundraising forms to the bookkeeper, and handle all money-related responsibilities for our chapter. I also help with written
-                        communications.
+                        My responsibilities within the club mainly have to do with our finances! This includes things such as maintaining communication with IHS’ bookkeeper (Ms. Pfeifle) about the
+                        club’s balance, getting requests for fundraising, and keeping track of the money the club spends
                     </span>
                     <span className="ml-2 font-museo-sans font-semibold text-xl leading-tight">FCCLA and career goals</span>
                     <span className="block ml-2 font-montserrat font-light text-lg leading-8 tracking-widest">
-                        Being a part of FCCLA, I would like to strengthen my leadership, communication, and decision-making skills. I hope to gain some valuable experience and knowledge for a variety of things
-                        that I can use in my future. Learning about different skills now will help me to be more successful professionally and personally later on. I can use what I know and apply it to different
-                        scenarios and situations.
+                        I wish to obtain good leadership skills especially in terms of socializing with people who are new to the club and seeking a similar opportunity to grow. Speaking of, I want to
+                        make this club a safe and comfortable yet active place for students to come out of their shell and take risks, like how it was for me. In the future, I’m looking to find
+                        something (social) psychology related as a career and my project last year centered around mental health and helping students who were emotionally struggling with several
+                        aspects of their life (school, social life) via letters. So, if I can help provide a space for future (and current) FCCLA students to flourish and be comfortable with their
+                        means of expression, that would make me very accomplished!
                     </span>
                 </div>
 
                 <div className="flex flex-col gap-4 bg-greyscale-100 p-8 rounded-3xl max-w-[525px]">
                     <img
-                        src="/assets/imgs/chapter/officers/SeanPawelczyk.webp"
+                        src="/assets/imgs/chapter/officers/AidenHo.webp"
                         className="self-center rounded-2xl w-full h-[350px] md:h-[450px] lg:h-[525px] object-cover"
                         alt="IHS Chapter Officer"
                     />
-                    <span className="my-2 ml-2 font-museo-sans font-semibold text-3xl leading-tight">Secretary - Sean Pawelczyk</span>
+                    <span className="my-2 ml-2 font-museo-sans font-semibold text-3xl leading-tight">Secretary - Aiden Ho</span>
                     <span className="ml-2 font-museo-sans font-semibold text-xl leading-tight">Responsibilities</span>
-                    <span className="block ml-2 font-montserrat font-light text-lg leading-8 tracking-widest">I take meeting minutes, track attendance, and manage club communications, like emails.</span>
+                    <span className="block ml-2 font-montserrat font-light text-lg leading-8 tracking-widest">
+                        I take meeting minutes, track attendance, and manage club communications, like emails.
+                    </span>
                     <span className="ml-2 font-museo-sans font-semibold text-xl leading-tight">FCCLA and career goals</span>
                     <span className="block ml-2 font-montserrat font-light text-lg leading-8 tracking-widest">
                         As the FCCLA secretary, I want to improve my organization and leadership skills while contributing to the group. Being part of FCCLA gives me experience working on projects and
@@ -95,38 +98,36 @@ function Officers() {
 
                 <div className="flex flex-col gap-4 bg-greyscale-100 p-8 rounded-3xl max-w-[525px]">
                     <img
-                        src="/assets/imgs/chapter/officers/LucyJones.webp"
+                        src="/assets/imgs/chapter/officers/SeanPawelczyk.webp"
                         className="self-center rounded-2xl w-full h-[350px] md:h-[450px] lg:h-[525px] object-cover"
                         alt="IHS Chapter Officer"
                     />
-                    <span className="my-2 ml-2 font-museo-sans font-semibold text-3xl leading-tight">Dir. of Community Service - Lucy Jones</span>
+                    <span className="my-2 ml-2 font-museo-sans font-semibold text-3xl leading-tight">Dir. of Community Service - Sean Pawelczyk</span>
                     <span className="ml-2 font-museo-sans font-semibold text-xl leading-tight">Responsibilities</span>
                     <span className="block ml-2 font-montserrat font-light text-lg leading-8 tracking-widest">
                         I help plan and organize community service events that allow our chapter to give back to the community.
                     </span>
                     <span className="ml-2 font-museo-sans font-semibold text-xl leading-tight">FCCLA and career goals</span>
                     <span className="block ml-2 font-montserrat font-light text-lg leading-8 tracking-widest">
-                        While I'm still exploring my path, FCCLA gives me the opportunity to discover what I enjoy. I value community service because it allows me to make a positive impact and feel connected to
-                        others.
+                        While I'm still exploring my path, FCCLA gives me the opportunity to discover what I enjoy. I value community service because it allows me to make a positive impact and feel
+                        connected to others.
                     </span>
                 </div>
 
                 <div className="flex flex-col gap-4 bg-greyscale-100 p-8 rounded-3xl max-w-[525px]">
                     <img
-                        src="/assets/imgs/chapter/officers/JacobForister.webp"
+                        src="/assets/imgs/chapter/officers/HenryChiu.webp"
                         className="self-center rounded-2xl w-full h-[350px] md:h-[450px] lg:h-[525px] object-[50%_20%] object-cover"
-                        alt="IHS Chapter Officerr"
+                        alt="IHS Chapter Officer"
                     />
-                    <span className="my-2 ml-2 font-museo-sans font-semibold text-3xl leading-tight">Dir. of PR - Jacob Forister</span>
+                    <span className="my-2 ml-2 font-museo-sans font-semibold text-3xl leading-tight">Dir. of PR - Henry Chiu</span>
                     <span className="ml-2 font-museo-sans font-semibold text-xl leading-tight">Responsibilities</span>
                     <span className="block ml-2 font-montserrat font-light text-lg leading-8 tracking-widest">
-                        Most of my responsibilities revolve around public outreach through the management of the social media account (Instagram), creating posts and ads as well as direct outreach with others. If
-                        another officer(s) are absent for the day, I may need to oversee the club meeting.
+                        Create Instagram posts of announcements and reminders to bring attention to FCCLA in Issaquah.
                     </span>
                     <span className="ml-2 font-museo-sans font-semibold text-xl leading-tight">FCCLA and career goals</span>
                     <span className="block ml-2 font-montserrat font-light text-lg leading-8 tracking-widest">
-                        FCCLA is a great opportunity to display leadership skills while benefitting the community around you. I hope to grow my leadership skills as well as challenge myself to build new skills
-                        around my desired career path.
+                        I wish to practice working in a team and take on leadership roles. I also look forward to expand my impacts using my knowledge.
                     </span>
                 </div>
             </div>

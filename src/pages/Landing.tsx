@@ -92,7 +92,7 @@ function Landing({ lenis }: LandingProps) {
                     >
                         <span className="font-museo-sans font-semibold text-5xl lg:text-6xl 2xl:text-7xl leading-tight lg:leading-tight">Issaquah High School FCCLA Chapter Website</span>
                         <span className="block mt-6 lg:mr-12 lg:ml-4 font-montserrat font-light text-xl 2xl:text-2xl leading-8 tracking-widest">
-                            Explore Issaquah High FCCLA, where students lead, grow, and create lasting impact. Learn more and get involved! Files for the STAR Event are available on the footer.
+                            Explore Issaquah High FCCLA, where students lead, grow, and create lasting impact. Learn more and get involved!
                         </span>
                     </div>
                     <div className="flex justify-center lg:justify-end mt-10 lg:mt-0 sm:px-0 lg:px-0 lg:w-1/2">
@@ -166,8 +166,8 @@ function Landing({ lenis }: LandingProps) {
                         Issaquah High
                     </span>
                     <span className="block mt-6 font-montserrat font-light text-xl 2xl:text-2xl leading-8 tracking-widest">
-                        Our chapter stands out with a passionate community of leaders dedicated to making a difference. We take pride in our volunteering projects, strong teamwork, and commitment to personal and
-                        community growth!
+                        Our chapter stands out with a passionate community of leaders dedicated to making a difference. We take pride in our volunteering projects, strong teamwork, and commitment to
+                        personal and community growth!
                     </span>
                     <Link to="/about">
                         <button
